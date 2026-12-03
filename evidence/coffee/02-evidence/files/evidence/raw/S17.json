@@ -1,0 +1,29 @@
+{
+  "query": "chuva colheita café terreiro Matas de Minas Manhuaçu produtor secagem atraso estradas 2025 OR 2024 OR 2026",
+  "retrieved_at": "2026-12-02T10:38:04.844Z",
+  "response": {
+    "content": [
+      {
+        "type": "text",
+        "text": "The live search returned five relevant results on coffee harvesting and drying in Manhuaçu or Matas de Minas. It did not surface a report linking road conditions to harvest or drying delays in the area.\n\n1. **Centro do Comércio do Café do Estado de Minas Gerais** · 1.4 years ago, as displayed. The harvest progress paragraph reports that Matas de Minas had reached 33%. Elsewhere in the article, Teixeira says “registramos volumes de chuva atípicos para maio e junho, justamente no período inicial da colheita.” [Safra 2025/26: Chuva fora de hora, frio e seca alteram colheita de café em Minas](https://cccmg.com.br/noticias/safra-2025-26-chuva-fora-de-hora-frio-e-seca-alteram-colheita-de-cafe-em-minas/)\n\n2. **Café Manhuaçu** · 1.4 years ago, as displayed. Under *Clima maluco: muita água e depois calor seco*, the report says excess rain in late 2024 left the soil waterlogged and hindered machinery work. It attributes the 2025 harvest delay to the dry spell that followed. [Safra do Café 2025 em Manhuaçu](https://cafemanhuacu.com.br/producao-e-cultivo-do-cafe/safra-do-cafe-2025-em-manhuacu/)\n\n3. **Marina Pimenta, LinkedIn** · No publication date visible. In the post body, Pimenta describes more than ten days of cloud cover, drizzle and limited sunshine during the 2025 harvest and writes, “A secagem natural fica comprometida.” The post is tagged Manhuaçu and Matas de Minas. [Marina Pimenta’s harvest post](https://pt.linkedin.com/posts/marina-pimenta-46672511a_caf%C3%A9especial-colheita2025-caf%C3%A9ar%C3%A1bica-activity-7334198255762690049-HD1B)\n\n4. **Revista Cafeicultura** · 7 months ago, as displayed. In the passage on the 2025 crop at Sítio Manhuaçuzinho, the report describes a loss of competition-grade quality. Producer Reinildes Raposo de Barros says, “Ainda não tínhamos investido em maquinário, e secávamos o café no terreiro de cimento.” [Das Matas de Minas para o mercado de cafés especiais](https://revistacafeicultura.com.br/das-matas-de-minas-para-o-mercado-de-cafes-especiais/amp/)\n\n5. **MS Online** · 16 September 2026. The regional harvest comparison puts Matas de Minas at 85% harvested. In its discussion of rain delays, the article says, “O atraso aumenta o risco de deterioração dos frutos.” [Chuva atrasa fim da colheita de café e preocupa produtores com nova florada nas lavouras](https://www.msonline.com.br/economia/chuva-atrasa-fim-da-colheita-de-cafe-e-preocupa-produtores-com-nova-florada-nas-lavouras-541db9f)\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"chuva colheita café terreiro Matas de Minas Manhuaçu produtor secagem atraso estradas 2025 OR 2024 OR 2026\"}]"
+      }
+    ],
+    "isError": false
+  },
+  "request_started_at": "2026-12-02T10:14:05.434Z",
+  "supporting_responses": {
+    "matasLocal": {
+      "url": "https://revistacafeicultura.com.br/das-matas-de-minas-para-o-mercado-de-cafes-especiais/amp/",
+      "retrieved_at": "2026-12-02T10:31:08.239Z",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live web tool could not open the [requested URL](https://revistacafeicultura.com.br/das-matas-de-minas-para-o-mercado-de-cafes-especiais/amp/). The source did not appear in the live results, so I could not verify its publisher, visible date, or a passage.\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://revistacafeicultura.com.br/das-matas-de-minas-para-o-mercado-de-cafes-especiais/amp/\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  }
+}

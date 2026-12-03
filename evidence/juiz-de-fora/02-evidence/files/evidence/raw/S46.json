@@ -1,0 +1,12 @@
+{
+  "retrieved": "2026-12-02T10:31:33.494Z",
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "**Tribuna de Minas** · Published February 26, 2026 at 07:24 and updated at 07:28 (line 125).\n\nThe article reports that Juiz de Fora recorded 733 mm of rain in February, 4.3 times the expected monthly amount. The city government reported 113 mm between 6 p.m. and midnight based on measurements from Brazil’s National Institute of Meteorology (lines 128–129). [Acumulado de chuvas supera em mais de quatro vezes o esperado para o mês](https://tribunademinas.com.br/acervo/previsao-do-tempo-video/26-02-2026/acumulado-de-chuvas-juiz-de-fora.html)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://tribunademinas.com.br/acervo/previsao-do-tempo-video/26-02-2026/acumulado-de-chuvas-juiz-de-fora.html\"}]"
+      }
+    ],
+    "isError": false
+  }
+}

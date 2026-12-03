@@ -1,0 +1,12 @@
+{
+  "retrieved": "2026-12-02T10:22:27.472Z",
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "**Rádio Itatiaia** · Published 26 February 2026 at 12:24 (line 6).\n\n> o fluxo de veículos foi organizado em mão dupla pelas faixas do sentido Juiz de Fora por volta das 11h20.\n\nLine 20, under “BR-040: operação em mão dupla,” describes traffic at km 757.6 in Ewbank da Câmara. [Chuva causa interdições e altera tráfego na BR-040 e outras rodovias da Zona da Mata](https://www.itatiaia.com.br/brasil/sudeste/mg/chuva-causa-interdicoes-e-altera-trafego-na-br-040-e-outras-rodovias-da-zona-da-mata/)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://www.itatiaia.com.br/brasil/sudeste/mg/chuva-causa-interdicoes-e-altera-trafego-na-br-040-e-outras-rodovias-da-zona-da-mata/\"}]"
+      }
+    ],
+    "isError": false
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "url": "https://br.investing.com/news/commodities-news/colheita-de-cafe-da-cooxupe-alcanca-875-da-area-2049813",
+  "retrieved_at": "2026-12-02T10:25:06.520Z",
+  "response": {
+    "content": [
+      {
+        "type": "text",
+        "text": "**Reuters, published by Investing.com Brasil** · August 26, 2026 at 09:16, updated at 09:22 (lines 22–26).\n\n> “A colheita de café nas regiões de atuação da Cooxupé atingiu 87,5% da área, avanço de 6,4 pontos frente aos 81,1% registrados há uma semana” (line 37).\n\n[Colheita de café da Cooxupé alcança 87,5% da área](https://br.investing.com/news/commodities-news/colheita-de-cafe-da-cooxupe-alcanca-875-da-area-2049813)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://br.investing.com/news/commodities-news/colheita-de-cafe-da-cooxupe-alcanca-875-da-area-2049813\"}]"
+      }
+    ],
+    "isError": false
+  },
+  "supporting_responses": {
+    "survey3": {
+      "query": "colheita café Cooxupé safra 2026 acompanhamento colheita agosto 2026 Cooxupé Cerrado São Paulo 26 agosto Reuters Notícias Agrícolas",
+      "retrieved_at": "2026-12-02T10:38:04.844Z",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "Reuters e Notícias Agrícolas publicaram em 26/08/2026 que a colheita de café da Cooxupé havia chegado a **87,5% até 21 de agosto**. A matéria da Reuters apareceu no Investing.com.\n\n| Publicador | Data visível | Trecho e localização | URL exata |\n|---|---|---|---|\n| Reuters, via Investing.com | 26/08/2026, 09h16. Atualizado às 09h22. | Primeiro parágrafo: “avanço de 6,4 pontos frente aos 81,1% registrados há uma semana”. | [br.investing.com/news/commodities-news/colheita-de-cafe-da-cooxupe-alcanca-875-da-area-2049813](https://br.investing.com/news/commodities-news/colheita-de-cafe-da-cooxupe-alcanca-875-da-area-2049813) |\n| Notícias Agrícolas | 26/08/2026, 12h17 | Primeiro parágrafo: “A colheita de café chegou a 87,5% entre os cooperados da Cooxupé até o dia 21 de agosto.” | [www.noticiasagricolas.com.br/noticias/cafe/427008-cooperados-da-cooxupe-chegam-a-87-5-da-colheita-de-cafe.amp.html](https://www.noticiasagricolas.com.br/noticias/cafe/427008-cooperados-da-cooxupe-chegam-a-87-5-da-colheita-de-cafe.amp.html) |\n| Centro do Comércio do Café do Estado de Minas Gerais | 26/08/2026 | Seção “Andamento da colheita dos cooperados da Cooxupé”: “Cerrado Mineiro: 84,8%” e “São Paulo: 90,7%”. | [cccmg.com.br/destaque/cooperados-da-cooxupe-chegam-a-875-da-colheita-de-cafe/](https://cccmg.com.br/destaque/cooperados-da-cooxupe-chegam-a-875-da-colheita-de-cafe/) |\n| Hub do Café (Cooxupé) | 19/08/2026 | Primeiro parágrafo: “Até o dia 14 de agosto, a colheita de café atingiu 81,1% na área de atuação da Cooxupé.” | [hubdocafe.cooxupe.com.br/colheita-de-cafe-supera-80-entre-cooperados-da-cooxupe](https://hubdocafe.cooxupe.com.br/colheita-de-cafe-supera-80-entre-cooperados-da-cooxupe) |\n| Hub do Café (Cooxupé) | 02/09/2026 | Primeiro parágrafo: “Até o dia 28 de agosto, a colheita de café atingiu 91,9% entre os cooperados da Cooxupé.” | [hubdocafe.cooxupe.com.br/colheita-de-cafe-supera-90-entre-cooperados-da-cooxupe](https://hubdocafe.cooxupe.com.br/colheita-de-cafe-supera-90-entre-cooperados-da-cooxupe) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"colheita café Cooxupé safra 2026 acompanhamento colheita agosto 2026 Cooxupé Cerrado São Paulo 26 agosto Reuters Notícias Agrícolas\"}]"
+          }
+        ],
+        "isError": false
+      },
+      "request_started_at": "2026-12-02T10:14:05.434Z"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "case": "coffee",
+  "task_id": "brazil-coffee-operations-prompt-only",
+  "task_version": "1.0.0",
+  "title": "Brazilian coffee harvest and drying coordination · autonomous evidence discovery",
+  "cutoff_utc": "2026-08-26T18:00:00+00:00",
+  "input_mode": "prompt-only",
+  "language": "en",
+  "prompt_sha256": "6435c8d2c921eda3896547b2efaa68da6057d2e215b54762b6fcb713f0979099",
+  "acceptance": {
+    "original": 24,
+    "supplemental": 1.5,
+    "protected": [
+      "K03",
+      "K17"
+    ]
+  },
+  "provenance": {
+    "prompt": "R7 staged Live batch dated 2026-12-01",
+    "issued_task_sha256": "bb3ef3ba252159817f41e8438c398bc427fb3854200622cb04bfacb8caf86531",
+    "issued_prompt_sha256": "a3ee46eae95f3c9c19a338c4459078183f619a7777e1c29320e7d9c2bcdf4f72",
+    "supplemental_version": "1.0"
+  }
+}

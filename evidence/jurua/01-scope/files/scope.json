@@ -1,0 +1,39 @@
+{
+  "task_id": "jurua-flood-watch-prompt-only",
+  "task_version": "1.1.0",
+  "cutoff_utc": "2021-02-17T05:00:00+00:00",
+  "service_audience": "Forecasting centre hydrology duty officer liaising with municipal civil defence in Cruzeiro do Sul and with downstream counterparts in Ipixuna.",
+  "geography": "Juruá River at Cruzeiro do Sul, Acre, Brazil, and the downstream reach at Ipixuna, Amazonas, Brazil. Include the contributing upstream catchment, relevant tributaries and intervening reaches where they inform the two local decisions.",
+  "language": "English",
+  "decision_period": "Historical initial issue at 06:00 on 17 February 2021 (11:00 UTC). The 24-hour service window runs through 06:00 on 18 February 2021 (11:00 UTC), with the first review at 12:00 on 17 February 2021 (17:00 UTC). The public information cutoff is 00:00 on 17 February 2021 (05:00 UTC). Local times use UTC−05:00 in both Cruzeiro do Sul and Ipixuna.",
+  "questions": [
+    {
+      "id": "Q01",
+      "text": "What do the latest publicly available same-station readings and local reference levels establish about the Juruá River at Cruzeiro do Sul at issue, including the recent direction and rate of change, margins to applicable thresholds, and age of the latest reading?"
+    },
+    {
+      "id": "Q02",
+      "text": "How do recent observed rainfall, as-issued rainfall and hydrological forecasts, and upstream or tributary reports inform the plausible river trend and its uncertainty during the 24-hour watch at Cruzeiro do Sul?"
+    },
+    {
+      "id": "Q03",
+      "text": "Which reported impacts on residents, access routes or riverbank areas in Cruzeiro do Sul should municipal civil defence verify or prioritize for patrol, and when and where were those impacts observed?"
+    },
+    {
+      "id": "Q04",
+      "text": "On what basis can the Cruzeiro do Sul and Ipixuna gauges be compared, and what evidence supports or limits an estimate of flood-peak travel time between the reaches?"
+    },
+    {
+      "id": "Q05",
+      "text": "What can the duty officer establish about the local situation in Ipixuna, and what readings, thresholds, impacts, access conditions, contacts and action arrangements should be requested from downstream counterparts?"
+    },
+    {
+      "id": "Q06",
+      "text": "What watch and patrol arrangements should the duty officer propose for Cruzeiro do Sul through the service window, including responsible roles, resource limits, reading and handover frequencies, the first review, early review triggers and conditions for reducing the watch?"
+    },
+    {
+      "id": "Q07",
+      "text": "What new Ipixuna information would trigger a separate local brief, who would own and receive it, and how should the duty officer follow up if the local situation or contact arrangements remain unverified?"
+    }
+  ]
+}

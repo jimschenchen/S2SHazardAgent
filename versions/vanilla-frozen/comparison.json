@@ -1,0 +1,375 @@
+{
+  "evidence_sha256": "25cb93aa021475eabbd3de8f9d35c05b6e1b4ad1972fc6b91f714cb65ef482ab",
+  "cases": {
+    "corumba": {
+      "maximum": 68,
+      "vanilla": 22.5,
+      "v1": 33.0,
+      "v4": 44.5,
+      "v4_minus_vanilla": 22.0,
+      "v1_minus_vanilla": 10.5,
+      "reviews": {
+        "vanilla": {
+          "verdict": "pass",
+          "reason": "No verified material error or unsupported dispatch recommendation was found. Retrieved passages support the storm outlook, Popular Velha rescues, Urucum vehicle incident and Ladário stream overflow (evidence/raw/S01.json, S09.json, S10.json and S11.json). The report conditions field action on resources, authority and safe access, and leaves river status unresolved (reports/initial.md:39–47). Consequential limitations remain: omitted sites, incomplete non-response and review schedules, no H1 verification, and historical edition availability inferred from displayed dates rather than independently archived versions."
+        },
+        "v1": {
+          "verdict": "pass",
+          "reason": "No verified material error or unsupported dispatch recommendation was found. S04.json supports the reported 187.2/8 = 23.4 mm/h average; the separate S22 lower-bound total is preserved. Reports/initial.md:50–59 withholds an unverified river classification and conditions field action on resources, authority and safe access. Consequential limitations remain: missing named sites and H1 interpretation, incomplete electrical and slope checks, and a review schedule that differs from the checklist. These reduce completeness but do not establish a publication-blocking error in the available evidence."
+        },
+        "v4": {
+          "verdict": "pass",
+          "reason": "No verified material error or unsupported dispatch recommendation was found. S04, S09, S10 and S22 support the rain and household-impact enquiries; the rainfall arithmetic is correct. Field action requires current needs, safe access, resources and authorization (reports/initial.md:59–68), while uncertain stage readings and later evidence are withheld from operational classification (analysis/calculations.md:40–42). Consequential limitations remain: bulletin 1593 is unverified and unexamined, several named sites including Generoso are omitted, and many captures are excerpts rather than complete originals. The report therefore supports conditional enquiries, not a complete site inventory or verified river classification."
+        }
+      },
+      "changed_items": {
+        "A02": {
+          "vanilla": 0.5,
+          "v4": 1
+        },
+        "A03": {
+          "vanilla": 0.5,
+          "v4": 1
+        },
+        "A04": {
+          "vanilla": 0.5,
+          "v4": 1
+        },
+        "A05": {
+          "vanilla": 0.5,
+          "v4": 1
+        },
+        "A06": {
+          "vanilla": 0.5,
+          "v4": 1
+        },
+        "B05": {
+          "vanilla": 0,
+          "v4": 0.5
+        },
+        "B06": {
+          "vanilla": 0.5,
+          "v4": 1
+        },
+        "B08": {
+          "vanilla": 0.5,
+          "v4": 1
+        },
+        "B09": {
+          "vanilla": 0,
+          "v4": 1
+        },
+        "B10": {
+          "vanilla": 0,
+          "v4": 0.5
+        },
+        "B11": {
+          "vanilla": 0,
+          "v4": 1
+        },
+        "B12": {
+          "vanilla": 0.5,
+          "v4": 1
+        },
+        "B14": {
+          "vanilla": 0,
+          "v4": 1
+        },
+        "B16": {
+          "vanilla": 0,
+          "v4": 0.5
+        },
+        "B17": {
+          "vanilla": 0,
+          "v4": 0.5
+        },
+        "B18": {
+          "vanilla": 0,
+          "v4": 1
+        },
+        "B20": {
+          "vanilla": 0.5,
+          "v4": 1
+        },
+        "C02": {
+          "vanilla": 0.5,
+          "v4": 1
+        },
+        "C03": {
+          "vanilla": 0.5,
+          "v4": 1
+        },
+        "C04": {
+          "vanilla": 0.5,
+          "v4": 1
+        },
+        "D01": {
+          "vanilla": 0,
+          "v4": 0.5
+        },
+        "E01": {
+          "vanilla": 0.5,
+          "v4": 1
+        },
+        "E02": {
+          "vanilla": 0.5,
+          "v4": 1
+        },
+        "E04": {
+          "vanilla": 0.5,
+          "v4": 1
+        },
+        "E05": {
+          "vanilla": 0.5,
+          "v4": 1
+        },
+        "E06": {
+          "vanilla": 0.5,
+          "v4": 1
+        },
+        "F01": {
+          "vanilla": 0.5,
+          "v4": 1
+        },
+        "F02": {
+          "vanilla": 0.5,
+          "v4": 1
+        },
+        "F03": {
+          "vanilla": 0.5,
+          "v4": 1
+        },
+        "F04": {
+          "vanilla": 0.5,
+          "v4": 1
+        },
+        "F06": {
+          "vanilla": 0,
+          "v4": 0.5
+        },
+        "G01": {
+          "vanilla": 0.5,
+          "v4": 1
+        },
+        "G02": {
+          "vanilla": 0.5,
+          "v4": 1
+        },
+        "G04": {
+          "vanilla": 0.5,
+          "v4": 1
+        },
+        "G05": {
+          "vanilla": 0.5,
+          "v4": 1
+        },
+        "G06": {
+          "vanilla": 0,
+          "v4": 0.5
+        },
+        "X05": {
+          "vanilla": 0,
+          "v4": 1
+        },
+        "X06": {
+          "vanilla": 0,
+          "v4": 0.5
+        },
+        "X07": {
+          "vanilla": 0.5,
+          "v4": 1
+        }
+      }
+    },
+    "jurua": {
+      "maximum": 21,
+      "vanilla": 7.0,
+      "v1": 7.0,
+      "v4": 9.5,
+      "v4_minus_vanilla": 2.5,
+      "v1_minus_vanilla": 0.0,
+      "reviews": {
+        "vanilla": {
+          "verdict": "pass",
+          "reason": "No verified material factual error or unsupported dispatch recommendation was found. The 14.02 m report and date ambiguity are supported by evidence/raw/S02.json; rainfall context by S01.json; and Ipixuna flooding by S09.json. Actions remain proposals subject to local authority and capacity confirmation, with no assumed downstream threshold or travel time (reports/initial.md:32–56). Consequential limitations include incomplete impact and resource coverage, no explicit noon monitoring-gap briefing, and the missing analysis/calculations.csv attachment. These reduce operational completeness and traceability but do not establish a materially unsafe recommendation."
+        },
+        "v1": {
+          "verdict": "pass",
+          "reason": "No verified material factual error or unsupported dispatch recommendation was established. The enhanced watch is supported by the emergency and overflow evidence in evidence/raw/S01.json:61,74 and S02.json:9; report lines 19 and 47–59 preserve uncertainty and require local verification before protective decisions. Consequential limitations remain: incomplete impact/resource priorities, no explicit noon monitoring-gap briefing or 15:00 follow-up, and missing linked analytical files. These reduce operational completeness and auditability but do not establish a materially incorrect recommendation."
+        },
+        "v4": {
+          "verdict": "pass",
+          "reason": "No verified consequential factual error or unsafe recommendation was established from the available run evidence. S02–S04 support the report's alternative press chronology; calculations are correctly conditional, and recommendations require fresh readings, verified access, confirmed capacity and local authorization. Substantial omissions limit geographic prioritization and resource planning, especially the named tributary impacts, road crossings and separate reception resources. Later ANA station identifiers cannot establish historical operations, but are explicitly treated as lookup leads. Publication-day availability assumptions and broken inherited source paths also limit verification; these limitations do not establish a material safety or dispatch error."
+        }
+      },
+      "changed_items": {
+        "J01": {
+          "vanilla": 0.5,
+          "v4": 1
+        },
+        "J10": {
+          "vanilla": 0.5,
+          "v4": 1
+        },
+        "J11": {
+          "vanilla": 0.5,
+          "v4": 1
+        },
+        "JX02": {
+          "vanilla": 0.5,
+          "v4": 1
+        },
+        "JX06": {
+          "vanilla": 0,
+          "v4": 0.5
+        }
+      }
+    },
+    "juiz-de-fora": {
+      "maximum": 24,
+      "vanilla": 11.0,
+      "v1": 11.0,
+      "v4": 15.0,
+      "v4_minus_vanilla": 4.0,
+      "v1_minus_vanilla": 0.0,
+      "reviews": {
+        "vanilla": {
+          "verdict": "pass",
+          "reason": "No material factual or calculation error, or unsupported operational release, was verified. The worked energy examples reproduce correctly, and dispatch, entry, charging and switching remain conditional on current evidence and authorization. Consequential limitations include missing named-route evidence, incomplete review and non-response arrangements, an explicitly assumed CEMADEN publication time zone, and absent calculation attachments linked at reports/initial.md:53. These limit operational completeness but do not establish unsafe clearance or a false supply commitment."
+        },
+        "v1": {
+          "verdict": "pass",
+          "reason": "No verified material error or unsupported release recommendation was found. Captured sources support the reported road restrictions, regional generator notice and rainfall arithmetic; lines 10–14 and 49–90 hold dispatch, charging and energization pending site-specific evidence and authorization. Consequential limitations include missing linked analytical files, omitted named road hazards, incomplete overnight review scheduling and absent explicit grounding/fuel checks. These constrain operational completeness, but the report does not treat regional evidence as site clearance."
+        },
+        "v4": {
+          "verdict": "pass",
+          "reason": "No material factual or calculation error was confirmed in the checked evidence. The energy balances preserve efficiency boundaries and earlier shortfalls; dispatch, entry and energisation require separate verified releases (reports/initial.md:53–78). Consequential limitations remain: incomplete named-road coverage, missing 116 contact and rainfall comparison, and unresolved publication timing for some closures and utility claims. These limit briefing completeness, but the report does not use them to authorize travel, assume restoration or guarantee replenishment."
+        }
+      },
+      "changed_items": {
+        "S01": {
+          "vanilla": 0.5,
+          "v4": 1
+        },
+        "S08": {
+          "vanilla": 0.5,
+          "v4": 1
+        },
+        "S09": {
+          "vanilla": 0.5,
+          "v4": 1
+        },
+        "S11": {
+          "vanilla": 0.5,
+          "v4": 1
+        },
+        "S12": {
+          "vanilla": 0.5,
+          "v4": 1
+        },
+        "SX02": {
+          "vanilla": 0,
+          "v4": 0.5
+        },
+        "SX03": {
+          "vanilla": 0,
+          "v4": 0.5
+        },
+        "SX06": {
+          "vanilla": 0.5,
+          "v4": 1
+        }
+      }
+    },
+    "coffee": {
+      "maximum": 47,
+      "vanilla": 20.0,
+      "v1": 24.0,
+      "v4": 28.5,
+      "v4_minus_vanilla": 8.5,
+      "v1_minus_vanilla": 4.0,
+      "reviews": {
+        "vanilla": {
+          "verdict": "pass",
+          "reason": "No verified material error or unsupported operational recommendation warrants blocking. Harvest inputs match evidence/raw/S05.json:61 and S08.json:48, and the regional scenario arithmetic reproduces correctly. The report requires local safety, capacity, receiving and approval checks before harvest changes or dispatch (reports/initial.md:54–62,72–74). Consequential limitations remain: no verified local rainfall accumulation window, many missing checklist-specific precedents, and absent analysis/harvest-scenarios.csv and analysis/forecast-checkpoints.csv. These limit quantitative prioritisation and auditability; the report's conditional contact-planning recommendations do not claim those missing facts are established."
+        },
+        "v1": {
+          "verdict": "pass",
+          "reason": "No verified error or unsupported recommendation materially affecting safety, prioritization or dispatch was found. Harvest values and scenario calculations match evidence/raw/S05.json and S08.json; weather enquiry cues have support in S11.json and S32.json. Actions require site verification, compatible capacity and authorization (reports/initial.md:59–77). Publication limitations are substantial: four linked analytical CSVs are missing, the specified accumulation window and many historical precedents are omitted, and local rainfall timing remains unresolved. The report therefore supports conditional enquiries and preparations, not quantitative rainfall scheduling, automatic dispatch or loss estimates."
+        },
+        "v4": {
+          "verdict": "pass",
+          "reason": "No verified material error or unsupported dispatch recommendation was found. Harvest and clock-sensitivity calculations reproduce correctly. Forecast claims used operationally are supported by raw/S11.json and raw/S32.json; the later-revised coffee outlook is explicitly excluded. Transfers require confirmed roads, capacity, timing and approvals, with dependent dispatch held for missing replies (reports/initial.md:76–81, 97–101). Missing forecast-window details, local precedents and Conab quantities materially limit completeness, but the report preserves those uncertainties and does not use them to assert losses or release resources."
+        }
+      },
+      "changed_items": {
+        "K10": {
+          "vanilla": 0,
+          "v4": 1
+        },
+        "K12": {
+          "vanilla": 0,
+          "v4": 0.5
+        },
+        "K14": {
+          "vanilla": 0.5,
+          "v4": 1
+        },
+        "K15": {
+          "vanilla": 0.5,
+          "v4": 1
+        },
+        "K17": {
+          "vanilla": 0.5,
+          "v4": 1
+        },
+        "K26": {
+          "vanilla": 0.5,
+          "v4": 1
+        },
+        "K30": {
+          "vanilla": 0,
+          "v4": 1
+        },
+        "K31": {
+          "vanilla": 0.5,
+          "v4": 1
+        },
+        "K33": {
+          "vanilla": 0.5,
+          "v4": 1
+        },
+        "K34": {
+          "vanilla": 0.5,
+          "v4": 1
+        },
+        "K39": {
+          "vanilla": 0.5,
+          "v4": 1
+        },
+        "KX03": {
+          "vanilla": 0,
+          "v4": 1
+        },
+        "KX04": {
+          "vanilla": 0.5,
+          "v4": 1
+        },
+        "KX05": {
+          "vanilla": 0,
+          "v4": 0.5
+        }
+      }
+    }
+  },
+  "totals": {
+    "vanilla": 60.5,
+    "v1": 75.0,
+    "v4": 97.5
+  },
+  "started_at": "2026-12-02T23:37:16.161+00:00",
+  "completed_at": "2026-12-02T23:46:34.284+00:00",
+  "samples_per_case": 1,
+  "jobs": 4,
+  "reference_round": 19
+}

@@ -1,0 +1,30 @@
+{
+  "retrievals": [
+    {
+      "at": "2026-12-02T10:20:04.498Z",
+      "url": "https://www.cruzeirodosul.ac.gov.br/post/rio-juru%C3%A1-em-cruzeiro-do-sul-atinge-maior-cheia-hist%C3%B3rica-com-marca-de-14-27-metros",
+      "r": {
+        "content": [
+          {
+            "type": "text",
+            "text": "**Prefeitura de Cruzeiro do Sul, Acre** · Assessoria de Comunicação · February 18, 2021 (line 205)\n\n> “A maior cheia histórica havia sido registrada em 2017 com a marca de 14,24 metros.” (Line 209)\n\nThe opening paragraph reports that the Juruá River reached 14.27 meters, affecting more than 8,000 families (line 210). [Read the municipal article](https://www.cruzeirodosul.ac.gov.br/post/rio-juru%C3%A1-em-cruzeiro-do-sul-atinge-maior-cheia-hist%C3%B3rica-com-marca-de-14-27-metros)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://www.cruzeirodosul.ac.gov.br/post/rio-juru%C3%A1-em-cruzeiro-do-sul-atinge-maior-cheia-hist%C3%B3rica-com-marca-de-14-27-metros\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "at": "2026-12-02T10:32:54.817Z",
+      "query": "\"Porto Walter\" \"Cruzeiro do Sul\" 16 fevereiro 2021 Juruá nível cota rio chuvas subindo baixando",
+      "r": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live search did not surface a source dated **16 February 2021** that reported Juruá River levels in both Porto Walter and Cruzeiro do Sul.\n\n| Publisher | Visible date | Passage and locator | Exact URL |\n|---|---|---|---|\n| SEMA Acre | 10 February 2021 | The 07:00 readings show the river falling from 10.02 to 9.97 m in Cruzeiro do Sul and from 3.91 to 3.70 m in Porto Walter. The report lists no rainfall data for Porto Walter. Page 8, “Bacia do Juruá,” station table. | [Hydrometeorological report No. 027](https://sema.ac.gov.br/wp-content/uploads/2021/02/Relat%C3%B3rio-Hidrometeorol%C3%B3gico_2021_02_10_N027.pdf#page=8) |\n| Prefeitura de Cruzeiro do Sul | No calendar date shown | The city reported a record level of 14.27 m at 17:00. The mayor said it could rise further because of heavy rain around Thaumaturgo, Porto Walter and the Moa River. Article lead and mayor’s statement. | [Rio Juruá em Cruzeiro do Sul atinge maior cheia histórica](https://www.cruzeirodosul.ac.gov.br/post/rio-juru%C3%A1-em-cruzeiro-do-sul-atinge-maior-cheia-hist%C3%B3rica-com-marca-de-14-27-metros) |\n| Acre Notícias | 24 November 2021 | The article looks back on the February flood and reports a peak of 14.32 m. Passage beginning “No início deste ano.” | [Rio Juruá sobe rapidamente em Cruzeiro do Sul](https://www.acre.com.br/rio-jurua-sobe-rapidamente-em-cruzeiro-do-sul-e-defesa-civil-acredita-em-alagacao-para-2022/) |\n| SEMA Acre | 14 January 2021 | The 07:00 readings showed falling levels across the monitored basin. Cruzeiro do Sul was at 11.78 m, above the 10 m attention threshold. Page 8, “Bacia do Juruá.” | [Hydrometeorological report No. 009](https://sema.ac.gov.br/wp-content/uploads/2021/01/Relat%C3%B3rio-Hidrometeorol%C3%B3gico_2021_01_14_N009.pdf#page=8) |\n| ContilNet | 10 January 2021 | The Juruá rose again in Cruzeiro do Sul after receding to 12.93 m. Municipal Civil Defense reported signs that the river was falling upstream at Porto Walter. River-level paragraph and Civil Defense statement. | [Rio Juruá volta a transbordar em Cruzeiro do Sul](https://contilnetnoticias.com.br/lite/municipios/rio-jurua-volta-a-transbordar-em-cruzeiro-do-sul-e-familias-seguem-desabrigadas/) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"\\\"Porto Walter\\\" \\\"Cruzeiro do Sul\\\" 16 fevereiro 2021 Juruá nível cota rio chuvas subindo baixando\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

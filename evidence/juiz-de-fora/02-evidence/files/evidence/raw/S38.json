@@ -1,0 +1,12 @@
+{
+  "retrieved": "2026-12-02T10:25:11.229Z",
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "**CNN Brasil** · Published February 24, 2026 at 06:21 and updated February 26, 2026 at 10:32 (line 16).\n\nThe opening paragraph reports that Juiz de Fora entered a state of public calamity after heavy rains triggered landslides and flooding. “O decreto, publicado na madrugada desta terça-feira (24), declara a situação excepcional pelo prazo de 180 dias.” (Line 25.) [CNN Brasil article](https://www.cnnbrasil.com.br/nacional/sudeste/mg/caos-em-mg-temporais-deixam-juiz-de-fora-em-calamidade-publica/)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://www.cnnbrasil.com.br/nacional/sudeste/mg/caos-em-mg-temporais-deixam-juiz-de-fora-em-calamidade-publica/\"}]"
+      }
+    ],
+    "isError": false
+  }
+}

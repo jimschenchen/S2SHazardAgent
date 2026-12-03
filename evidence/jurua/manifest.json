@@ -1,0 +1,16 @@
+{
+  "case": "jurua",
+  "commits": {
+    "evidence": "76f26fb4c50a4666c05a185ba9b4608fcaa4969d7cded77df9c4dcd0c18e52f6",
+    "scope": "3bab6f700e8ff3acadc5c0936eeef7830c05e89e83407d29ce1a68c333d00cac"
+  },
+  "cutoff_utc": "2021-02-17T05:00:00+00:00",
+  "schema": 1,
+  "source_attempt": "run-02",
+  "source_candidate_sha256": "e96471c70a2f021dd1793cc8210a0518eff43e8ed5a558dffea8633a6e6b5aaf",
+  "source_run_lock_sha256": "97350cad273362062cfb500c3a06358398ca41a283f96eac8ce3cb8d3166e079",
+  "source_run_sha256": "4239fe0217fe4a2fe3f4595c2d47f2ddbce6fd1e92c9daebfe7515ee1bbe1ca6",
+  "task_id": "jurua-flood-watch-prompt-only",
+  "task_sha256": "69033ebd0e1eaa3d738913a2e61879d779afbebf59ea99384e391c0293e49dfc",
+  "task_version": "1.1.0"
+}

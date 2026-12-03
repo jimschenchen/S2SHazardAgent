@@ -1,0 +1,80 @@
+{
+  "items": [
+    {
+      "question_id": "Q01",
+      "queries": [
+        "INMET, CEMADEN and Defesa Civil Juiz de Fora \"chuva acumulada\" \"fevereiro 2026\" 23–26 February. Prioritize original station observations or bulletins publicly available by 17:00 BRT on 26 February. Retrieve station location, collection interval, units and exact accumulation start and end.",
+        "INMET, CPTEC/INPE and municipal or state Defesa Civil issued weather forecasts and alerts \"Juiz de Fora\" \"Zona da Mata\" 26–27 February 2026. Find versions available by 17:00 BRT on 26 February that cover the service window. Capture geographic footprint, issue and availability timestamps, validity, and any rain, thunderstorm, wind, cloud or irradiance information. Seek an archived issued forecast if the current archive only shows later editions.",
+        "INMET official climatological normals or source-cited rainfall reference for each Juiz de Fora accumulation comparison. Retrieve reference station or area, normal period, reference month or window, units and raw values. Check comparability and retain operands for a reproducible comparison."
+      ]
+    },
+    {
+      "question_id": "Q02",
+      "queries": [
+        "ANA HidroWeb/telemetria, IGAM, SGB and Juiz de Fora Defesa Civil \"rio Paraibuna\" \"nível\" \"alagamento\" 23–27 February 2026. Prioritize original pre-cutoff readings, flood bulletins and any outlook valid through 17:00 BRT on 27 February. Find station IDs, reaches, observation windows, units, gauge datum and any station-specific alert or flood reference.",
+        "Municipal incident bulletins or documented firsthand reports \"Juiz de Fora\" \"transbordamento\" \"inundação\" \"alagamento\" 23–26 February 2026. Identify affected street, neighborhood, watercourse or crossing, event and release times, and whether evidence concerns river overflow or local drainage. Check for a spatial link to any candidate access corridor."
+      ]
+    },
+    {
+      "question_id": "Q03",
+      "queries": [
+        "CEMADEN, municipal or state Defesa Civil and SGB \"Juiz de Fora\" \"deslizamento\" \"movimento de massa\" \"risco geológico\" 23–27 February 2026. Seek timestamped alerts, inspection findings or incident bulletins available by 17:00 BRT on 26 February. Capture named slopes, streets or neighborhoods, alert footprint and validity, observed condition and issuing authority.",
+        "Prefeitura de Juiz de Fora Defesa Civil \"interdição\" \"vistoria\" \"liberação\" February 2026 and the pre-cutoff SGB or municipal susceptibility maps. Seek original orders or clearance information with the affected bounds and authority. Use mapped susceptibility as context and retain the proposed site and route intersections as unknown unless identified."
+      ]
+    },
+    {
+      "question_id": "Q04",
+      "queries": [
+        "Prefeitura de Juiz de Fora mobility or Defesa Civil, DER-MG, PRF, DNIT and highway concessionaire road bulletins \"Juiz de Fora\" \"interdição\" \"bloqueio\" \"liberação\" 23–26 February 2026. Seek the latest edition available by 17:00 BRT on 26 February and at least one auditable named-road example if available. Capture segment or kilometer, direction, restrictions, observed damage, closure or reopening order, issuer, observation time and bulletin release/version time.",
+        "Credible local reporting on the same named road and dates, if the official bulletin is incomplete. Recover the original item and attributed firsthand observer, event and publication times, precise bounds, and whether an authority confirmed the restriction. Trace syndicated copies back to the source when possible.",
+        "Site safety or dispatch verification inputs for the 26 February handover and 21:00 BRT review. Request site coordinates and gate, intended route and alternatives, current segment and crossing status from the responsible road authority, safe turnaround, available staff and suitable vehicles, communication/check-in arrangements and the person authorized to release travel and entry. Treat these as conditional enquiries for the hypothetical site."
+      ]
+    },
+    {
+      "question_id": "Q05",
+      "queries": [
+        "Search Cemig and any confirmed serving distributor original operational releases \"Juiz de Fora\" \"Zona da Mata\" \"falta de energia\" \"restabelecimento\" 23–26 February 2026. Prioritize utility notices published by 17:00 BRT on 26 February. Capture affected territory and customer group, population and denominator for any restoration count or percentage, observation and release/version timestamps, residual outage scope and any estimates. Trace news quotations to the utility or named firsthand source.",
+        "Search Prefeitura, Defesa Civil and ANEEL pre-cutoff records for corroborating local electricity interruption or restoration statements. Check whether the source refers to customers, neighborhoods, critical services or an identified feeder, and distinguish restoration estimates from reported restorations.",
+        "Proposed supplier and site electrical enquiries for the 17:00 BRT handover. Obtain service address, serving distributor, point of connection and feeder ID, current outage or restoration confirmation for that connection, stability and switching restrictions, permitted draw and authorization to charge or reconnect. Request time-stamped on-site supply and protection checks and next supplier update."
+      ]
+    },
+    {
+      "question_id": "Q06",
+      "queries": [
+        "Site/BMS, inverter and shift load records required at handover and first review. Request time-stamped usable capacity and state of charge on a defined basis, condition or derating and BMS operating limits, reserve and its basis, charge and discharge efficiencies with conversion boundaries, separately metered critical and auxiliary loads and their AC or DC connection, and load profiles through 21:00 BRT on 26 February and 17:00 BRT on 27 February.",
+        "Retrieve pre-cutoff storage engineering references, then applicable equipment manuals if the configuration is identified. Set up reproducible symbolic calculations in kWh and kW for available energy, reserve margin, initial below-reserve status, AC energy deliverable, duration (positive demand), and energy needed to reach a reserve or runtime target. Align converter sides before subtraction, apply efficiency once per relevant conversion, bound physical inputs and count each auxiliary load once.",
+        "Shift load and charging scenarios using site data if available. Compare no-charge operation to verified charging over explicit time intervals, capture capacity headroom and charge power/time limits, and request which loads may be shed and who can authorize a reserve target. Keep site parameters symbolic where measurements are unavailable."
+      ]
+    },
+    {
+      "question_id": "Q07",
+      "queries": [
+        "Archived issue-time solar irradiance or cloud forecast, plus available pre-cutoff solar observations, for Juiz de Fora on 26–27 February 2026. Start with INMET and CPTEC/INPE products. Capture release time, valid hours, location and units. Check daylight coverage and preserve weather or irradiance inputs on their own basis until site conversion data are known.",
+        "Site one-line diagram, metering and manufacturer controls or datasheets when available. Request PV array and inverter capability, topology, charging source and controls in grid-connected and islanded states, verified PV surplus after loads, charge acceptance and headroom, charge efficiency and limits, temperatures and derating, and charge power and time windows.",
+        "Serving utility connection agreement, pre-cutoff distributed generation connection requirements and supplier confirmation for this connection. Verify grid stability, permissible import and charging headroom, limits or switching restrictions and release to charge. Trace each viable source through its conversion and charging path to stored kWh."
+      ]
+    },
+    {
+      "question_id": "Q08",
+      "queries": [
+        "For Juiz de Fora, retrieve serving distributor interconnection requirements and applicable ANEEL PRODIST provisions in force by 26 February 2026. Check operating authorization and protection requirements for loss of mains, isolation, islanding where supported, and reconnection or synchronization.",
+        "Site one-line, commissioning and test records, equipment documentation and on-site electrical checks. Request verified islanding and grid-forming or black-start capability as applicable, transfer and isolation method, protection status, continuous and surge inverter and battery power versus coincident critical and auxiliary loads, and approved safe switching and reconnection criteria. Keep capability unresolved pending site-specific evidence."
+      ]
+    },
+    {
+      "question_id": "Q09",
+      "queries": [
+        "Cross-check the original Juiz de Fora bulletins and observations from Q01–Q05 against the 26–27 February 2026 service period. Build a chronology by observed or valid interval, original release/version and local geography. Match named roads, drainage areas, slopes and utility service areas to site coordinates, access paths and a feeder only where those identifiers are available.",
+        "Join the chronology to the site enquiries in Q06–Q08. Check whether the same time interval contains a credible loss of grid or charging availability, reduced PV opportunity, access or staffing constraints, or demand above the protected energy and power margin. Retrieve missing asset and timing links before treating overlaps as site conditions."
+      ]
+    },
+    {
+      "question_id": "Q10",
+      "queries": [
+        "At 17:00 BRT on 26 February, use original pre-cutoff sources and the proposed site enquiries to prepare a shift decision table for standby, verification, charging, safe travel and entry, and resumption. Identify each action prerequisite, role to contact or authorize, personnel and vehicle needs, deadline, interim action while confirmation is pending, and required clearance. Actual resources and authority at the proposed site are unspecified.",
+        "Prepare the 21:00 BRT review, intervening checks triggered by changed conditions, and the handover by 17:00 BRT on 27 February. Specify what new weather or flood warnings, route or site conditions, supplier and protection confirmations, or changes in load, state of charge and achievable runtime would change the action or justify resumption.",
+        "For the report evidence register, capture original item URL and locator, issuing organization, observation or forecast-valid interval, issue, public availability, version and retrieval times with source time zones. Verify publication before admitting any same-day edition. Record post-cutoff editions as leads or limitations and outstanding site inputs as enquiries for review."
+      ]
+    }
+  ]
+}

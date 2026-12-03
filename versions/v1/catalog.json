@@ -1,0 +1,290 @@
+{
+  "schema_version": "1.0",
+  "pack_version": "v004",
+  "status": "extended",
+  "invocation": "Codex reads skill instructions; uses are conditional workflow relationships, not a deterministic execution DAG",
+  "skills": [
+    {
+      "name": "check-postfire-flooding",
+      "type": "analysis",
+      "origin": "v2-discovery",
+      "cases": [
+        "C1-postfire"
+      ],
+      "uses": [
+        "align-multisource-evidence"
+      ],
+      "subtype": "discovery"
+    },
+    {
+      "name": "disaster-db-analysis",
+      "type": "analysis",
+      "origin": "disaster-db-v3",
+      "cases": [
+        "all"
+      ],
+      "uses": [
+        "disaster-db-sql-core",
+        "disaster-db-common-queries",
+        "disaster-db-event-dossier"
+      ]
+    },
+    {
+      "name": "screen-grid-solar-storage",
+      "type": "analysis",
+      "origin": "v2-discovery",
+      "cases": [
+        "C3-storage"
+      ],
+      "uses": [
+        "align-multisource-evidence"
+      ],
+      "subtype": "discovery"
+    },
+    {
+      "name": "trace-coffee-supply-shocks",
+      "type": "analysis",
+      "origin": "v2-discovery",
+      "cases": [
+        "C4-coffee"
+      ],
+      "uses": [
+        "align-multisource-evidence"
+      ],
+      "subtype": "discovery"
+    },
+    {
+      "name": "trace-rain-to-flood-crest",
+      "type": "analysis",
+      "origin": "v2-discovery",
+      "cases": [
+        "C2-jurua"
+      ],
+      "uses": [
+        "align-multisource-evidence"
+      ],
+      "subtype": "discovery"
+    },
+    {
+      "name": "align-multisource-evidence",
+      "type": "data",
+      "origin": "new-v001",
+      "cases": [
+        "all"
+      ],
+      "uses": [
+        "disaster-db-sql-core",
+        "disaster-db-common-queries",
+        "disaster-db-event-search",
+        "disaster-db-event-dossier",
+        "disaster-db-linkage-trace",
+        "disaster-db-forecast-reader",
+        "retrieve-issued-forecasts"
+      ]
+    },
+    {
+      "name": "disaster-db-common-queries",
+      "type": "data",
+      "origin": "disaster-db-v3",
+      "cases": [
+        "all"
+      ],
+      "uses": [
+        "disaster-db-sql-core"
+      ]
+    },
+    {
+      "name": "disaster-db-event-dossier",
+      "type": "data",
+      "origin": "disaster-db-v3",
+      "cases": [
+        "all"
+      ],
+      "uses": []
+    },
+    {
+      "name": "disaster-db-event-search",
+      "type": "data",
+      "origin": "disaster-db-v3",
+      "cases": [
+        "all"
+      ],
+      "uses": []
+    },
+    {
+      "name": "disaster-db-forecast-reader",
+      "type": "data",
+      "origin": "disaster-db-v3",
+      "cases": [
+        "all"
+      ],
+      "uses": []
+    },
+    {
+      "name": "disaster-db-linkage-trace",
+      "type": "data",
+      "origin": "disaster-db-v3",
+      "cases": [
+        "all"
+      ],
+      "uses": []
+    },
+    {
+      "name": "disaster-db-sql-core",
+      "type": "data",
+      "origin": "disaster-db-v3",
+      "cases": [
+        "all"
+      ],
+      "uses": []
+    },
+    {
+      "name": "replay-warning-at-issue",
+      "type": "orchestration",
+      "origin": "v2-service",
+      "cases": [
+        "all"
+      ],
+      "uses": [
+        "align-multisource-evidence",
+        "write-l4-service-report",
+        "visualize-service-evidence"
+      ]
+    },
+    {
+      "name": "write-l4-service-report",
+      "type": "report",
+      "origin": "new-v001",
+      "cases": [
+        "all"
+      ],
+      "uses": [
+        "visualize-service-evidence",
+        "disaster-db-risk-assessment"
+      ]
+    },
+    {
+      "name": "align-crop-exposure-and-supply",
+      "type": "service-entry",
+      "origin": "v2-service",
+      "cases": [
+        "C4-coffee"
+      ],
+      "uses": [
+        "replay-warning-at-issue",
+        "align-multisource-evidence",
+        "write-l4-service-report",
+        "visualize-service-evidence",
+        "trace-coffee-supply-shocks",
+        "disaster-db-analysis",
+        "disaster-db-event-search",
+        "disaster-db-event-dossier",
+        "disaster-db-sql-core",
+        "disaster-db-forecast-reader"
+      ]
+    },
+    {
+      "name": "check-compound-exposure",
+      "type": "service-entry",
+      "origin": "v2-service",
+      "cases": [
+        "C1-postfire"
+      ],
+      "uses": [
+        "replay-warning-at-issue",
+        "align-multisource-evidence",
+        "write-l4-service-report",
+        "visualize-service-evidence",
+        "check-postfire-flooding",
+        "disaster-db-analysis",
+        "disaster-db-event-search",
+        "disaster-db-event-dossier",
+        "disaster-db-sql-core",
+        "disaster-db-forecast-reader"
+      ]
+    },
+    {
+      "name": "disaster-db-risk-assessment",
+      "type": "service-entry",
+      "origin": "disaster-db-v3",
+      "cases": [
+        "regional-outlook"
+      ],
+      "uses": [
+        "disaster-db-forecast-reader"
+      ],
+      "subtype": "composite-regional-report"
+    },
+    {
+      "name": "reconcile-river-warning-signals",
+      "type": "service-entry",
+      "origin": "v2-service",
+      "cases": [
+        "C2-jurua"
+      ],
+      "uses": [
+        "replay-warning-at-issue",
+        "align-multisource-evidence",
+        "write-l4-service-report",
+        "visualize-service-evidence",
+        "trace-rain-to-flood-crest",
+        "disaster-db-analysis",
+        "disaster-db-event-search",
+        "disaster-db-event-dossier",
+        "disaster-db-sql-core",
+        "disaster-db-forecast-reader"
+      ]
+    },
+    {
+      "name": "test-compound-service-continuity",
+      "type": "service-entry",
+      "origin": "v2-service",
+      "cases": [
+        "C3-storage"
+      ],
+      "uses": [
+        "replay-warning-at-issue",
+        "align-multisource-evidence",
+        "write-l4-service-report",
+        "visualize-service-evidence",
+        "screen-grid-solar-storage",
+        "disaster-db-analysis",
+        "disaster-db-event-search",
+        "disaster-db-event-dossier",
+        "disaster-db-sql-core",
+        "disaster-db-forecast-reader"
+      ]
+    },
+    {
+      "name": "visualize-service-evidence",
+      "type": "visualization",
+      "origin": "new-v001",
+      "cases": [
+        "all"
+      ],
+      "uses": [
+        "disaster-db-risk-assessment"
+      ]
+    },
+    {
+      "name": "retrieve-issued-forecasts",
+      "type": "data",
+      "origin": "system-alpha",
+      "cases": [
+        "all"
+      ],
+      "uses": []
+    }
+  ],
+  "parent": {
+    "version": "v003",
+    "tree_sha256": "36642944bf9b40a3c2d9d3acaf55a22ff5fd6b934e59b1e7423a6eaf37d6b21c"
+  },
+  "iteration_source": {
+    "kind": "assistant_development_feedback",
+    "expert_confirmed": false,
+    "affected_skills": [
+      "write-l4-service-report"
+    ]
+  }
+}

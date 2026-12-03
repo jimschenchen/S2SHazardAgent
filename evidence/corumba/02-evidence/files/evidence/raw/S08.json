@@ -1,0 +1,68 @@
+{
+  "capture": {
+    "retrieved_at": "2026-12-02T10:23:04.912Z",
+    "url": "https://agenciadenoticias.ms.gov.br/bombeiros-atuam-em-resgate-de-familias-desabrigadas-pela-chuva-em-corumba-defesa-civil-monitora-situacao/",
+    "response": {
+      "content": [
+        {
+          "type": "text",
+          "text": "The live web tool could not open the [requested URL](https://agenciadenoticias.ms.gov.br/bombeiros-atuam-em-resgate-de-familias-desabrigadas-pela-chuva-em-corumba-defesa-civil-monitora-situacao/). The source did not appear in the tool output, so there was no publisher, date, or passage to verify.\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://agenciadenoticias.ms.gov.br/bombeiros-atuam-em-resgate-de-familias-desabrigadas-pela-chuva-em-corumba-defesa-civil-monitora-situacao/\"}]"
+        }
+      ],
+      "isError": false
+    }
+  },
+  "related": [
+    {
+      "retrieved_at": "2026-12-02T10:14:49.217Z",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "As fontes publicadas em 13 de janeiro de 2021 já registravam alagamentos em Corumbá. A Defesa Civil estadual situou as chuvas entre a noite de 12 e a madrugada de 13 de janeiro.\n\n| Publicador | Data visível | Trecho e localização | Fonte |\n|---|---|---|---|\n| Agência de Notícias do Governo de Mato Grosso do Sul | 13 jan. 2021, 10h26 | **Parágrafos 1 e 3.** A Defesa Civil apurava os estragos das chuvas entre a noite de 12 e a madrugada de 13. Os bombeiros já haviam feito mais de 50 atendimentos a famílias desabrigadas. | [Bombeiros atuam em resgate de famílias desabrigadas pela chuva em Corumbá](https://agenciadenoticias.ms.gov.br/bombeiros-atuam-em-resgate-de-familias-desabrigadas-pela-chuva-em-corumba-defesa-civil-monitora-situacao/) |\n| Climatempo | 13 jan. 2021, 05h26, atualizado às 21h09 | **Primeiro parágrafo.** Registra 152,2 mm entre 00h50 e 03h50 e 166,0 mm em 12 horas, da tarde de 12 à madrugada de 13. O parágrafo traz o ano 2020, enquanto a data de publicação e a legenda da imagem indicam 2021. | [Tempestade em Corumbá (MS): chuva de 1 mês em 3 horas](https://www.climatempo.com.br/noticia/2021/01/13/tempestade-em-corumba-ms-chuva-de-1-mes-em-3-horas-7330) |\n| Diário Corumbaense | 13 jan. 2021 | **Fala do superintendente da Defesa Civil.** Ele cita moradias na rota da água, próximas a galerias pluviais ou em terrenos abaixo do nível da rua como locais mais expostos a danos durante chuva forte. | [Volume de chuva foi atípico para curto espaço de tempo](https://diarionline.com.br/?id=122147&s=noticia) |\n| Diário Corumbaense, com informações da Prefeitura de Corumbá | 13 jan. 2021 | **Abertura.** O prefeito decretou situação de emergência após a forte chuva que atingiu a cidade entre a noite de terça-feira, 12, e a manhã de quarta-feira, 13. | [Chuva: prefeito declara Situação de Emergência em Corumbá](https://diarionline.com.br/?id=122149&s=noticia) |\n| Diário Corumbaense | 14 jan. 2021 | **Legenda da foto.** “Chuva forte começou na madrugada de quarta-feira e em pouco tempo alagou vários pontos da cidade”. | [Corumbá teve maior volume de chuva do país em um dia, aponta Inmet](https://diarionline.com.br/?id=122166&s=noticia) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"Corumbá chuva alagamento janeiro 2021 12 13 14 janeiro chuva forte drenagem Corumbá antes de 14 janeiro\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "retrieved_at": "2026-12-02T10:17:31.845Z",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live search returned several **Diário Corumbaense** articles about the January 2021 flooding. No **Conexão MS** result appeared.\n\n1. **Diário Corumbaense — January 13, 2021.** Firefighters and volunteers rescued residents. The article reports “mais de cinquenta chamados de moradores que tiveram as casas inundadas pela enxurrada” (fourth body paragraph). [Bombeiros e voluntários resgatam moradores de áreas alagadas pela chuva](https://diarionline.com.br/?id=122127&s=noticia)\n\n2. **Agência de Notícias do Governo de Mato Grosso do Sul — January 13, 2021, 10:26 a.m.** The state report lists the hardest-hit neighborhoods as “Cristo Redentor, Popular Velha, Aeroporto, Maria Leite e Cravo Vermelho” (third body paragraph). [Bombeiros atuam em resgate de famílias desabrigadas pela chuva em Corumbá; Defesa Civil monitora situação](https://agenciadenoticias.ms.gov.br/bombeiros-atuam-em-resgate-de-familias-desabrigadas-pela-chuva-em-corumba-defesa-civil-monitora-situacao/)\n\n3. **Diário Corumbaense — January 13, 2021.** The report describes “pelo menos três horas de chuva forte, que deixou o centro e bairros da cidade com pontos de alagamento” (opening paragraph). [Chuva deixa Corumbá literalmente “embaixo d’água”](https://diarionline.com.br/?id=122126&s=noticia)\n\n4. **Diário Corumbaense — January 13, 2021.** Mayor Marcelo Iunes declared a state of emergency. The article says the measure took into account “a precipitação de 187,2 mm em menos de 24 horas” (second body paragraph). [Chuva: prefeito declara Situação de Emergência em Corumbá](https://diarionline.com.br/?id=122149&s=noticia)\n\n5. **Diário Corumbaense — January 5, 2021.** During an earlier storm, “Em menos de uma hora, várias regiões da cidade registraram pontos de alagamento, principalmente em ruas” (opening paragraph). [Chuva forte deixa vários pontos de alagamento em Corumbá](https://diarionline.com.br/?id=121972&s=noticia)\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"Corumbá alagamento chuva temporal janeiro 2021 Corumbá Diário Corumbaense Conexão MS antes:2021-01-14 after:2020-12-01\"}]"
+          }
+        ],
+        "isError": false
+      },
+      "query": "Corumbá alagamento chuva temporal janeiro 2021 Corumbá Diário Corumbaense Conexão MS antes:2021-01-14 after:2020-12-01"
+    },
+    {
+      "retrieved_at": "2026-12-02T10:17:59.636Z",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live search found two reports from January 13, 2021, and a January 14 forecast in Campo Grande News’s archive. No relevant result from *Correio do Estado* appeared.\n\n1. **Campo Grande News — January 13, 2021, 10:59.** “O alerta laranja do Inmet tem validade até esta quinta-feira (14) às 10h, em grande parte do Estado.” The passage is in the search excerpt, in the paragraph after the photo caption about an Energisa vehicle in Corumbá. The live tool could not open the exact URL. [Inmet renova alertas de temporais na Capital e todo Estado](https://www.campograndenews.com.br/brasil/cidades/inmet-renova-alertas-de-temporais-na-capital-e-todo-estado)\n\n2. **Agência de Notícias do Governo de Mato Grosso do Sul — January 13, 2021, 10:26.** “Na região da prainha do Porto Geral choveu 158,6 mm e no aeroporto foram mais 123,2 mm”. The passage is in the second body paragraph of the search excerpt. The live tool could not open the exact URL. [Bombeiros atuam em resgate de famílias desabrigadas pela chuva em Corumbá](https://agenciadenoticias.ms.gov.br/bombeiros-atuam-em-resgate-de-familias-desabrigadas-pela-chuva-em-corumba-defesa-civil-monitora-situacao/)\n\n3. **Campo Grande News — January 14, 2021, 06:15.** The listing for “Prepare o guarda-chuva: previsão é de temporal em MS nesta quinta-feira” cites Inmet’s warning of flooding, power outages, lightning, and falling trees. The title, date, and excerpt appear at lines 203–208. [Campo Grande News archive listing](https://www.campograndenews.com.br/buscar/pagina-108?ed=3&fs=&q=alagamento&sd=01%2F01%2F2018)\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"Pantanal Corumbá 13 janeiro 2021 alerta chuvas quinta 14 site:ms.gov.br OR site:correiodoestado.com.br OR site:campograndenews.com.br\"}, {\"type\": \"open_page\", \"url\": \"https://www.campograndenews.com.br/brasil/cidades/inmet-renova-alertas-de-temporais-na-capital-e-todo-estado\"}]"
+          }
+        ],
+        "isError": false
+      },
+      "query": "Pantanal Corumbá 13 janeiro 2021 alerta chuvas quinta 14 site:ms.gov.br OR site:correiodoestado.com.br OR site:campograndenews.com.br"
+    },
+    {
+      "retrieved_at": "2026-12-02T10:27:15.166Z",
+      "url": "https://www.sejusp.ms.gov.br/bombeiros-atuam-em-resgate-de-familias-desabrigadas-pela-chuva-em-corumba-defesa-civil-monitora-situacao/",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The hosted live web tool could not open the exact URL. The requested source did not appear in the tool output, so no date, passage, or locator was available. [Requested SEJUSP page](https://www.sejusp.ms.gov.br/bombeiros-atuam-em-resgate-de-familias-desabrigadas-pela-chuva-em-corumba-defesa-civil-monitora-situacao/)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://www.sejusp.ms.gov.br/bombeiros-atuam-em-resgate-de-familias-desabrigadas-pela-chuva-em-corumba-defesa-civil-monitora-situacao/\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

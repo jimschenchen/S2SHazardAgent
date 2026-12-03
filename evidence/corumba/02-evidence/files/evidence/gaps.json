@@ -1,0 +1,34 @@
+{
+  "gaps": [
+    {
+      "id": "G01",
+      "question_id": "Q01",
+      "description": "No original cutoff-eligible INMET warning polygon/bulletin or official issue/expiry clock, criteria and coverage of Corumbá/Ladário was retrieved. No admitted location-specific rain amount, interval or full 14–17 January coverage was verified. The sampled 13–14 January GFS archive descriptions show initialization and validity only; original release is unverified and the catalog returned no local published precipitation values."
+    },
+    {
+      "id": "G02",
+      "question_id": "Q02",
+      "description": "No original as-issued INMET/CEMADEN/ANA station log with gauge IDs, times and nested windows or post-storm recovery/access status at the issue time was recovered. Keep published totals from separate locations/windows separate; confirm any reported obstruction, water and recurrence with the current shift."
+    },
+    {
+      "id": "G03",
+      "question_id": "Q03",
+      "description": "Current passability, safe inspection points and alternatives for each candidate route, the status of exposed households and emergency facilities, and as-issued route-specific information for rural crossings remain unverified. No route closure or dispatch can be inferred from the storm reports or general susceptibility mapping. Dated Corumbá risk-sector and Corumbá–Ladário map records were located, but direct repository opens did not provide their sectors or geometries."
+    },
+    {
+      "id": "G04",
+      "question_id": "Q04",
+      "description": "No validated rain-on-scar-to-receptor intersection was recovered. Obtain eligible burn geometry and burn severity, a routed drainage link including any culvert or crossing, rain on the contributing area, and corroboration of active runoff, debris or obstruction. No admitted site-scale post-fire response measurement or model was found. Regional fire records cannot establish causal attribution here."
+    },
+    {
+      "id": "G05",
+      "question_id": "Q05",
+      "description": "An as-issued Navy/ANA daily series with reading clocks, common datum, applicable reference legend and official action thresholds, upstream comparison, routing and receptor elevations was not recovered. Verify the latest and recent same-gauge values against the Navy/ANA and determine any backwater effect through reach-specific evidence. Direct retrieval of the Ladário annual Navy table and candidate January newspaper gauge boxes did not return the tables. The 13 January article cited in a search excerpt did not verify the quoted gauge readings in opened passages."
+    },
+    {
+      "id": "G06",
+      "question_id": "Q06",
+      "description": "Actual shift staffing, vehicle availability, communications and road access, duty contacts, dispatch/closure and warning authority, and update schedules for the service window were not supplied or confirmed. Treat 06:00 as the planned first review, with new input after the cutoff timestamped for a separate review. The 2019 contingency plan was located but its exact PDF did not open. The contemporaneous emergency report supplies context, while the original decree text and provisions for the shift were not recovered."
+    }
+  ]
+}

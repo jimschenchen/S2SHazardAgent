@@ -1,0 +1,69 @@
+{
+  "capture": {
+    "retrieved_at": "2026-12-02T10:23:58.582Z",
+    "url": "https://www.researchgate.net/publication/345753659_Nota_tecnica_LASA_-_Area_queimada_Pantanal_situacao_ate_25_de_outubro_2020",
+    "response": {
+      "content": [
+        {
+          "type": "text",
+          "text": "**Nota técnica LASA – Área queimada Pantanal: situação até 25 de outubro 2020**\n\nIssued by the Laboratório de Aplicações de Satélites Ambientais at the Federal University of Rio de Janeiro (LASA‑UFRJ) and hosted on ResearchGate. The report cover is dated **27 October 2020**. [ResearchGate full text](https://www.researchgate.net/publication/345753659_Nota_tecnica_LASA_-_Area_queimada_Pantanal_situacao_ate_25_de_outubro_2020)\n\nOn page 4, Table 2 reports an estimated **4.167 million hectares** burned in the Pantanal from 1 January through 25 October 2020. The table caption states “margem de erro ±20%” (margin of error ±20%).\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://www.researchgate.net/publication/345753659_Nota_tecnica_LASA_-_Area_queimada_Pantanal_situacao_ate_25_de_outubro_2020\"}]"
+        }
+      ],
+      "isError": false
+    }
+  },
+  "related": [
+    {
+      "retrieved_at": "2026-12-02T10:15:42.411Z",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live search returned five relevant sources on the 2020 Pantanal fires. A December 2020 LASA or INPE report did not appear in the results.\n\n| Publisher | Visible date | Relevant passage and locator |\n|---|---|---|\n| LASA/UFRJ, hosted on ResearchGate | 25 October 2020, monitoring cutoff | Figure 1 maps burned areas by month. The note also tracks fire progression in the Amolar region from 1 September to 25 October. [LASA technical note](https://www.researchgate.net/publication/345753659_Nota_tecnica_LASA_-_Area_queimada_Pantanal_situacao_ate_25_de_outubro_2020) |\n| World Heritage Watch | 2022 | The map legend gives **163,193 hectares burned** in the Serra do Amolar region, out of approximately 276,000 hectares. It distinguishes September and October and credits LASA and INPE. [World Heritage Watch Report, PDF p. 23](https://world-heritage-watch.org/content/wp-content/uploads/2022/10/2022-Report_WHW.pdf#page=23) |\n| CEMTEC Mato Grosso do Sul | 2021, bulletin year | The conservation-unit table lists 2020 burned areas of **10,025 ha in Acurizal**, **10,750 ha in Penha**, and **10,475 ha in Reserva Engenheiro Eliezer Batista**, all in Corumbá. It credits LASA. [Boletim de Incêndios, PDF p. 5](https://www.cemtec.ms.gov.br/wp-content/uploads/2022/03/Boletim-Incendios_2021.pdf#page=5) |\n| Universidade Federal de Mato Grosso do Sul | Publication date unavailable in the result | The abstract describes mapping a **346.89 km²** study area around Porto da Manga using Sentinel-2 imagery and INPE fire detections. It identifies 2020 as one of the years with the most fires and mentions burning along Estrada Parque as a possible contributor. [UFMS repository record, abstract](https://repositorio.ufms.br/handle/123456789/10199) |\n| Rede de Proteção da Serra do Amolar, hosted on Liana Anderson’s website | 2021, plan year | The section titled “Histórico de área queimada” maps annual fire recurrence from 2001 to 2020 and compares the 2020 burned area with the historical annual average. [Plano Operativo, PDF p. 18](https://www.liana-anderson.org/uploads/3/1/0/6/31065047/plano_operativo_amolar_setembro2021_compressed.pdf#page=18) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"2020 Pantanal queimadas Corumbá Serra do Amolar 2020 mapeamento área queimada LASA INPE outubro dezembro Corumbá Estrada Parque\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "retrieved_at": "2026-12-02T10:29:58.519Z",
+      "query": "LASA UFRJ 25 outubro 2020 nota técnica área queimada Pantanal 25 outubro 2020 Amolar antes:2021-01-14",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live search found **LASA–UFRJ Technical Note 15/2020**, dated **27 October 2020**, covering burned area in the Pantanal through **25 October 2020**.\n\n1. **LASA–UFRJ technical note, hosted on ResearchGate** · 27 October 2020. On page 8, Figure 5 maps the Amolar region: “Localização e datação das áreas queimadas de 1 de setembro a 25 de outubro na região do Amolar.” [Full technical note](https://www.researchgate.net/publication/345753659_Nota_tecnica_LASA_-_Area_queimada_Pantanal_situacao_ate_25_de_outubro_2020)\n2. **LASA–UFRJ / ALARMES** · No publication date visible in the search result. The *Notas Técnicas* archive lists “Área Queimada Pantanal 2020” under its 2020 heading. [Technical notes archive](https://alarmes.lasa.ufrj.br/notas-tecnicas/)\n3. **Correio Braziliense** · No exact publication date visible in the search result. Under *Municípios*, the article attributes to LASA an estimate of 4,167,000 hectares burned, equivalent to 28% of the Pantanal, through 25 October. [October wildfire coverage](https://www.correiobraziliense.com.br/brasil/2020/10/4885470-pantanal-antes-de-fechar-o-mes-outubro-tem-recorde-de-queimadas.html)\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"LASA UFRJ 25 outubro 2020 nota técnica área queimada Pantanal 25 outubro 2020 Amolar antes:2021-01-14\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "retrieved_at": "2026-12-02T10:34:23.312Z",
+      "url": "https://www.researchgate.net/publication/345753659_Nota_tecnica_LASA_-_Area_queimada_Pantanal_situacao_ate_25_de_outubro_2020",
+      "line": 45,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "**Nota técnica LASA — Área queimada Pantanal: situação até 25 de outubro 2020**\n\n**Publisher:** Laboratório de Aplicações de Satélites Ambientais, Universidade Federal do Rio de Janeiro (LASA-UFRJ). **Visible date:** 27 October 2020, on the report cover at line 67. [ResearchGate full text](https://www.researchgate.net/publication/345753659_Nota_tecnica_LASA_-_Area_queimada_Pantanal_situacao_ate_25_de_outubro_2020)\n\nLine 45 contains the ResearchGate logo. In the report, Table 2 estimates that **4.167 million hectares** burned across the Pantanal from 1 January through 25 October 2020, with a stated margin of error of ±20% (lines 231–233 and 319–340).\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://www.researchgate.net/publication/345753659_Nota_tecnica_LASA_-_Area_queimada_Pantanal_situacao_ate_25_de_outubro_2020\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "retrieved_at": "2026-12-02T10:35:29.783Z",
+      "url": "https://www.correiobraziliense.com.br/brasil/2020/10/4885470-pantanal-antes-de-fechar-o-mes-outubro-tem-recorde-de-queimadas.html",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "**Correio Braziliense** — Bruna Lima’s article was published and updated on October 29, 2020, at 17:36 (line 17). [Pantanal: antes de fechar o mês, outubro tem recorde de queimadas](https://www.correiobraziliense.com.br/brasil/2020/10/4885470-pantanal-antes-de-fechar-o-mes-outubro-tem-recorde-de-queimadas.html)\n\n> “Foram registrados 2.825 focos de incêndio até esta quinta-feira (29/10), maior acumulado para o mês no histórico dos levantamentos”\n\nThe passage appears in the article’s subheading (line 9).\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://www.correiobraziliense.com.br/brasil/2020/10/4885470-pantanal-antes-de-fechar-o-mes-outubro-tem-recorde-de-queimadas.html\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

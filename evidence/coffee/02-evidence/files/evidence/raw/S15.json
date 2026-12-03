@@ -1,0 +1,29 @@
+{
+  "query": "café armazenamento umidade sacas infiltração armazenamento café Embrapa EPAMIG qualidade pós colheita",
+  "retrieved_at": "2026-12-02T10:38:04.844Z",
+  "response": {
+    "content": [
+      {
+        "type": "text",
+        "text": "A busca encontrou cinco resultados sobre umidade, infiltrações e qualidade do café armazenado. Nenhum resultado veio de uma página publicada pela EPAMIG. O artigo da *Coffee Science* inclui um coautor vinculado à instituição.\n\n1. **Agrolink · *Pós-colheita: evite perdas com o controle da umidade no café*.** O resultado indica publicação “no mês passado”. O trecho sobre armazenagem em sacarias ou big bags recomenda manter os sacos fora do contato direto com o chão e corrigir goteiras, infiltrações e portas mal vedadas. [Artigo](https://www.agrolink.com.br/culturas/cafe/noticia/pos-colheita--evite-perdas-com-o-controle-da-umidade-no-cafe_519620.html)\n\n2. **Embrapa, repositório Ainfo · *Manual de segurança e qualidade para a cultura do café*.** A busca indica publicação “há 2,1 anos”. Na seção 2.1.6, p. 23, o manual recomenda manter o café com 11% a 12% de umidade e explica que os grãos podem absorver água do ar em ambientes com umidade relativa elevada. [Manual, seção 2.1.6](https://ainfo.cnptia.embrapa.br/digital/bitstream/item/18217/1/MANUALSEGURANCAQUALIDADEParaaculturadocafe.pdf#page=24)\n\n3. **Embrapa, repositório Alice · *Café: preparo, secagem e armazenamento*.** Data de publicação ausente no trecho retornado. Na seção “Armazenagem de café em coco, pergaminho ou beneficiado”, o capítulo recomenda umidade relativa próxima de 60% no ar entre os grãos para evitar fungos e reumedecimento. [Capítulo, página 23 do PDF](https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1040768/1/Cafe-na-AmazoniaLUISSILVA.pdf#page=23)\n\n4. **Portal Embrapa · *Robustas Amazônicos Finos: quem semeia boas práticas, colhe qualidade*.** A busca indica publicação “há 5,5 anos”. No trecho sobre armazenamento, o artigo recomenda ambiente seco, com umidade próxima de 60% e temperatura entre 20 °C e 25 °C, e orienta manter as sacas afastadas do piso e das paredes. [Artigo](https://www.embrapa.br/busca-de-noticias/-/noticia/62985017/artigo--robustas-amazonicos-finos-quem-semeia-boas-praticas-colhe-qualidade)\n\n5. **Coffee Science · *Operações pós-colheita e qualidade físico-química e sensorial de cafés*.** Abril a junho de 2015. No resumo, os autores analisam em conjunto os efeitos do processamento, da secagem e do armazenamento sobre a qualidade química e sensorial do café. O registro identifica Marcelo Ribeiro Malta como pesquisador vinculado à EPAMIG. [Resumo no repositório Alice](https://www.alice.cnptia.embrapa.br/alice/handle/doc/1039280)\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"café armazenamento umidade sacas infiltração armazenamento café Embrapa EPAMIG qualidade pós colheita\"}]"
+      }
+    ],
+    "isError": false
+  },
+  "request_started_at": "2026-12-02T10:14:05.434Z",
+  "supporting_responses": {
+    "manual": {
+      "url": "https://ainfo.cnptia.embrapa.br/digital/bitstream/item/18217/1/MANUALSEGURANCAQUALIDADEParaaculturadocafe.pdf#page=24",
+      "retrieved_at": "2026-12-02T10:24:51.136Z",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live web tool could not open the [requested PDF at page 24](https://ainfo.cnptia.embrapa.br/digital/bitstream/item/18217/1/MANUALSEGURANCAQUALIDADEParaaculturadocafe.pdf#page=24). The source did not appear in the tool output, so I couldn’t verify its publisher or date or extract a passage.\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://ainfo.cnptia.embrapa.br/digital/bitstream/item/18217/1/MANUALSEGURANCAQUALIDADEParaaculturadocafe.pdf#page=24\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  }
+}

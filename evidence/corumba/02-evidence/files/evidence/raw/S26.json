@@ -1,0 +1,43 @@
+{
+  "capture": {
+    "retrieved_at": "2026-12-02T10:29:39.354Z",
+    "query": "\"Ladário\" \"dezembro\" rio Paraguai 2020 ENCHENTE régua nível dezembro seca 2020 20 centímetros antes:2021-01-14",
+    "response": {
+      "content": [
+        {
+          "type": "text",
+          "text": "The live search did not surface a source confirming a **20 cm reading at Ladário in December 2020**. The two December reports gave readings of 3 cm above the gauge minimum and 4 cm on the gauge, respectively.\n\n| Publisher | Visible publication date | Passage and locator |\n|---|---|---|\n| IMASUL | 15 December 2020 | The opening paragraph says the Ladário gauge was “apenas 3 centímetros acima do limite mínimo.” The section titled “Histórico” reports 19 cm below the minimum on 1 November. [Article](https://www.imasul.ms.gov.br/nivel-do-rio-paraguai-continua-preocupando-e-previsao-e-de-poucas-chuvas-ate-fim-do-ano/) |\n| Imprensa MS | 22 December 2020, 17:47 | The second and third body paragraphs report “o nível estava em 04 cm no local” and give a reading of 6 cm for 1 December. [Article](https://imprensams.com.br/ultimas/2020/12/22/dois-meses-apos-fim-da-estiagem-rio-paraguai-continua-com-nivel-abaixo-do-normal/) |\n| FONASC.CBH | Exact date not shown | On page 16, Figure 2 compares Ladário gauge readings from 2015 to 2020. The 2020 curve ends near 20 cm in **September**. [Technical note, page 16](https://fonasc-cbh.org.br/wp-content/uploads/NotaTecnica_FONASCset20_CTPA_CNRH.pdf#page=16) |\n| Serviço Geológico do Brasil | Exact date not shown | On page 4, Figure 4 compares the 2020 Ladário gauge series with the five most severe low-water periods on record. [Bulletin, page 4](https://www.sgb.gov.br/sace/conteudo/paraguai/pdf/LAD.PDF#page=4) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"\\\"Ladário\\\" \\\"dezembro\\\" rio Paraguai 2020 ENCHENTE régua nível dezembro seca 2020 20 centímetros antes:2021-01-14\"}]"
+        }
+      ],
+      "isError": false
+    }
+  },
+  "related": [
+    {
+      "retrieved_at": "2026-12-02T10:29:20.879Z",
+      "query": "Ladário Corumbá cota 2020 dezembro janeiro 2021 Paraguai boletim hidrológico janeiro 2021 8 12 ANA CPRM Imasul Ladário antes:2021-01-14",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live search did not return a January 8 or January 12, 2021 hydrological bulletin for Ladário. The closest official bulletin returned was dated January 18 and reported a January 1 reading of 20 cm.\n\n| Publisher | Visible date | Passage and locator | Exact URL |\n|---|---|---|---|\n| IMASUL | December 15, 2020 | Opening paragraph. The Ladário gauge was just 3 cm above its minimum reference level. | [IMASUL article](https://www.imasul.ms.gov.br/nivel-do-rio-paraguai-continua-preocupando-e-previsao-e-de-poucas-chuvas-ate-fim-do-ano/) |\n| Imprensa MS | December 22, 2020 | Article body. Citing IMASUL, the article reported little improvement in December and gave 256 cm as the normal level at the Ladário gauge. | [Imprensa MS article](https://imprensams.com.br/ultimas/2020/12/22/dois-meses-apos-fim-da-estiagem-rio-paraguai-continua-com-nivel-abaixo-do-normal/) |\n| Serviço Geológico do Brasil (SGB/CPRM) | January 18, 2021, from the bulletin filename | Page 7, Figure 6 discussion. Ladário’s January 1 level of 20 cm was comparable to readings in several past drought years. | [January 18 bulletin, page 7](https://www.sgb.gov.br/sace/boletins/Paraguai/20210118_17-20210118%20-%20170705.pdf#page=7) |\n| Serviço Geológico do Brasil (SGB/CPRM) | December 2021 | Annual report, §9, p. 34. SGB/CPRM said it had warned from the first week of January that there was a 97% probability of below-normal high-water levels in 2021. | [Annual report, page 34](https://rigeo.sgb.gov.br/jspui/bitstream/doc/22535/3/relatorio_SAH_paraguai_2021%20.pdf#page=34) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"Ladário Corumbá cota 2020 dezembro janeiro 2021 Paraguai boletim hidrológico janeiro 2021 8 12 ANA CPRM Imasul Ladário antes:2021-01-14\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "retrieved_at": "2026-12-02T10:35:02.625Z",
+      "url": "https://diarionline.com.br/static/edicoes/diariocorumbaense-2633.pdf#page=1",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live web tool could not open the requested PDF. No source content, visible date, or passage was available for page 1. [Requested PDF, page 1](https://diarionline.com.br/static/edicoes/diariocorumbaense-2633.pdf#page=1)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://diarionline.com.br/static/edicoes/diariocorumbaense-2633.pdf#page=1\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "retrieved": "2026-12-02T10:20:44.508Z",
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "**Universidade Federal de Juiz de Fora (UFJF)** · 17 April 2026  \n[Nota Técnica — Critérios hidrológicos para adaptação à mudança climática](https://www2.ufjf.br/desa/wp-content/uploads/sites/622/2026/04/NOTA-T%C3%89CNICA.pdf#page=4)\n\n**PDF page 4, §1.1.1 “Juiz de Fora,” lines 78–82.** The note says the Nossa Senhora de Lourdes station “registrou a maior precipitação, de 191 mm (Figura 3), em 23/02/2026.” It estimates a return period of approximately 200 years for the event.\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://www2.ufjf.br/desa/wp-content/uploads/sites/622/2026/04/NOTA-T%C3%89CNICA.pdf#page=4\"}]"
+      }
+    ],
+    "isError": false
+  }
+}

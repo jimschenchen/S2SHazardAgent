@@ -1,0 +1,30 @@
+{
+  "capture": {
+    "retrieved_at": "2026-12-02T10:23:18.016Z",
+    "url": "https://diarionline.com.br/?id=122166&s=noticia",
+    "response": {
+      "content": [
+        {
+          "type": "text",
+          "text": "**Diário Corumbaense** — “Corumbá teve maior volume de chuva do país em um dia, aponta Inmet,” by Rosana Nunes, published January 14, 2021. [Exact article URL](https://diarionline.com.br/?id=122166&s=noticia)\n\n**Passage (line 12):** “No dia, foram registrados 181,4 milímetros de chuva na cidade, diz o Inmet.”\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://diarionline.com.br/?id=122166&s=noticia\"}]"
+        }
+      ],
+      "isError": false
+    }
+  },
+  "related": [
+    {
+      "retrieved_at": "2026-12-02T10:22:10.766Z",
+      "query": "INMET 13/01/2021 Mato Grosso do Sul alerta 14 janeiro Corumbá chuva 13 janeiro 2021 \"Corumbá\" alerta tempestade",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The original INMET alert did not appear in the live search results. Campo Grande News reported that the orange alert covered most of Mato Grosso do Sul until 10 a.m. on 14 January 2021. Diário Corumbaense reported a yellow alert for Corumbá valid through 15 January.\n\n| Publisher | Visible date | Passage and locator | Exact URL |\n|---|---|---|---|\n| Campo Grande News | 13 Jan 2021, 10:59 | “O alerta laranja do Inmet tem validade até esta quinta-feira (14) às 10h, em grande parte do Estado” (paragraph beginning “O alerta laranja do Inmet”). | [Inmet renova alertas de temporais na Capital e todo Estado](https://www.campograndenews.com.br/brasil/cidades/inmet-renova-alertas-de-temporais-na-capital-e-todo-estado) |\n| Diário Corumbaense | 14 Jan 2021 | “há um alerta (amarelo) de perigo potencial de chuvas intensas para a cidade, válido até esta sexta-feira, dia 15” (fourth body paragraph). | [Corumbá teve maior volume de chuva do país em um dia, aponta Inmet](https://diarionline.com.br/?id=122166&s=noticia) |\n| Capital do Pantanal | 14 Jan 2021, 04:06 | “O Instituto Nacional de Meteorologia (Inmet) manteve aviso de chuvas intensas para Mato Grosso do Sul nesta quinta.” (search excerpt). | [Chuvas intensas para Mato Grosso do Sul nesta quinta](https://www.capitaldopantanal.com.br/geral/2021/01/14/chuvas-intensas-para-mato-grosso-do-sul-nesta-quinta) |\n| Diário Corumbaense | 13 Jan 2021 | “O Inmet (Instituto Nacional de Meteorologia) já havia alertado para chuvas intensas em Mato Grosso do Sul.” (paragraph after the photo caption “Rua tomada pela enxurrada na madrugada”). | [Chuva deixa Corumbá literalmente “embaixo d’água”](https://diarionline.com.br/?id=122126&s=noticia) |\n| Agência de Notícias do Governo de Mato Grosso do Sul | 13 Jan 2021, 10:26 | “Na região da prainha do Porto Geral choveu 158,6 mm e no aeroporto foram mais 123,2 mm” (second body paragraph). | [Bombeiros atuam em resgate de famílias desabrigadas pela chuva em Corumbá](https://agenciadenoticias.ms.gov.br/bombeiros-atuam-em-resgate-de-familias-desabrigadas-pela-chuva-em-corumba-defesa-civil-monitora-situacao/) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"INMET 13/01/2021 Mato Grosso do Sul alerta 14 janeiro Corumbá chuva 13 janeiro 2021 \\\"Corumbá\\\" alerta tempestade\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

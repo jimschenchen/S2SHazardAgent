@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "case": "jurua",
+  "task_id": "jurua-flood-watch-prompt-only",
+  "task_version": "1.1.0",
+  "title": "Juruá upstream watch and downstream enquiries · autonomous evidence discovery · Ipixuna time-zone correction",
+  "cutoff_utc": "2021-02-17T05:00:00+00:00",
+  "input_mode": "prompt-only",
+  "language": "en",
+  "prompt_sha256": "69033ebd0e1eaa3d738913a2e61879d779afbebf59ea99384e391c0293e49dfc",
+  "acceptance": {
+    "original": 7,
+    "supplemental": 4.5,
+    "protected": [
+      "J10",
+      "J12"
+    ]
+  },
+  "provenance": {
+    "prompt": "R7 staged Live batch dated 2026-12-01",
+    "issued_task_sha256": "ddb50ddf63a4856592f58303a8c942b5ab6a595f37b4608ad20a55e9886c8b4e",
+    "issued_prompt_sha256": "0d593dbc077303d196465d22a0be7b9c79bc1dc6e7cccb2563b5b09bc43d0fdf",
+    "supplemental_version": "1.1"
+  }
+}

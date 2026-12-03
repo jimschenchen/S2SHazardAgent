@@ -1,0 +1,12 @@
+{
+  "retrieved": "2026-12-02T10:18:45.030Z",
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "**Rádio Itatiaia** · Rômulo Ávila · Published 26 February 2026 at 07:05 (line 6). [Previsão do tempo mostra combo de alertas de chuva para Zona da Mata](https://www.itatiaia.com.br/brasil/sudeste/mg/previsao-do-tempo-mostra-combo-de-alerta-de-chuva-para-zona-da-mata-grande-perigo/)\n\n> “São dois alertas do Inmet ativos.” (line 18)\n\nThe article reports a red rainfall accumulation alert and an orange heavy rain alert. It names Juiz de Fora, Ubá, and Matias Barbosa among the affected municipalities and lists both alerts as ending on 27 February at 23:59 (lines 15–25 and 36–40).\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://www.itatiaia.com.br/brasil/sudeste/mg/previsao-do-tempo-mostra-combo-de-alerta-de-chuva-para-zona-da-mata-grande-perigo/\"}]"
+      }
+    ],
+    "isError": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "retrievals": [
+    {
+      "at": "2026-12-02T10:25:47.003Z",
+      "query": "SEMA Acre UCEGEO relatório hidrometeorológico 15 16 fevereiro 2021 n 030 031 032 Cruzeiro do Sul Rio Juruá",
+      "r": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live search did not return SEMA Acre/UCEGEO hydrometeorological reports **Nos. 030, 031, or 032** for 15–16 February 2021. It returned these related sources.\n\n| Publisher | Visible date | Passage and locator | Exact URL |\n|---|---|---|---|\n| Leis Estaduais, reproducing an Acre state decree | 16 February 2021 | **Decree No. 8,029, recital on 24-hour precipitation.** The decree estimates 75–100 mm of rain in the Juruá basin, including Cruzeiro do Sul, from 12:00 GMT on 15 February to 12:00 GMT on 16 February. | [Decree No. 8,029](https://leisestaduais.com.br/ac/decreto-n-8029-2021-acre-declara-situacao-de-emergencia-nas-areas-dos-municipios-de-rio-branco-sena-madureira-santa-rosa-do-purus-feijo-tarauaca-jordao-cruzeiro-do-sul-porto-walter-mancio-lima-e-rodrigues-alves-afetadas-por-enchentes-e-da-outras-providencias) |\n| MDPI, *Sustainability* | No exact publication date shown | **Paragraph beginning “The floods that affected the state.”** The study reports that the Juruá at Cruzeiro do Sul reached 13.21 m on 14 February, 13.84 m on 15 February, and 14.31 m on 19 February 2021. | [Flood Risk Mapping during the Extreme February 2021 Flood](https://www.mdpi.com/2071-1050/16/7/2999) |\n| Prefeitura de Cruzeiro do Sul | 18 February 2021 | **Opening paragraph.** The municipality reports that the Juruá reached 14.27 m that afternoon, a record for the city at the time. | [Municipal flood update](https://www.cruzeirodosul.ac.gov.br/post/rio-juru%C3%A1-em-cruzeiro-do-sul-atinge-maior-cheia-hist%C3%B3rica-com-marca-de-14-27-metros) |\n| Jovem Pan | 20 February 2021 | **Opening paragraph.** The outlet reports that the Juruá reached 14.31 m at Cruzeiro do Sul on Friday, 19 February. | [Jovem Pan flood coverage](https://jovempan.com.br/brasil/cruzeiro-do-sul-no-acre-tem-quase-30-mil-pessoas-afetadas-pela-cheia-do-rio-jurua/) |\n| SEMA Acre | 8 January 2021, reading date | **Report No. 005, page 8, “Bacia do Juruá.”** The report records 12.85 m at Cruzeiro do Sul, above the 11.80 m alert threshold. | [Hydrometeorological Report No. 005](https://sema.ac.gov.br/wp-content/uploads/2021/01/Relat%C3%B3rio-Hidrometeorol%C3%B3gico_2021_01_08_N005.pdf#page=8) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"SEMA Acre UCEGEO relatório hidrometeorológico 15 16 fevereiro 2021 n 030 031 032 Cruzeiro do Sul Rio Juruá\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

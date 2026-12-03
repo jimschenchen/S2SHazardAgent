@@ -1,0 +1,42 @@
+{
+  "retrievals": [
+    {
+      "at": "2026-12-02T10:14:35.688Z",
+      "r": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live search found records of the 2021 flood in Ipixuna, Amazonas. No result showed a Rio Juruá reading explicitly attributed to the Ipixuna gauge on 16 February 2021.\n\n| Publisher | Visible date | Passage and locator |\n|---|---|---|\n| Governo do Estado do Amazonas | 5 March 2021 | Page 1, Art. 1. The state ratified Ipixuna’s emergency declaration after the Rio Juruá and its tributaries flooded outlying and riverside neighborhoods, as well as rural and Indigenous communities. [State decree](https://www.pge.am.gov.br/wp-content/uploads/2021/03/57-Decreto-de-05-de-marco-de-2021..pdf#page=1) |\n| Diário Oficial dos Municípios do Estado do Amazonas | 26 February 2021 | Page 34, paragraph beginning “CONSIDERANDO que o rio Juruá”. It records a level of 14.02 m at 06:00 on 16 February 2021, 1.02 m above the overflow threshold. The search excerpt does not identify the gauge for that reading. [Municipal gazette](https://diariomunicipalaam.org.br/visualizar-publicacao/20210226#page=34) |\n| Amazonas1 | Exact date not shown | Ipixuna paragraph. The article reports flooding at several points in the urban area and gives the river level as “13,44 centímetros”. The excerpt gives no measurement date. [Amazonas1 article](https://amazonas1.com.br/cheia-leva-municipios-do-am-a-decretar-estado-de-emergencia/) |\n| Agência Nacional de Águas e Saneamento Básico (ANA) | Exact date not shown | Page 5, “IPIXUNA (12520000)”. The chart identifies the Rio Juruá gauge at Ipixuna and plots readings for 2023–2025. [ANA monitoring bulletin](https://www.gov.br/ana/pt-br/sala-de-situacao/purus/boletins/diario/boletim_15_purus_publica-92.pdf#page=5) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"Ipixuna Amazonas Rio Juruá cheia nível estação 16 fevereiro 2021 Defesa Civil comunidades Ipixuna inundação\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "at": "2026-12-02T10:19:50.145Z",
+      "url": "https://diariomunicipalaam.org.br/visualizar-publicacao/20210226",
+      "r": {
+        "content": [
+          {
+            "type": "text",
+            "text": "**Publisher:** Associação Amazonense de Municípios (AAM), Diário Oficial Eletrônico dos Municípios do Estado do Amazonas.\n\n**Exact URL:** [https://diariomunicipalaam.org.br/visualizar-publicacao/20210226](https://diariomunicipalaam.org.br/visualizar-publicacao/20210226)\n\n**Visible date:** 2 December 2026 (page header, line 0). The publication date was unavailable.\n\n**Passage (line 17):** “Para visualizar a publicação solicitada, por favor, insira o captcha abaixo:”\n\nThe live tool opened the exact URL and reached a CAPTCHA. The requested publication did not appear in the retrieved page.\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://diariomunicipalaam.org.br/visualizar-publicacao/20210226\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "at": "2026-12-02T10:26:09.841Z",
+      "query": "\"14,02\" \"16\" \"Cruzeiro do Sul\" fevereiro 2021 Rio Juruá nível",
+      "r": {
+        "content": [
+          {
+            "type": "text",
+            "text": "**Ecos da Notícia reports that the Rio Juruá reached 14.02 m in Cruzeiro do Sul at 6 a.m. on February 16, 2021.** Folha do Acre reports the same level and time, but its article says “terça-feira (15)” even though the publication date is February 16. [Ecos da Notícia](https://ecosdanoticia.net/2021/02/rio-jurua-pode-sofrer-cheia-historica-com-seus-afluentes-transbordados-em-cruzeiro-do-sul/?amp=1) · [Folha do Acre](https://folhadoacre.com.br/cruzeiro-do-sul/rio-jurua-ultrapassa-os-14-metros-e-se-aproxima-de-cheia-historica/)\n\n1. **Ecos da Notícia** · February 2021 in the URL, with a relative date displayed on the page. The opening paragraph reads “medição das 6 horas da manhã dessa terça-feira, 16, o manancial já estava com 14,02 metros.” [Rio Juruá pode sofrer cheia histórica](https://ecosdanoticia.net/2021/02/rio-jurua-pode-sofrer-cheia-historica-com-seus-afluentes-transbordados-em-cruzeiro-do-sul/?amp=1)\n2. **Folha do Acre** · February 16, 2021, 09:52. The opening paragraph gives the reading as “14,02 metros, mais de um metro acima da cota de transbordamento de 13 metros.” [Rio Juruá ultrapassa os 14 metros](https://folhadoacre.com.br/cruzeiro-do-sul/rio-jurua-ultrapassa-os-14-metros-e-se-aproxima-de-cheia-historica/)\n3. **Diário Oficial dos Municípios do Estado do Amazonas** · February 26, 2021. In the Guajará emergency decree on page 34, a recital records “em 16/02/2021, segundo leitura realizada às 06:00 horas, com 14,02 metros.” [Official gazette, page 34](https://diariomunicipalaam.org.br/visualizar-publicacao/20210226#page=34)\n4. **Folha de S.Paulo** · February 17, 2021. A photo caption credited to Rafael Dias reads “O rio Juruá marcou na manhã desta terça 14,02 metros.” [Acre lida com dengue, Covid-19, inundação e crise migratória](https://www1.folha.uol.com.br/amp/cotidiano/2021/02/acre-lida-com-dengue-covid-19-inundacao-e-crise-migratoria-ao-mesmo-tempo.shtml)\n5. **Folha de S.Paulo** · February 22, 2021. The article repeats the Rafael Dias photo caption, which gives the overflow threshold as “13 metros” and says “pelo menos oito cidades do Acre foram afetadas.” [Após enchentes, Bolsonaro assina MP com recursos para defesa civil no Acre](https://www1.folha.uol.com.br/amp/cotidiano/2021/02/apos-enchentes-bolsonaro-assina-mp-com-recursos-para-defesa-civil-no-acre.shtml)\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"\\\"14,02\\\" \\\"16\\\" \\\"Cruzeiro do Sul\\\" fevereiro 2021 Rio Juruá nível\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "url": "https://hubdocafe.cooxupe.com.br/colheita-de-cafe-supera-80-entre-cooperados-da-cooxupe",
+  "retrieved_at": "2026-12-02T10:21:50.275Z",
+  "response": {
+    "content": [
+      {
+        "type": "text",
+        "text": "**Hub do Café (Cooxupé)** published “Colheita de café supera 80% entre cooperados da Cooxupé” on August 19, 2026, and updated it on August 20, 2026. [Exact article URL](https://hubdocafe.cooxupe.com.br/colheita-de-cafe-supera-80-entre-cooperados-da-cooxupe)\n\n> Até o dia 14 de agosto, a colheita de café atingiu 81,1% na área de atuação da Cooxupé.\n\nLocator — opening paragraph, line 30.\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://hubdocafe.cooxupe.com.br/colheita-de-cafe-supera-80-entre-cooperados-da-cooxupe\"}]"
+      }
+    ],
+    "isError": false
+  },
+  "supporting_responses": {
+    "matas26": {
+      "query": "2026 agosto colheita \"Matas de Minas\" café 2026 agosto 26 colhido Emater Cooxupé Conab 2026",
+      "retrieved_at": "2026-12-02T10:23:06.220Z",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "Cooxupé’s figures published on August 26, 2026 put the Matas de Minas coffee harvest at **75% as of August 21**, compared with **87.5% across the regions it monitors**. The search returned August 26 coverage citing Cooxupé. It did not surface Cooxupé’s own August 26 page or an August harvest update published by Emater-MG or Conab.\n\n| Publisher | Visible date | Passage and locator | Exact URL |\n|---|---|---|---|\n| Centro do Comércio do Café do Estado de Minas Gerais | 26 Aug 2026 | “Matas de Minas: 75%” under *Andamento da colheita dos cooperados da Cooxupé*. | [https://cccmg.com.br/destaque/cooperados-da-cooxupe-chegam-a-875-da-colheita-de-cafe/](https://cccmg.com.br/destaque/cooperados-da-cooxupe-chegam-a-875-da-colheita-de-cafe/) |\n| Notícias Agrícolas | 26 Aug 2026, 12:17 | “A colheita de café chegou a 87,5% entre os cooperados da Cooxupé até o dia 21 de agosto.” Opening paragraph. | [https://www.noticiasagricolas.com.br/noticias/cafe/427008-cooperados-da-cooxupe-chegam-a-87-5-da-colheita-de-cafe.amp.html](https://www.noticiasagricolas.com.br/noticias/cafe/427008-cooperados-da-cooxupe-chegam-a-87-5-da-colheita-de-cafe.amp.html) |\n| Portal do Agronegócio | 27 Aug 2026, 10:30 | “Nas Matas de Minas, um quarto da colheita ainda precisava ser concluído até 21 de agosto.” Under *Matas de Minas concentra maior área a ser colhida*. | [https://www.portaldoagronegocio.com.br/agricultura/cafe/noticias/colheita-de-cafe-alcanca-87-5-entre-cooperados-da-cooxupe](https://www.portaldoagronegocio.com.br/agricultura/cafe/noticias/colheita-de-cafe-alcanca-87-5-entre-cooperados-da-cooxupe) |\n| Hub do Café (Cooxupé) | 19 Aug 2026 | “Matas de Minas: 70%” under *Andamento da colheita de café dos cooperados da Cooxupé*. Figures through August 14. | [https://hubdocafe.cooxupe.com.br/colheita-de-cafe-supera-80-entre-cooperados-da-cooxupe](https://hubdocafe.cooxupe.com.br/colheita-de-cafe-supera-80-entre-cooperados-da-cooxupe) |\n| Hub do Café (Cooxupé) | 2 Sep 2026 | “Matas de Minas: 80%” under *Andamento da colheita de café na área de atuação da cooperativa*. Figures through August 28. | [https://hubdocafe.cooxupe.com.br/colheita-de-cafe-supera-90-entre-cooperados-da-cooxupe/](https://hubdocafe.cooxupe.com.br/colheita-de-cafe-supera-90-entre-cooperados-da-cooxupe/) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"2026 agosto colheita \\\"Matas de Minas\\\" café 2026 agosto 26 colhido Emater Cooxupé Conab 2026\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    "t19table": {
+      "url": "https://hubdocafe.cooxupe.com.br/colheita-de-cafe-supera-80-entre-cooperados-da-cooxupe",
+      "line": 41,
+      "retrieved_at": "2026-12-02T10:33:40.479Z",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "**Hub do Café (Cooxupé)** published the article on August 19, 2026, and updated it on August 20, 2026.\n\n> “Matas de Minas: 70%” (line 41)\n\nThe article reports that by August 14, the coffee harvest was 81.1% complete across Cooxupé’s operating area (lines 30 and 45). [Colheita de café supera 80% entre cooperados da Cooxupé](https://hubdocafe.cooxupe.com.br/colheita-de-cafe-supera-80-entre-cooperados-da-cooxupe)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://hubdocafe.cooxupe.com.br/colheita-de-cafe-supera-80-entre-cooperados-da-cooxupe\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    "survey14copies": {
+      "query": "\"81,1%\" \"14 de agosto\" Cooxupé \"Cerrado Mineiro\" \"São Paulo\" 19/08/2026 colheita levantamento tabela",
+      "retrieved_at": "2026-12-02T10:33:27.282Z",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "Cooxupé’s own publication, Hub do Café, appeared in the live search. It reported **81.1% harvested as of 14 August 2026**, with **76.1% in Cerrado Mineiro** and **86.4% in São Paulo**.\n\n1. **Hub do Café (Cooxupé)** · 19 August 2026, updated 20 August 2026. Under “Andamento da colheita de café dos cooperados da Cooxupé,” the regional breakdown lists Sul de Minas at 84.2%, Cerrado Mineiro at 76.1%, Matas de Minas at 70%, and São Paulo at 86.4%. [Colheita de café supera 80% entre cooperados da Cooxupé](https://hubdocafe.cooxupe.com.br/colheita-de-cafe-supera-80-entre-cooperados-da-cooxupe)\n2. **Revista Cafeicultura** · 19 August 2026. The subtitle says the weekly survey covers more than 370 municipalities in the coffee-growing regions of Minas Gerais and São Paulo. [Colheita de café supera 80% entre cooperados da Cooxupé](https://revistacafeicultura.com.br/colheita-de-cafe-supera-80-entre-cooperados-da-cooxupe/)\n3. **Notícias Agrícolas (Reuters)** · 19 August 2026. The opening paragraph reports that the harvest rose 6.5 percentage points in a week, from 74.6% to 81.1%. [Colheita de café da Cooxupé alcança 81,1%](https://www.noticiasagricolas.com.br/noticias/cafe/426659-colheita-de-cafe-da-cooxupe-alcanca-811.html)\n4. **Portal do Agronegócio** · 19 August 2026. Under “São Paulo apresenta o maior avanço da colheita,” the article identifies São Paulo as the furthest along at 86.4%, followed by Sul de Minas at 84.2%. [Colheita de café supera 80% nas áreas da Cooxupé em Minas Gerais e São Paulo](https://www.portaldoagronegocio.com.br/agricultura/cafe/noticias/colheita-de-cafe-supera-80-nas-areas-da-cooxupe-em-minas-gerais-e-sao-paulo)\n5. **Muzambinho.com** · 19 August 2026. Under “Média Mogiana e Sul de Minas lideram o encerramento dos trabalhos,” the article reports that Sul de Minas advanced from 78.1% to 84.2% in one week. [Colheita de café na área de atuação da Cooxupé ultrapassa 80% da safra](https://muzambinho.com.br/2026/08/19/colheita-de-cafe-na-area-de-atuacao-da-cooxupe-ultrapassa-80-da-safra/)\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"\\\"81,1%\\\" \\\"14 de agosto\\\" Cooxupé \\\"Cerrado Mineiro\\\" \\\"São Paulo\\\" 19/08/2026 colheita levantamento tabela\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  }
+}

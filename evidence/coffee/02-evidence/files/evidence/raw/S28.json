@@ -1,0 +1,13 @@
+{
+  "url": "https://difundir.com.br/site/c_mostra_release.php?emp=3518&num_release=321485&ori=H",
+  "retrieved_at": "2026-12-02T10:24:08.212Z",
+  "response": {
+    "content": [
+      {
+        "type": "text",
+        "text": "**Cooperados da Cooxupé chegam a 87,5% da colheita de café**\n\nPublished by **DIFUNDIR** on **27 August 2026** (line 49). The release credits Phábrica de Ideias (line 51).\n\n> A colheita de café chegou a 87,5% entre os cooperados da Cooxupé até o dia 21 de agosto.\n\n[Open the release at the exact requested URL](https://difundir.com.br/site/c_mostra_release.php?emp=3518&num_release=321485&ori=H). The passage appears on line 39.\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://difundir.com.br/site/c_mostra_release.php?emp=3518&num_release=321485&ori=H\"}]"
+      }
+    ],
+    "isError": false
+  }
+}

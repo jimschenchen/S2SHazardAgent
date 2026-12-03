@@ -1,0 +1,28 @@
+{
+  "captures": [
+    {
+      "retrieved": "2026-12-02T10:27:00.296Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "**EXAME** · Published February 26, 2026, at 13:04 (line 27).\n\n> Um novo alerta emitido no começo da semana classifica a região como zona de risco até sexta-feira, 27.\n\nLine 30 of the article, [Após chuvas fortes, Juiz de Fora segue em estado de alerta; veja previsão](https://exame.com/brasil/apos-chuvas-fortes-juiz-de-fora-segue-em-estado-de-alerta-veja-previsao/).\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://exame.com/brasil/apos-chuvas-fortes-juiz-de-fora-segue-em-estado-de-alerta-veja-previsao/\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "retrieved": "2026-12-02T10:18:00.639Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "A busca encontrou cinco fontes sobre a previsão de chuva e nebulosidade em Juiz de Fora e na Zona da Mata em 26 e 27 de fevereiro de 2026.\n\n| Publicador | Data visível | Trecho e localização | URL exata |\n|---|---|---|---|\n| **R7 · JR na TV** | 26/02/2026, 20h55 | No texto abaixo do vídeo, “a chuva começa a diminuir nesta sexta, mas ainda pode haver temporais”. | [Previsão do Tempo](https://noticias.r7.com/jr-na-tv/video/previsao-do-tempo-juiz-de-fora-mg-pode-ter-temporais-a-qualquer-hora-nesta-sexta-27-26022026/) |\n| **SIMGE · Sisema** | 26/02/2026 | Na previsão de nível 1, Juiz de Fora aparece entre as microrregiões com risco de chuva intensa e rajadas. O parágrafo de tendência prevê redução acentuada dos volumes na Zona da Mata a partir da noite de sexta (27). | [Boletim do SIMGE](https://simge.mg.gov.br/busca?_com_liferay_portal_search_web_search_results_portlet_SearchResultsPortlet_INSTANCE_ozdk_assetEntryId=9918463&_com_liferay_portal_search_web_search_results_portlet_SearchResultsPortlet_INSTANCE_ozdk_mvcPath=%2Fview_content.jsp&_com_liferay_portal_search_web_search_results_portlet_SearchResultsPortlet_INSTANCE_ozdk_redirect=%2Fweb%2Fsimge%2Fbusca%3Fdelta%3D60%26start%3D3&_com_liferay_portal_search_web_search_results_portlet_SearchResultsPortlet_INSTANCE_ozdk_type=content&p_l_back_url=%2Fweb%2Fsimge%2Fbusca%3Fdelta%3D60%26start%3D3&p_l_back_url_title=Busca&p_p_id=com_liferay_portal_search_web_search_results_portlet_SearchResultsPortlet_INSTANCE_ozdk&p_p_lifecycle=0&p_p_mode=view&p_p_state=maximized) |\n| **Tribuna de Minas** | 26/02/2026, 15h46 | No parágrafo sobre quinta-feira (26), “o céu permanece mais fechado”, com possibilidade de chuva contínua ao longo do dia. | [Alerta de chuva persistente em Juiz de Fora](https://tribunademinas.com.br/noticias/previsao-do-tempo-mg/26-02-2026/inmet-e-simge-alertam-para-chuva-persistente-e-acumulados-elevados-em-juiz-de-fora.html) |\n| **Exame** | 26/02/2026, 13h04 | No item “Sexta-feira, 27”, a previsão atribuída ao Climatempo indica “6,9 mm com chuvas rápidas ao longo do dia”. | [Previsão para Juiz de Fora](https://exame.com/brasil/apos-chuvas-fortes-juiz-de-fora-segue-em-estado-de-alerta-veja-previsao/) |\n| **Instituto Nacional de Meteorologia (INMET)** | 26/02/2026, 18h26 | No parágrafo sobre a Zona de Convergência do Atlântico Sul, o boletim prevê “uma grande faixa de nebulosidade e chuvas” que abrangeria o norte e o leste do Sudeste no fim de semana. | [Boletim regional do INMET](https://portal.inmet.gov.br/noticias/previs%25C3%25A3o-de-chuvas-intensas-no-esp%25C3%25ADrito-santo-e-bahia-no-%25C3%25BAltimo-final-de-semana-de-fevereiro) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"26 27 fevereiro 2026 previsão nebulosidade Juiz de Fora chuva sexta 27 fevereiro 2026 26/02\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

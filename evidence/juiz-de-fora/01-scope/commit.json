@@ -1,0 +1,12 @@
+{
+  "attempt": 1,
+  "files": {
+    "evidence/discovery-plan.json": "c166ecc1c12b58bb214cab39aca7746433b2b4a81901590edf4d203e29e57551",
+    "scope.json": "0ad520190ffa043e5e05b5ea64dd98f4064416f2df47dcd33566ba88db2b96b8"
+  },
+  "prompt_sha256": "8d94eb483b771a71141fde45f527a4e6845d120fa267831405a9b752ace79027",
+  "result_sha256": "8229680140230b2177de7782ac9fe3ff62bbfb39ff335eb484e2861754f9f99c",
+  "run_lock_sha256": "49be65c8b317dad71074f361e7b5b00ccab4b7848ebffec0e18c0f3df3eb9557",
+  "stage": "scope",
+  "upstream": {}
+}

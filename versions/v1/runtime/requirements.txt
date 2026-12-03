@@ -1,0 +1,14 @@
+# Capability dependencies, not a frozen experiment environment.
+# Freeze the resolved environment when preparing Step 3.
+numpy
+pandas
+xarray
+netCDF4
+matplotlib
+psycopg[binary]
+supabase
+openai
+Pillow
+weasyprint
+# Optional GRIB support: cfgrib plus system ecCodes.
+# PDF additionally requires Pango/Cairo and suitable fonts.

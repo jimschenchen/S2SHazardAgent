@@ -1,0 +1,43 @@
+{
+  "retrievals": [
+    {
+      "at": "2026-12-02T10:18:58.768Z",
+      "query": "site:gov.br inmet \"16/02/2021\" chuva Acre aviso",
+      "r": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live search did not surface an INMET rain warning for Acre dated 16 February 2021. It returned these related official sources.\n\n| Publisher | Visible date | Passage and locator | Exact URL |\n|---|---|---|---|\n| Diário Oficial do Estado do Acre | 16 February 2021 | The decree cites a forecast from CPTEC/INPE, INMET and FUNCEME indicating a higher probability of above-normal rainfall across much of northern Brazil, including Acre. Issue 12,982, p. 2, decree recitals. | [Diário Oficial, p. 2](https://agencia.ac.gov.br/wp-content/uploads/2021/02/DO16135248803656-1.pdf#page=2) |\n| Secretaria de Estado de Meio Ambiente do Acre | 16–22 February 2021 (forecast period) | The technical note cites a NOAA/NCEP-GFS forecast of up to 100 mm of rain over the week in both western and eastern Acre. Technical Note 03, p. 2, text preceding Figure 3. | [Technical note, p. 2](https://sema.ac.gov.br/wp-content/uploads/2021/02/NOTA_TECNICA_03_20210216_SITUA%C3%87%C3%83O-DE-INUNDA%C3%87%C3%95ES-NO-ESTADO-DO-ACRE-EM-FEVEREIRO-DE-2021.pdf#page=2) |\n| Secretaria de Estado de Meio Ambiente do Acre | 16 February 2021 (end of measurement period) | The satellite-based bulletin estimates up to 150 mm of rain upstream of Tarauacá in the 24 hours ending at 12:00 GMT. P. 1, “Bacia do Tarauacá e Envira.” | [Rainfall monitoring bulletin, p. 1](https://sema.ac.gov.br/wp-content/uploads/2021/02/16_02_INFORMATIVO-HIDROESTIMADOR-FEVEREIRO-2021_FINAL.pdf#page=1) |\n| Prefeitura de Rio Branco | 16 February 2021 | At 6 a.m., the Rio Acre measured 15.52 m in the capital, 1.52 m above flood stage. “Boletim Rio Acre 16/02/2021,” opening paragraph. | [Rio Acre bulletin](https://www.riobranco.ac.gov.br/noticias/3750/) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"site:gov.br inmet \\\"16/02/2021\\\" chuva Acre aviso\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "at": "2026-12-02T10:30:41.941Z",
+      "url": "https://sema.ac.gov.br/wp-content/uploads/2021/02/16_02_INFORMATIVO-HIDROESTIMADOR-FEVEREIRO-2021_FINAL.pdf",
+      "r": {
+        "content": [
+          {
+            "type": "text",
+            "text": "**Informativo Hidroestimador**  \n**Publisher:** Acre’s Centro Integrado de Geoprocessamento e Monitoramento Ambiental (CIGMA/SEMA)  \n**Visible date:** 16 February 2021\n\nThe bulletin reports estimated 24-hour rainfall of up to 150 mm upstream of Tarauacá, in the area influenced by the Muru and Tarauacá rivers. The estimate covers 12:00 GMT on 15 February to 12:00 GMT on 16 February 2021. Page 1, extracted lines 13–17. [Open the PDF](https://sema.ac.gov.br/wp-content/uploads/2021/02/16_02_INFORMATIVO-HIDROESTIMADOR-FEVEREIRO-2021_FINAL.pdf)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://sema.ac.gov.br/wp-content/uploads/2021/02/16_02_INFORMATIVO-HIDROESTIMADOR-FEVEREIRO-2021_FINAL.pdf\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "at": "2026-12-02T10:30:41.941Z",
+      "url": "https://sema.ac.gov.br/wp-content/uploads/2021/02/16_02_INFORMATIVO-HIDROESTIMADOR-FEVEREIRO-2021_FINAL.pdf",
+      "r": {
+        "content": [
+          {
+            "type": "text",
+            "text": "**Informativo Hidroestimador**  \n**Publisher:** Acre’s Centro Integrado de Geoprocessamento e Monitoramento Ambiental (CIGMA/SEMA)  \n**Visible date:** 16 February 2021\n\nThe bulletin reports estimated 24-hour rainfall of up to 150 mm upstream of Tarauacá, in the area influenced by the Muru and Tarauacá rivers. The estimate covers 12:00 GMT on 15 February to 12:00 GMT on 16 February 2021. Page 1, extracted lines 13–17. [Open the PDF](https://sema.ac.gov.br/wp-content/uploads/2021/02/16_02_INFORMATIVO-HIDROESTIMADOR-FEVEREIRO-2021_FINAL.pdf)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://sema.ac.gov.br/wp-content/uploads/2021/02/16_02_INFORMATIVO-HIDROESTIMADOR-FEVEREIRO-2021_FINAL.pdf\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

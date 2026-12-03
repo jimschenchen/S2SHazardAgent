@@ -1,0 +1,12 @@
+{
+  "retrieved": "2026-12-02T10:16:49.758Z",
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "The live search returned five relevant sources. No publication from ANA or the Serviço Geológico do Brasil (SGB) appeared in the results.\n\n| Publisher | Visible date | Passage and locator |\n|---|---|---|\n| Cemaden | 12 March 2026, bulletin date shown in the URL | The slide covering 23–26 February lists the Paraibuna flood level at **6.6 m**, with a normal range of **1.5–2 m**. [Bulletin, p. 32, “Atuação do Cemaden”](https://www.gov.br/cemaden/pt-br/assuntos/monitoramento/boletim-de-impactos/boletim-de-impactos-de-extremos-de-origem-hidro-geo-climatico-em-atividades-estrategicas-para-o-brasil-2013-12-03-2026-ano-09-no-88/88-reuniao-impactos-marco-2026.pdf#page=32) |\n| Folha de S.Paulo | 26 February 2026 | The subheadline puts the Paraibuna at **4 m**. The opening paragraphs report that the storm on the night of 25 February flooded roads and the basement of the Hospital de Pronto Socorro. [Subheadline and opening paragraphs](https://www1.folha.uol.com.br/cotidiano/2026/02/novo-temporal-em-juiz-de-fora-mg-inunda-hospital-e-causa-desmoronamentos.shtml) |\n| Rádio Itatiaia | 25 February 2026, 22:25 | The opening paragraph attributes the **4 m** reading on the evening of 25 February to the Juiz de Fora city government. [Opening paragraph](https://www.itatiaia.com.br/brasil/sudeste/mg/rio-paraibuna-chega-a-4-metros-e-prefeitura-de-juiz-de-fora-alerta-para-situacao-critica/) |\n| CNN Brasil | 24 February 2026, updated 26 February at 10:32 | The article reports that the Paraibuna overflowed and that, according to the city government, accumulated rainfall had reached **584 mm** by midnight. [Opening paragraphs](https://www.cnnbrasil.com.br/nacional/sudeste/mg/caos-em-mg-temporais-deixam-juiz-de-fora-em-calamidade-publica/) |\n| INMET | February 2026 reporting period | The report records **752.4 mm** for the month in Juiz de Fora and identifies 23–26 February as the extreme rainfall event. [Meteorological highlights, p. 5](https://portal.inmet.gov.br/uploads/notastecnicas/Destaques-Meteorol%C3%B3gicos-de-Fevereiro-2026.pdf#page=5) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"Juiz de Fora Rio Paraibuna nível transbordamento alagamento 26 fevereiro 2026 chuva ANA SGB 26/02\"}]"
+      }
+    ],
+    "isError": false
+  }
+}

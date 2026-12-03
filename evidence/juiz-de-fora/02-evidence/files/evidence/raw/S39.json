@@ -1,0 +1,40 @@
+{
+  "captures": [
+    {
+      "retrieved": "2026-12-02T10:25:49.949Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live search returned ANEEL’s PRODIST Module 3 annex and a provision on islanded operation. The results did not identify a Module 3 revision specifically dated 2025.\n\n| Publisher | Source and exact URL | Visible date | Passage and locator |\n|---|---|---|---|\n| ANEEL | [PRODIST Module 3, Annex III, v8 PDF](https://www2.aneel.gov.br/cedoc/aren2021956_prodist_modulo_3_v8.pdf#page=16) | Parent resolution dated 7 December 2021 | **Page 16, item 85.** If a generating station is allowed to operate in island mode, the operating agreement must set the conditions in accordance with PRODIST Module 4. |\n| ANEEL | [Regras e Procedimentos de Distribuição (Prodist)](https://www.gov.br/aneel/pt-br/centrais-de-conteudos/procedimentos-regulatorios/prodist) | Published 8 February 2022. Updated 21 May 2026. | **“Procedimento de Distribuição - Prodist.”** The Module 3 entry links to the current version and the version history. |\n| ANEEL | [PRODIST Module 3, Annex III](https://www2.aneel.gov.br/cedoc/aren2021956_2_2.pdf#page=1) | Parent resolution dated 7 December 2021 | **Page 1, section 3.0, item 1.** Sections 3.1 and 3.2 cover connection requirements for distributed micro- and minigeneration and for generating stations, respectively. |\n| ANEEL | [Resolução Normativa ANEEL nº 956](https://www2.aneel.gov.br/cedoc/ren2021956.pdf#page=1) | 7 December 2021 | **Page 1, art. 1, III.** Annex III is Module 3, covering connection to the electricity distribution system. |\n| Diário Oficial da União | [Official publication of Resolução Normativa ANEEL nº 956](https://www2.aneel.gov.br/cedoc/pubren2021956.pdf#page=1) | 15 December 2021 | **Issue 235, art. 1, III.** The published text lists Annex III as “Módulo 3 - Acesso ao Sistema de Distribuição.” |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"site:gov.br/aneel PRODIST Módulo 3 revisão acesso distribuição ilhamento 2025 Resolução Normativa 956 anexo\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "retrieved": "2026-12-02T10:31:19.264Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live web tool could not open the [requested PDF, page 16](https://www2.aneel.gov.br/cedoc/aren2021956_prodist_modulo_3_v8.pdf#page=16). No results were available, so I couldn’t verify the publisher or visible date or provide a passage.\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://www2.aneel.gov.br/cedoc/aren2021956_prodist_modulo_3_v8.pdf#page=16\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "retrieved": "2026-12-02T10:31:06.574Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The hosted public-web lookup did not complete within the relay budget. No source was verified."
+          }
+        ],
+        "isError": true
+      }
+    }
+  ]
+}

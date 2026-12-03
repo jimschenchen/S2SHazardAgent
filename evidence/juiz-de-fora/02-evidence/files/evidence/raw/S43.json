@@ -1,0 +1,28 @@
+{
+  "captures": [
+    {
+      "retrieved": "2026-12-02T10:30:10.255Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "**Cemig** · February 26, 2026 (line 28)\n\n> “suspendeu os cortes por inadimplência aos clientes do município até que as condições retomem à normalidade.” (Line 31)\n\n[Cemig article on the suspension of power shutoffs in Juiz de Fora](https://www.cemig.com.br/noticia/imprensa/cemig-suspende-cortes-por-inadimplencia-em-juiz-de-fora-apos-fortes-chuvas/)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://www.cemig.com.br/noticia/imprensa/cemig-suspende-cortes-por-inadimplencia-em-juiz-de-fora-apos-fortes-chuvas/\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "retrieved": "2026-12-02T10:23:13.671Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live search found two Cemig updates on power restoration in Juiz de Fora after the late-February 2026 storms, plus three related sources.\n\n| Publisher | Visible date | Passage and locator | Source |\n|---|---|---|---|\n| Cemig | 25 February 2026 | Cemig brought in crews from other parts of Minas Gerais and prioritized emergency calls, essential facilities, and critical areas. Access to landslide sites depended on safety assessments. Opening paragraphs. | [Cemig informa sobre situação do fornecimento de energia em Juiz de Fora e região](https://www.cemig.com.br/noticia/imprensa/cemig-informa-sobre-situacao-do-fornecimento-de-energia-em-juiz-de-fora-e-regiao/) |\n| Cemig | 26 February 2026 | More than 230 engineers, technicians, and electricians were working in the field to restore power and secure the grid. Section “Mobilização nas ruas.” | [Cemig suspende cortes por inadimplência em Juiz de Fora após fortes chuvas](https://www.cemig.com.br/noticia/imprensa/cemig-suspende-cortes-por-inadimplencia-em-juiz-de-fora-apos-fortes-chuvas/) |\n| Cemig Geração e Transmissão S.A. | Event period 23–25 February 2026 | The meteorological report attributes heavy rainfall, thunderstorms, and strong winds to a cold front and a surface trough. PDF page 97, section “Descrição do evento meteorológico.” | [Laudo Meteorológico](https://www.cemig.com.br/wp-content/uploads/2026/05/RelatorioISE_23022026.pdf#page=97) |\n| Cemig | 8 October 2026 on the article, 25 February 2026 in the news archive | The article reports about 229.9 mm of rain in Juiz de Fora from 22 to 24 February and warns of electrical hazards in flooded areas. Opening two paragraphs. | [Cemig alerta para cuidados com áreas alagadas após tempestades na Zona da Mata](https://www.cemig.com.br/noticia/imprensa/cemig-alerta-para-cuidados-com-areas-alagadas-apos-tempestades-na-zona-da-mata/) · [Cemig news archive](https://www.cemig.com.br/noticia/page/12/) |\n| Cemig | 9 February 2026 | Cemig explains that restoration priorities account for public safety, essential services, the extent of an outage, and the number of customers affected. Opening paragraphs. | [Entenda como a Cemig define prioridades no restabelecimento da energia](https://www.cemig.com.br/noticia/imprensa/entenda-como-a-cemig-define-prioridades-no-restabelecimento-da-energia/) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"site:cemig.com.br Juiz de Fora fevereiro 2026 chuva restabelecimento energia Zona da Mata Cemig\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

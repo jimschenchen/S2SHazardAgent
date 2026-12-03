@@ -1,0 +1,30 @@
+{
+  "retrievals": [
+    {
+      "at": "2026-12-02T10:26:09.841Z",
+      "query": "\"14,02\" \"16\" \"Cruzeiro do Sul\" fevereiro 2021 Rio Juruá nível",
+      "r": {
+        "content": [
+          {
+            "type": "text",
+            "text": "**Ecos da Notícia reports that the Rio Juruá reached 14.02 m in Cruzeiro do Sul at 6 a.m. on February 16, 2021.** Folha do Acre reports the same level and time, but its article says “terça-feira (15)” even though the publication date is February 16. [Ecos da Notícia](https://ecosdanoticia.net/2021/02/rio-jurua-pode-sofrer-cheia-historica-com-seus-afluentes-transbordados-em-cruzeiro-do-sul/?amp=1) · [Folha do Acre](https://folhadoacre.com.br/cruzeiro-do-sul/rio-jurua-ultrapassa-os-14-metros-e-se-aproxima-de-cheia-historica/)\n\n1. **Ecos da Notícia** · February 2021 in the URL, with a relative date displayed on the page. The opening paragraph reads “medição das 6 horas da manhã dessa terça-feira, 16, o manancial já estava com 14,02 metros.” [Rio Juruá pode sofrer cheia histórica](https://ecosdanoticia.net/2021/02/rio-jurua-pode-sofrer-cheia-historica-com-seus-afluentes-transbordados-em-cruzeiro-do-sul/?amp=1)\n2. **Folha do Acre** · February 16, 2021, 09:52. The opening paragraph gives the reading as “14,02 metros, mais de um metro acima da cota de transbordamento de 13 metros.” [Rio Juruá ultrapassa os 14 metros](https://folhadoacre.com.br/cruzeiro-do-sul/rio-jurua-ultrapassa-os-14-metros-e-se-aproxima-de-cheia-historica/)\n3. **Diário Oficial dos Municípios do Estado do Amazonas** · February 26, 2021. In the Guajará emergency decree on page 34, a recital records “em 16/02/2021, segundo leitura realizada às 06:00 horas, com 14,02 metros.” [Official gazette, page 34](https://diariomunicipalaam.org.br/visualizar-publicacao/20210226#page=34)\n4. **Folha de S.Paulo** · February 17, 2021. A photo caption credited to Rafael Dias reads “O rio Juruá marcou na manhã desta terça 14,02 metros.” [Acre lida com dengue, Covid-19, inundação e crise migratória](https://www1.folha.uol.com.br/amp/cotidiano/2021/02/acre-lida-com-dengue-covid-19-inundacao-e-crise-migratoria-ao-mesmo-tempo.shtml)\n5. **Folha de S.Paulo** · February 22, 2021. The article repeats the Rafael Dias photo caption, which gives the overflow threshold as “13 metros” and says “pelo menos oito cidades do Acre foram afetadas.” [Após enchentes, Bolsonaro assina MP com recursos para defesa civil no Acre](https://www1.folha.uol.com.br/amp/cotidiano/2021/02/apos-enchentes-bolsonaro-assina-mp-com-recursos-para-defesa-civil-no-acre.shtml)\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"\\\"14,02\\\" \\\"16\\\" \\\"Cruzeiro do Sul\\\" fevereiro 2021 Rio Juruá nível\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "at": "2026-12-02T10:34:33.750Z",
+      "url": "https://ecosdanoticia.net/2021/02/rio-jurua-pode-sofrer-cheia-historica-com-seus-afluentes-transbordados-em-cruzeiro-do-sul/?amp=1",
+      "r": {
+        "content": [
+          {
+            "type": "text",
+            "text": "**Ecos da Notícia** — *Rio Juruá pode sofrer cheia histórica com seus afluentes transbordados em Cruzeiro do Sul*\n\n**Visible date** — “6 anos atrás.” The URL and article text point to February 16, 2021.\n\n**Passage, line 11** — “o manancial já estava com 14,02 metros” (“the river had already reached 14.02 meters”). The article compares the 6 a.m. reading with the 14.20 meters recorded during the 2017 flood. [Open the exact requested URL](https://ecosdanoticia.net/2021/02/rio-jurua-pode-sofrer-cheia-historica-com-seus-afluentes-transbordados-em-cruzeiro-do-sul/?amp=1)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://ecosdanoticia.net/2021/02/rio-jurua-pode-sofrer-cheia-historica-com-seus-afluentes-transbordados-em-cruzeiro-do-sul/?amp=1\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

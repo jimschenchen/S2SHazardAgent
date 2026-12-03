@@ -1,0 +1,12 @@
+{
+  "retrieved": "2026-12-02T10:24:56.073Z",
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "**Rádio Itatiaia** · Published February 25, 2026 at 22:25 (line 6). [Rio Paraibuna chega a 4 metros e prefeitura de Juiz de Fora alerta para situação crítica](https://www.itatiaia.com.br/brasil/sudeste/mg/rio-paraibuna-chega-a-4-metros-e-prefeitura-de-juiz-de-fora-alerta-para-situacao-critica/)\n\nThe opening paragraph (line 15) reports that the Paraibuna River reached 4 meters on the evening of February 25. Juiz de Fora’s city government described the situation as critical and advised residents to avoid roads along the river.\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://www.itatiaia.com.br/brasil/sudeste/mg/rio-paraibuna-chega-a-4-metros-e-prefeitura-de-juiz-de-fora-alerta-para-situacao-critica/\"}]"
+      }
+    ],
+    "isError": false
+  }
+}

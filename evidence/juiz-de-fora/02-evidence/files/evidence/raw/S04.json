@@ -1,0 +1,12 @@
+{
+  "retrieved": "2026-12-02T10:20:11.861Z",
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "**Normais Climatológicas do Brasil**  \nPublisher — Instituto Nacional de Meteorologia (INMET), Brazil  \nVisible publication date — None shown  \nPassage (lines 116–122) — “NORMAIS CLIMATOLÓGICAS DO BRASIL” lists three reference periods: 1961–1990, 1981–2010, and 1991–2020.  \nExact URL — [https://portal.inmet.gov.br/normais](https://portal.inmet.gov.br/normais)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://portal.inmet.gov.br/normais\"}]"
+      }
+    ],
+    "isError": false
+  }
+}

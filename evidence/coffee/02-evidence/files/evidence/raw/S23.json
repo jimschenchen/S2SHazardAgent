@@ -1,0 +1,82 @@
+{
+  "url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-cafe/safra-de-cafe",
+  "retrieved_at": "2026-12-02T10:28:29.623Z",
+  "response": {
+    "content": [
+      {
+        "type": "text",
+        "text": "**Safra de Café** — Companhia Nacional de Abastecimento (Conab)\n\n**Visible date** — The newest bulletin listed is the third survey of the 2026 coffee crop, dated 24 September 2026 at 09:00 (lines 276–278).\n\n**Passage** — “A partir deste trabalho conjunto, a Conab produz o Boletim de Acompanhamento da Safra de café.” (“From this joint work, Conab produces the Coffee Crop Monitoring Bulletin.”) The joint work refers to partnerships with government agencies in Brazil’s main coffee-producing states (line 272). [Safra de Café](https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-cafe/safra-de-cafe)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-cafe/safra-de-cafe\"}]"
+      }
+    ],
+    "isError": false
+  },
+  "supporting_responses": {
+    "conab": {
+      "query": "Conab acompanhamento safra brasileira café 2026 segundo levantamento maio junho 2026 produção arábica agosto site:gov.br OR site:conab.gov.br",
+      "retrieved_at": "2026-12-02T10:38:04.844Z",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "Conab’s coffee index lists the second 2026 survey for **21 May 2026** and the third for **24 September 2026**. The search surfaced the May bulletin in Conab’s archive. The direct bulletin URL did not appear among the results.\n\n1. **Companhia Nacional de Abastecimento (Conab)** · 21 May 2026, 09:00. Under “Boletim da Safra de Café,” the index lists “2º Levantamento de Café - Safra 2026.” [Safra de Café](https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-cafe/safra-de-cafe)\n2. **Conab** · May 2026, as labeled in the archive. The “Boletim da Safra de Café” archive lists “Boletim Café maio 2026.” [Boletim da Safra de Café](https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-cafe/safra-de-cafe-1)\n3. **Ministério da Agricultura e Pecuária** · May 2026 estimate. On page 5, the **BRASIL** row gives total coffee production as **66.7011 million processed bags**, up **18.0%**. The source note identifies Conab’s May 2026 second survey. [Coffee executive summary, p. 5](https://www.gov.br/agricultura/pt-br/assuntos/politica-agricola/todas-publicacoes-de-politica-agricola/sumarios-executivos-de-produtos-agricolas/cafe-pdf-1#page=5)\n4. **Instituto Brasileiro de Geografia e Estatística (IBGE)** · June 2026 estimate. The release reports that estimated arabica output rose by **1,277 tonnes** from May. Under “CAFÉ (em grão),” it puts combined arabica and canephora output at **66.0 million 60 kg bags**. [IBGE June crop estimate](https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/47564-em-junho-ibge-preve-safra-de-347-4-milhoes-de-toneladas-para-2026)\n5. **Conab** · 21–25 September 2026 issue. On page 1, Conab reports that the third survey put 2026 arabica output second in its historical series, behind 2020. The same page reports **24.6 million 60 kg bags** of coffee exported from January through August. [Café — Conjuntura Semanal, p. 1](https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/analises-do-mercado-agropecuario-e-extrativista/analises-de-mercado/historico-semanal/historico-semanal-cafe/cafe-conjuntura-semanal-2026-1/cafe_-_conjuntura_semanal_-_21-09-2026_a_25-09-2026.pdf/%40%40download/file#page=1)\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"Conab acompanhamento safra brasileira café 2026 segundo levantamento maio junho 2026 produção arábica agosto site:gov.br OR site:conab.gov.br\"}]"
+          }
+        ],
+        "isError": false
+      },
+      "request_started_at": "2026-12-02T10:14:05.434Z"
+    },
+    "conabArchive": {
+      "url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-cafe/safra-de-cafe-1",
+      "retrieved_at": "2026-12-02T10:28:14.703Z",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "**Boletim da Safra de Café**  \nPublisher — Companhia Nacional de Abastecimento (Conab)  \nPage dates — Published June 27, 2024 at 19:36 and updated January 22, 2025 at 14:27 (line 272).  \nPassage — “3º Levantamento de Café - Safra 2026” (line 274). The entry shows a publication date of September 24, 2026 at 09:00 and links to the September bulletin and a table of production and harvest estimates (lines 278–281).  \n[Open the source at the exact requested URL](https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-cafe/safra-de-cafe-1)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-cafe/safra-de-cafe-1\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    "historicChain": {
+      "query": "Conab maio 2021 segundo levantamento antes geada julho 2021 produção arábica baixa bienalidade seca dezembro 2021 dezembro 2022 produção arábica geadas produção Conab publicações originais",
+      "retrieved_at": "2026-12-02T10:33:02.400Z",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The hosted public-web lookup did not complete within the relay budget. No source was verified."
+          }
+        ],
+        "isError": true
+      }
+    },
+    "conabMayIndex": {
+      "url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-cafe/safra-de-cafe-1",
+      "line": 292,
+      "retrieved_at": "2026-12-02T10:36:34.289Z",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "**Boletim da Safra de Café** — Companhia Nacional de Abastecimento (Conab). The page shows a publication date of 27 June 2024 and an update date of 22 January 2025 (line 272).\n\nLine 292 falls within “1º Levantamento de Café - Safra 2026.” The entry was published on 5 February 2026 and lists “Boletim Café fevereiro 2026” and “Tabela de dados - Estimativas da Produção e Colheita” (lines 290–297).\n\n[Open the exact Conab page](https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-cafe/safra-de-cafe-1)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-cafe/safra-de-cafe-1\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    "conabMay": {
+      "query": "Conab 21 maio 2026 safra café 66,7 milhões arábica 2026 2 levantamento site:gov.br/conab produção Minas São Paulo notícia",
+      "retrieved_at": "2026-12-02T10:36:20.338Z",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The requested Conab news article appeared first in the live search.\n\n| Publisher and result | Visible date | Passage and locator |\n|---|---|---|\n| Companhia Nacional de Abastecimento (Conab), news release | Search listing says “6 months ago.” The excerpt dates the survey release to Thursday the 21st. | The second survey estimated Brazil’s 2026 coffee crop at **66.7 million bags**, up **18%**. São Paulo, which grows exclusively arabica, was projected to produce **5.9 million bags**, up **24.6%**. [Conab news release](https://www.gov.br/conab/pt-br/assuntos/noticias/producao-de-cafe-e-estimada-em-66-7-milhoes-de-sacas-na-safra-2026-alta-de-18/) |\n| Conab, official second survey | 21 May 2026, 09:00 | The survey page lists “Tabela de dados - Estimativas da Produção e Colheita” under “2º Levantamento de Café - Safra 2026.” [Official survey page](https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-cafe/2o-levantamento-de-cafe-safra-2026/2o-levantamento-de-cafe-safra-2026) |\n| Ministério da Agricultura e Pecuária, arabica figures | May 2026 survey | Page 3, **BRASIL**, **MG**, and **SP** rows. The arabica estimate was **45.77 million bags** nationally, up **28.0%**, with **32.80 million** in Minas Gerais and **5.91 million** in São Paulo. [Ministry summary, page 3](https://www.gov.br/agricultura/pt-br/assuntos/politica-agricola/todas-publicacoes-de-politica-agricola/sumarios-executivos-de-produtos-agricolas/cafe-pdf-1#page=3) |\n| Ministério da Agricultura e Pecuária, total coffee figures | May 2026 survey | Page 5, **BRASIL**, **MG**, and **SP** rows. Across coffee types, the estimate was **66.70 million bags** nationally, with **33.43 million** in Minas Gerais and **5.91 million** in São Paulo. [Ministry summary, page 5](https://www.gov.br/agricultura/pt-br/assuntos/politica-agricola/todas-publicacoes-de-politica-agricola/sumarios-executivos-de-produtos-agricolas/cafe-pdf-1#page=5) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"Conab 21 maio 2026 safra café 66,7 milhões arábica 2026 2 levantamento site:gov.br/conab produção Minas São Paulo notícia\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  }
+}

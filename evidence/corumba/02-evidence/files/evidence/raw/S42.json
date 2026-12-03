@@ -1,0 +1,29 @@
+{
+  "capture": {
+    "retrieved_at": "2026-12-02T10:16:47.415Z",
+    "response": {
+      "content": [
+        {
+          "type": "text",
+          "text": "The live search did not surface a Marinha do Brasil gauge record or an exact Ladário reading for **13 January 2021**. The closest dated reading in the results was **88 cm on 18 January 2021**.\n\n| Publisher and exact URL | Date visible in the result | Passage and locator |\n|---|---|---|\n| [Itaporã MS News](https://www.itaporamsnews.com.br/noticia/5910/ap-oacute-s-seca-hist-oacute-rica-n-iacute-vel-do-rio-paraguai-volta-a-subir-com-a-chegada-da-chuva) | 18 January 2021, measurement date | Article text. The Paraguay River reached 88 cm on the 6th Naval District gauge in Ladário, citing *Diário Corumbaense*. |\n| [Agência de Notícias do Governo de Mato Grosso do Sul](https://agenciadenoticias.ms.gov.br/nivel-do-rio-paraguai-sobe-e-transporte-hidroviario-e-retomado/) | 18 January 2021, comparison date | Paragraph citing Imasul. The state agency compares a later Ladário reading of 107 cm with 88 cm in the same period of 2021. |\n| [Diário Corumbaense](https://www.diarionline.com.br/?id=126015&s=noticia) | 30 July 2021, measurement date | Article text. The report says the gauge had already recorded a lower level in the first days of January 2021. |\n| [Serviço Geológico do Brasil – CPRM](https://rigeo.sgb.gov.br/server/api/core/bitstreams/f644343e-4792-4eb3-abb5-b2e87b28a6a0/content#page=9) | No publication date shown | Page 9, Figure 7. The 2021 series for Ladário station 66825000 starts near 20 cm in January. |\n| [ANA Progestão, Mato Grosso do Sul report](https://progestao.ana.gov.br/progestao-1/certificacao/certificacoes-2013-a-2018/certificacao-2021/certificacao-das-metas-federativas-2021/relatorios-progestao-2021/ms_relatorio_progestao_2021.pdf/%40%40download/file/MS_Relatorio_Progestao_2021.pdf#page=42) | No publication date shown | Page 42, “Comparativo das Estações.” The table lists Ladário at 20 cm on 31 December 2020. |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"Ladário 13 janeiro 2021 nível rio Paraguai janeiro 2021 13 12 Marinha régua cota Ladário\"}]"
+        }
+      ],
+      "isError": false
+    }
+  },
+  "related": [
+    {
+      "retrieved_at": "2026-12-02T10:26:43.871Z",
+      "url": "https://rigeo.sgb.gov.br/server/api/core/bitstreams/f644343e-4792-4eb3-abb5-b2e87b28a6a0/content",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "**Boletim de Monitoramento Hidrológico da Bacia do Rio Paraguai, nº 24/2021**\n\n**Publisher** Serviço Geológico do Brasil (CPRM), in partnership with Agência Nacional de Águas (ANA)  \n**Date on cover** 18 June 2021\n\nThe bulletin reports that the Cáceres gauging station continued to record the lowest water levels observed for that time of year across its historical record. PDF page 4, “Resumo do Boletim,” extracted lines 49–51. [Open the PDF at the exact requested URL](https://rigeo.sgb.gov.br/server/api/core/bitstreams/f644343e-4792-4eb3-abb5-b2e87b28a6a0/content)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://rigeo.sgb.gov.br/server/api/core/bitstreams/f644343e-4792-4eb3-abb5-b2e87b28a6a0/content\"}, {\"type\": \"other\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

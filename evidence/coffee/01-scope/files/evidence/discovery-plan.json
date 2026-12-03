@@ -1,0 +1,80 @@
+{
+  "items": [
+    {
+      "question_id": "Q01",
+      "queries": [
+        "Cooxupé official 2026 boletim de colheita / ritmo da colheita, Sul de Minas, latest public edition by 26 August 2026 15:00 BRT and previous comparable rounds. Find original releases and capture survey/observation date, release timestamp, area, crop year/variety, harvested percentage, sampling frame, denominator or weighting, and reported or missing sample count and volume.",
+        "Cooxupé official 2026 boletim de colheita / ritmo da colheita, Cerrado Mineiro, latest public edition by 26 August 2026 15:00 BRT and previous comparable rounds. Find original releases and capture survey/observation date, release timestamp, area, crop year/variety, harvested percentage, sampling frame, denominator or weighting, and reported or missing sample count and volume.",
+        "Cooxupé official 2026 boletim de colheita / ritmo da colheita, Matas de Minas (also check regional terminology and municipality coverage), latest public edition by 26 August 2026 15:00 BRT. Check whether there is a comparable Cooxupé series. If coverage is unclear, look for cooperative, EMATER-MG or Conab regional observations with explicit populations and dates to guide an enquiry.",
+        "Cooxupé official 2026 boletim de colheita / ritmo da colheita, São Paulo operating area, latest public edition by 26 August 2026 15:00 BRT and previous comparable rounds. Verify the original survey label (including any Mogiana or municipality-level coverage), observation and release dates, crop year/variety, harvested percentage, denominator or weighting, count and volume where reported.",
+        "Recover original tables or timestamped contemporaneous copies where primary Cooxupé releases are missing. Separate survey date from publication and calculate age at issue, unharvested share on the same denominator, and change in percentage points per day only between comparable observations. Use those operands to plan a pause and a continuation scenario to 26 August if supported, document assumptions, and seek a regional stage update if extrapolation is unsupported. Keep any region without comparable data as an explicit enquiry."
+      ]
+    },
+    {
+      "question_id": "Q02",
+      "queries": [
+        "Search original INMET, CPTEC/INPE and relevant regional issued forecast bulletins or maps for precipitation in Sul de Minas, Cerrado Mineiro, Matas de Minas and Cooxupé’s São Paulo area, publicly available by 18:00 UTC on 26 August 2026. Seek the exact product edition, initialization or cycle, issue time, evidence of public release, regional amounts and units, and the accumulation start and end with timezone.",
+        "Search the issued forecast catalog for candidate GFS/AIFS precipitation products initialized on 26 August 2026 at 00:00, 06:00 or 12:00 UTC, as supported by each catalog, and earlier cycles if needed. Describe each candidate by product ID and selectors. Verify original values or a dated published regional summary, lead, valid interval, area/resolution and pre-cutoff public availability. Preserve initialization, issue, availability, validity and retrieval as separate fields.",
+        "Find any admissible subperiod forecasts, issued warnings or station outlooks for 26–27 August 2026 for the four areas. Compare the supported accumulation boundaries in BRT and UTC against calls at 26 August 18:00 BRT (21:00 UTC) and review at 27 August 09:00 BRT (12:00 UTC). Seek finer time steps if onset or rain during a decision interval matters and check geographic overlap at the scale supported by the product.",
+        "For all public sources across Q01–Q10, retain the original URL, edition, source locator, evidence of pre-cutoff public availability and actual retrieval time. For same-day releases without a verified time, seek an independently timestamped copy available by 15:00 BRT. Keep later editions, unverified availability and retrospective products as limitations or leads and record missing forecast values as a gap."
+      ]
+    },
+    {
+      "question_id": "Q03",
+      "queries": [
+        "Search pre-issue reports by Cooxupé, regional cooperatives, EMATER, producer interviews and local reporting in Sul de Minas, Cerrado Mineiro, Matas de Minas and São Paulo coffee areas (café, colheita, chuva, terreiro, secagem, alagamento, estrada, geada, estiagem). Prioritize harvest-season wetting, drying delays, access disruption and relevance to coffee receptors in the present case.",
+        "Recover each exact original story or bulletin, firsthand observer and publisher, event date, observation date, original release date/time, municipality or sampling area, crop year, and whether the reported receptor was a crop, drying lot, storage site, settlement or road. Record syndication, unsupported leads and what further field evidence would verify a farm-level effect."
+      ]
+    },
+    {
+      "question_id": "Q04",
+      "queries": [
+        "Find pre-cutoff Cooxupé, EMATER, EPAMIG or Embrapa coffee harvest guidance and attributable local accounts on maturity, picking before rain, wet ground, access, harvest labor and timely handling of picked coffee. Retrieve the regional stage and forecast sources under Q01 and Q02 for the relevant production belts.",
+        "Identify first-call fields for in-field crops from public guidance and the task: site and municipality, estimated coffee still standing, maturity and quality concerns, ground/road access, crew and picking rate, and verified capacity to handle picked coffee. Record which replies would support continuing, bringing forward, pausing or reassessing harvest."
+      ]
+    },
+    {
+      "question_id": "Q05",
+      "queries": [
+        "Find publicly available pre-cutoff Cooxupé, Embrapa, EPAMIG or extension guidance and firsthand local accounts on rain exposure of coffee drying on terreiros, rewetting, lot condition, covering and mechanical drying. Verify the applicable coffee form, moisture measurement basis and operating conditions for any cited threshold.",
+        "Identify first-call fields for outdoor drying from these sources and the task: lot identity and amount, current moisture/quality and measurement time, forecast overlap, available cover and time to deploy it, drying and receiving slots, handling crew, transport and road access. Identify what would support continuing, protecting in place, moving to confirmed capacity or holding for technical review."
+      ]
+    },
+    {
+      "question_id": "Q06",
+      "queries": [
+        "Find pre-cutoff Brazilian cooperative or technical publications on sheltered coffee and warehouse risks during wet weather, including water entry, storage conditions, moisture inspection, segregation and handling. Record coffee form, units and applicability of any technical limits.",
+        "Identify first-call fields for sheltered or stored coffee: lot identity and amount, latest moisture/quality check, shelter and drainage condition, evidence of water entry, segregation space, monitoring staff and confirmed destinations if transfer is considered. Identify changes that would trigger inspection, segregation, technical review or consideration of transfer."
+      ]
+    },
+    {
+      "question_id": "Q07",
+      "queries": [
+        "Locate public pre-cutoff Cooxupé area/unit or receiving notices and official road or Civil Defense bulletins relevant to coffee areas in Minas Gerais and São Paulo around 26 August 2026. Capture coverage and timestamps. Treat any facility or road information as applicable only to the published location and interval.",
+        "Use the task and relevant handling guidance to identify capacity and timing questions for site contacts: lots and volumes, safe cover, dryer throughput and time slots, receiving space and acceptance, road or route status, vehicles, loading and travel time, and available staff. Confirm who is responsible for calls and identify what they need to verify or approve before any dispatch or commitment."
+      ]
+    },
+    {
+      "question_id": "Q08",
+      "queries": [
+        "Find public pre-cutoff Cooxupé operating-area information or municipal listings, survey footprints from Q01 and forecast zones from Q02 for the four regions. Crosswalk the areas at a scale supported by the sources, preserving differences between survey and forecast coverage and leaving unmeasured areas visible.",
+        "Identify the dated survey denominator, forecast interval, exposed stage and missing site data that could change which region the coordinator calls first. Plan a conditional comparison across regions, including whether supported survey-age scenarios change the order and whether missing comparable coverage warrants an early verification call. Identify replies or weather changes that could advance or defer each call."
+      ]
+    },
+    {
+      "question_id": "Q09",
+      "queries": [
+        "Locate pre-cutoff public Cooxupé regional unit or official fallback contact information, where available, and official channels for newly issued forecasts and road status. Identify an alternate route for an unanswered priority call and what remains pending without a site reply.",
+        "Use the task checkpoints of 18:00 BRT on 26 August and 09:00 BRT on 27 August 2026 to identify what the coordinator needs to log, who can approve changes, which field, lot, weather, staffing and access updates to compare with the initial plan, and what would change priority or preparations. Treat any later replies or editions as inputs for review with their own timestamps."
+      ]
+    },
+    {
+      "question_id": "Q10",
+      "queries": [
+        "Find the latest pre-cutoff Conab 2026 coffee survey and relevant earlier editions with regional or state estimates, Arabica and total coffee series, crop-year definitions, yield and production units. Look for historical episodes with pre-event expectations, contemporaneous field assessments and subsequent harvest figures that had all become public by the service cutoff. Check drought, frost and biennial bearing when relevant.",
+        "Find pre-cutoff Cooxupé or industry reports, certified damage or field assessments, receiving and shipment statistics from cooperative or trade sources, and dated market reports for relevant historical episodes. Identify what representative samples, quality downgrades, receipts, volumes, shipment delays or replacements would establish each link from lot damage to supply or production.",
+        "If assessing international prices, locate dated ICO monthly indicator series for the relevant coffee group and contemporaneous market reports around supported historical events. Capture original edition, month, currency/unit, location basis where applicable, pre-event expectations and other market drivers. Seek evidence of a supply revision before linking weather to a price move."
+      ]
+    }
+  ]
+}

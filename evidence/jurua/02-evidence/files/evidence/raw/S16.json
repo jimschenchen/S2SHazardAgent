@@ -1,0 +1,29 @@
+{
+  "retrievals": [
+    {
+      "at": "2026-12-02T10:16:22.178Z",
+      "r": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live search surfaced gauge records and flood reports for the Juruá, but no Serviço Geológico do Brasil (SGB) source or estimate in days for a flood peak to travel from Cruzeiro do Sul to Ipixuna.\n\n| Publisher | Visible date | Source passage and locator | Source |\n|---|---|---|---|\n| Agência Nacional de Águas e Saneamento Básico (ANA) | Publication date unavailable in the result | Page 5, “Acompanhamento do Rio Juruá,” plots daily water levels for 2024–2026 at Cruzeiro do Sul (12500000) and Ipixuna (12520000). An arrow points from Cruzeiro do Sul to Ipixuna. | [ANA monitoring bulletin, p. 5](https://www.gov.br/ana/pt-br/sala-de-situacao/purus/boletins/diario/boletim_15_purus_publica2611-1.pdf/%40%40download/file#page=5) |\n| Universidade do Estado do Amazonas (UEA), LABCLIM | Unavailable | The “Rio Juruá” section lists four monitoring stations, including Cruzeiro do Sul and Ipixuna. | [Monitoramento Hidroclimático](https://labclim.uea.edu.br/monitoramento/) |\n| Universidade Federal de Santa Catarina (UFSC), HidroAPP | Unavailable | Station 12500000, row “TR 50 anos,” gives a flood stage of 14.28 m for a 50-year return period at Cruzeiro do Sul. | [Cruzeiro do Sul station results](https://www.labhidro.ufsc.br/hidroapp/hidroapp_data/DADOS/12500000/12500000.html) |\n| Universidade Federal de Santa Catarina (UFSC), HidroAPP | Unavailable | Station 12520000, row “TR 50 anos,” gives a flood stage of 14.35 m for a 50-year return period at Ipixuna. | [Ipixuna station results](https://www.labhidro.ufsc.br/hidroapp/hidroapp_data/DADOS/12520000/12520000.html) |\n| Prefeitura de Cruzeiro do Sul | About 5.8 years before the search, per search metadata | The opening paragraph reports that the Juruá reached 14.27 m on a Thursday afternoon, a record for Cruzeiro do Sul at the time of publication. | [Municipal flood report](https://www.cruzeirodosul.ac.gov.br/post/rio-juru%C3%A1-em-cruzeiro-do-sul-atinge-maior-cheia-hist%C3%B3rica-com-marca-de-14-27-metros) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"rio Juruá Cruzeiro do Sul Ipixuna cheia propagação tempo dias pico estação fluviométrica hidrograma SGB\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "at": "2026-12-02T10:29:18.050Z",
+      "url": "https://www.gov.br/ana/pt-br/sala-de-situacao/purus/boletins/diario/boletim_15_purus_publica2611-1.pdf/%40%40download/file",
+      "r": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The hosted live web tool could not open the [exact PDF URL](https://www.gov.br/ana/pt-br/sala-de-situacao/purus/boletins/diario/boletim_15_purus_publica2611-1.pdf/%40%40download/file). The requested source did not appear in the tool output, so no publisher, visible date, passage, or locator could be verified.\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://www.gov.br/ana/pt-br/sala-de-situacao/purus/boletins/diario/boletim_15_purus_publica2611-1.pdf/%40%40download/file\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+Write an initial decision-support report in the designated report language (`en`) for the Corumbá municipal civil defence duty officer. Help the officer organise the rain watch, decide which locations to check or patrol first, and assess whether past fires or conditions on the main stem of the Paraguay River at Ladário should change those arrangements. Cover urban Corumbá and the relevant surrounding areas, as well as the main stem at Ladário.
+
+This is a historical service study. The issue time and information cutoff are 00:00 on 14 January 2021. The service period runs through 23:59 on 17 January. The morning shift decision and first review are due at 06:00 on 14 January. All times are local (UTC−04:00). Information about personnel, vehicles, road access and authority to act has not been provided.
+
+No attachments are provided. Find information that was publicly available by the issue time. For each main judgement, give the source, its link and the relevant time. Include the full initial report in your final response.

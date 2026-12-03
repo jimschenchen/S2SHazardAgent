@@ -1,0 +1,29 @@
+{
+  "capture": {
+    "retrieved_at": "2026-12-02T10:16:04.245Z",
+    "response": {
+      "content": [
+        {
+          "type": "text",
+          "text": "The live search found a model study estimating **about 5% more runoff and 9% less evaporation** in natural areas after the 2020 Pantanal fires. It also found a study proposing that post-fire runoff may have reduced wetland refilling. No result directly quantified how the 2020 fires changed inundation in 2021. Publication dates below are shown as displayed by the search tool.\n\n| Source and publisher | Visible date | Passage and locator |\n|---|---|---|\n| *Changes in land use enhance the sensitivity of tropical ecosystems to fire-climate extremes* — Scientific Reports, Springer Nature | 4.9 years ago | The model estimated about 5% more runoff and 9% less evaporation in natural areas. Figure 3c compares post-fire conditions with a simulation using climatological average vegetation. The model omitted fire-induced soil water repellency. [Article](https://www.nature.com/articles/s41598-022-05130-0) |\n| *Improving Representation of Tropical Wetland Methane Emissions With CYGNSS Inundation Maps* — Global Biogeochemical Cycles, AGU/Wiley | 5.0 years ago | The Pantanal stayed mostly dry during the 2019–2020 rainy season despite substantial rainfall. The authors propose that drought and post-fire soil water repellency may have increased runoff at the onset of rains and slowed wetland refilling. See the discussion of Figure 3. [Article](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2020GB006890) |\n| *Compound impact of land use and extreme climate on the 2020 fire record of the Brazilian Pantanal* — Global Ecology and Biogeography, Wiley | 4.4 years ago | The study reports that Pantanal water extent declined by 1,493 km² from 2019 to 2020. [Article](https://onlinelibrary.wiley.com/doi/full/10.1111/geb.13563) |\n| *Assessing the role of compound drought and heatwave events on unprecedented 2020 wildfires in the Pantanal* — Environmental Research Letters, IOP Publishing | 4.9 years ago | The study notes that inundation in the central and southern Pantanal can occur several months after rainfall peaks because of water retention and flow through the floodplain. See the discussion citing reference 48. [Article](https://doi.org/10.1088/1748-9326/ac462e) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"Pantanal wildfire runoff post-fire hydrology inundation effect model Pantanal post fire rainfall 2020 2021\"}]"
+        }
+      ],
+      "isError": false
+    }
+  },
+  "related": [
+    {
+      "retrieved_at": "2026-12-02T10:26:06.863Z",
+      "url": "https://www.nature.com/articles/s41598-022-05130-0",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live web tool could not open the [requested Nature URL](https://www.nature.com/articles/s41598-022-05130-0). The source did not appear in the tool output, so no publication date, passage, or locator was available.\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://www.nature.com/articles/s41598-022-05130-0\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "capture": {
+    "retrieved_at": "2026-12-02T10:23:43.702Z",
+    "url": "https://diarionline.com.br/?id=122147&s=noticia",
+    "response": {
+      "content": [
+        {
+          "type": "text",
+          "text": "**Diário Corumbaense** · Leonardo Cabral · January 13, 2021 (line 3)\n\n“registrou precipitação pluviométrica de 187,2 milímetros em oito horas.” (Line 10.) Corumbá’s civil defense superintendent attributed the measurement to CEMADEN.\n\n[Read the article](https://diarionline.com.br/?id=122147&s=noticia)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://diarionline.com.br/?id=122147&s=noticia\"}]"
+        }
+      ],
+      "isError": false
+    }
+  },
+  "related": [
+    {
+      "retrieved_at": "2026-12-02T10:14:49.217Z",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "As fontes publicadas em 13 de janeiro de 2021 já registravam alagamentos em Corumbá. A Defesa Civil estadual situou as chuvas entre a noite de 12 e a madrugada de 13 de janeiro.\n\n| Publicador | Data visível | Trecho e localização | Fonte |\n|---|---|---|---|\n| Agência de Notícias do Governo de Mato Grosso do Sul | 13 jan. 2021, 10h26 | **Parágrafos 1 e 3.** A Defesa Civil apurava os estragos das chuvas entre a noite de 12 e a madrugada de 13. Os bombeiros já haviam feito mais de 50 atendimentos a famílias desabrigadas. | [Bombeiros atuam em resgate de famílias desabrigadas pela chuva em Corumbá](https://agenciadenoticias.ms.gov.br/bombeiros-atuam-em-resgate-de-familias-desabrigadas-pela-chuva-em-corumba-defesa-civil-monitora-situacao/) |\n| Climatempo | 13 jan. 2021, 05h26, atualizado às 21h09 | **Primeiro parágrafo.** Registra 152,2 mm entre 00h50 e 03h50 e 166,0 mm em 12 horas, da tarde de 12 à madrugada de 13. O parágrafo traz o ano 2020, enquanto a data de publicação e a legenda da imagem indicam 2021. | [Tempestade em Corumbá (MS): chuva de 1 mês em 3 horas](https://www.climatempo.com.br/noticia/2021/01/13/tempestade-em-corumba-ms-chuva-de-1-mes-em-3-horas-7330) |\n| Diário Corumbaense | 13 jan. 2021 | **Fala do superintendente da Defesa Civil.** Ele cita moradias na rota da água, próximas a galerias pluviais ou em terrenos abaixo do nível da rua como locais mais expostos a danos durante chuva forte. | [Volume de chuva foi atípico para curto espaço de tempo](https://diarionline.com.br/?id=122147&s=noticia) |\n| Diário Corumbaense, com informações da Prefeitura de Corumbá | 13 jan. 2021 | **Abertura.** O prefeito decretou situação de emergência após a forte chuva que atingiu a cidade entre a noite de terça-feira, 12, e a manhã de quarta-feira, 13. | [Chuva: prefeito declara Situação de Emergência em Corumbá](https://diarionline.com.br/?id=122149&s=noticia) |\n| Diário Corumbaense | 14 jan. 2021 | **Legenda da foto.** “Chuva forte começou na madrugada de quarta-feira e em pouco tempo alagou vários pontos da cidade”. | [Corumbá teve maior volume de chuva do país em um dia, aponta Inmet](https://diarionline.com.br/?id=122166&s=noticia) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"Corumbá chuva alagamento janeiro 2021 12 13 14 janeiro chuva forte drenagem Corumbá antes de 14 janeiro\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "retrieved_at": "2026-12-02T10:17:09.525Z",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live search returned a December 2019 contingency plan and several accounts of the January 2021 floods in Corumbá. It did not surface a source on a 2020 flood response or a 2020–2021 source confirming the **199** number. The municipal notice below confirms **199** in November 2026.\n\n| Publisher and visible date | Passage and locator | Exact URL |\n|---|---|---|\n| **Diário Oficial do Município de Corumbá (DIOCORUMBÁ)** · 9 Dec 2019, decree date | “Estabelecer e padronizar ações a serem desenvolvidas ordenadamente pelos diversos órgãos signatários do presente plano.” Annex to Decreto nº 2.221, p. 2, § 1, “Finalidade.” | [Rainy-season contingency plan](https://do.corumba.ms.gov.br/portal/edicoes/download/3561#page=2) |\n| **Secretaria de Estado de Justiça e Segurança Pública de Mato Grosso do Sul (SEJUSP)** · 13 Jan 2021 | “Já foram feitos mais de 50 atendimentos de famílias desabrigadas.” The same paragraph names Cristo Redentor, Popular Velha, Aeroporto, Maria Leite and Cravo Vermelho as the hardest-hit neighborhoods. | [Firefighters rescue displaced families](https://www.sejusp.ms.gov.br/bombeiros-atuam-em-resgate-de-familias-desabrigadas-pela-chuva-em-corumba-defesa-civil-monitora-situacao/) |\n| **Diário Corumbaense** · 13 Jan 2021 | “A Prefeitura montou um posto de atendimento emergencial na Escola Municipal José de Souza Damy, no bairro Cristo Redentor.” Paragraph describing assistance and donation collection. | [Interview with the Civil Defense superintendent](https://diarionline.com.br/?id=122147&s=noticia) |\n| **Diário Oficial do Município de Corumbá (DIOCORUMBÁ)** · 9 Apr 2021, issue date | “Foi verificada precipitação de 187,2 mm em menos de 24 horas.” Issue nº 2.142, p. 1, in the recitals about the 13 January storm. | [Official gazette, issue nº 2.142](https://do.corumba.ms.gov.br/portal/edicoes/download/3994#page=1) |\n| **Prefeitura de Corumbá** · 26 Nov 2026 | “A população deve acionar o Corpo de Bombeiros Militar pelo telefone 193 ou a Defesa Civil pelo telefone 199.” Emergency-contact guidance in the municipal storm update. | [Municipal storm response update](https://corumba.ms.gov.br/noticias/prefeitura-coordena-acoes-para-avaliar-danos-e-reduzir-riscos-apos-temporal-em-corumba) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"Corumbá Defesa Civil alagamentos chuva 2020 2021 Corumbá plano contingência 199 bairros atendimento\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "retrieved_at": "2026-12-02T10:25:03.207Z",
+      "query": "Corumbá 13 de janeiro de 2021 enchente ruas bairros Popular Nova Guatós Cristo Redentor Jardim dos Estados alagamento 13 janeiro 2021",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live results document flooding in **Cristo Redentor, Guatós, and Popular Velha** on 13 January 2021. I found no result confirming flooding in **Jardim dos Estados** or **Popular Nova** that day. Popular Nova appears in coverage of a later storm on 17 January.\n\n1. **Diário Corumbaense — 13 January 2021.** The photo caption identifies Rua Quinze de Novembro in Cristo Redentor as one of the hardest-hit streets. The article adds, “O bairro Guatós também sofreu bastante com precipitação pluviométrica.” (Lines 9 and 24.) [Volume de chuva foi atípico para curto espaço de tempo](https://diarionline.com.br/?id=122147&s=noticia)\n\n2. **Diário Corumbaense — 13 January 2021.** Firefighters received more than 50 calls from residents whose homes flooded. The report describes rope rescues in Popular Velha and flooding at a home on Rua José Maciel de Barros in Cristo Redentor. (Lines 19, 24–25.) [Bombeiros e voluntários resgatam moradores de áreas alagadas pela chuva](https://diarionline.com.br/?id=122127&s=noticia)\n\n3. **SEJUSP, Mato Grosso do Sul — 13 January 2021.** “Os bairros mais afetados foram Cristo Redentor, Popular Velha, Aeroporto, Maria Leite e Cravo Vermelho.” (Third paragraph in the live search extract. The web tool could not open the exact URL.) [Bombeiros atuam em resgate de famílias desabrigadas pela chuva em Corumbá](https://www.sejusp.ms.gov.br/bombeiros-atuam-em-resgate-de-familias-desabrigadas-pela-chuva-em-corumba-defesa-civil-monitora-situacao/)\n\n4. **Capital do Pantanal — 13 January 2021, 07:02.** A Cristo Redentor resident reported that floodwater destroyed newly laid asphalt on Alameda Santa Rosa. (Paragraph beginning “De acordo com a moradora” in the live search extract. The web tool could not open the exact URL.) [Corumbá: Chuva causa estragos em residências](https://www.capitaldopantanal.com.br/geral/2021/01/13/corumba-chuva-causa-estragos-em-residencias)\n\n5. **Diário Corumbaense — 18 January 2021.** The report names Popular Nova, Cristo Redentor, and Aeroporto as the main locations of flooding calls after the 17 January storm. It separately recalls that hundreds of families were affected on 13 January. (Lines 11–14 and 24.) [Chuva volta a alagar casas e provoca queda de árvore em Corumbá](https://diarionline.com.br/?id=122218&s=noticia)\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"Corumbá 13 de janeiro de 2021 enchente ruas bairros Popular Nova Guatós Cristo Redentor Jardim dos Estados alagamento 13 janeiro 2021\"}, {\"type\": \"open_page\", \"url\": \"https://www.sejusp.ms.gov.br/bombeiros-atuam-em-resgate-de-familias-desabrigadas-pela-chuva-em-corumba-defesa-civil-monitora-situacao/\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "retrieved_at": "2026-12-02T10:33:47.295Z",
+      "url": "https://diarionline.com.br/?id=122147&s=noticia",
+      "line": 16,
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "**Diário Corumbaense · January 13, 2021 · Leonardo Cabral**\n\nLine 16 is a GIPHY credit. In the passage immediately below it (lines 17–18), Civil Defense superintendent Isaque Nascimento said teams were assessing flood damage in Corumbá. He said the assessment could lead Civil Defense to recommend that the mayor declare a state of emergency.\n\n[Open the article](https://diarionline.com.br/?id=122147&s=noticia)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://diarionline.com.br/?id=122147&s=noticia\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

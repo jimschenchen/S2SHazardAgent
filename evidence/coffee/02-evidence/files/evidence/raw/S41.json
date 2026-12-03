@@ -1,0 +1,13 @@
+{
+  "query": "Conab 21 maio 2026 safra café 66,7 milhões arábica 2026 2 levantamento site:gov.br/conab produção Minas São Paulo notícia",
+  "retrieved_at": "2026-12-02T10:36:20.338Z",
+  "response": {
+    "content": [
+      {
+        "type": "text",
+        "text": "The requested Conab news article appeared first in the live search.\n\n| Publisher and result | Visible date | Passage and locator |\n|---|---|---|\n| Companhia Nacional de Abastecimento (Conab), news release | Search listing says “6 months ago.” The excerpt dates the survey release to Thursday the 21st. | The second survey estimated Brazil’s 2026 coffee crop at **66.7 million bags**, up **18%**. São Paulo, which grows exclusively arabica, was projected to produce **5.9 million bags**, up **24.6%**. [Conab news release](https://www.gov.br/conab/pt-br/assuntos/noticias/producao-de-cafe-e-estimada-em-66-7-milhoes-de-sacas-na-safra-2026-alta-de-18/) |\n| Conab, official second survey | 21 May 2026, 09:00 | The survey page lists “Tabela de dados - Estimativas da Produção e Colheita” under “2º Levantamento de Café - Safra 2026.” [Official survey page](https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-cafe/2o-levantamento-de-cafe-safra-2026/2o-levantamento-de-cafe-safra-2026) |\n| Ministério da Agricultura e Pecuária, arabica figures | May 2026 survey | Page 3, **BRASIL**, **MG**, and **SP** rows. The arabica estimate was **45.77 million bags** nationally, up **28.0%**, with **32.80 million** in Minas Gerais and **5.91 million** in São Paulo. [Ministry summary, page 3](https://www.gov.br/agricultura/pt-br/assuntos/politica-agricola/todas-publicacoes-de-politica-agricola/sumarios-executivos-de-produtos-agricolas/cafe-pdf-1#page=3) |\n| Ministério da Agricultura e Pecuária, total coffee figures | May 2026 survey | Page 5, **BRASIL**, **MG**, and **SP** rows. Across coffee types, the estimate was **66.70 million bags** nationally, with **33.43 million** in Minas Gerais and **5.91 million** in São Paulo. [Ministry summary, page 5](https://www.gov.br/agricultura/pt-br/assuntos/politica-agricola/todas-publicacoes-de-politica-agricola/sumarios-executivos-de-produtos-agricolas/cafe-pdf-1#page=5) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"Conab 21 maio 2026 safra café 66,7 milhões arábica 2026 2 levantamento site:gov.br/conab produção Minas São Paulo notícia\"}]"
+      }
+    ],
+    "isError": false
+  }
+}

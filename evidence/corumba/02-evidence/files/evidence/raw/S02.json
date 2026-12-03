@@ -1,0 +1,41 @@
+{
+  "capture": {
+    "retrieved_at": "2026-12-02T10:20:07.087Z",
+    "url": "https://www.climatempo.com.br/noticia/2021/01/13/tempestade-em-corumba-ms-chuva-de-1-mes-em-3-horas-7330",
+    "response": {
+      "content": [
+        {
+          "type": "text",
+          "text": "The live tool requested the [exact Climatempo article URL](https://www.climatempo.com.br/noticia/2021/01/13/tempestade-em-corumba-ms-chuva-de-1-mes-em-3-horas-7330), but it redirected to [Climatempo’s general news page](https://www.climatempo.com.br/noticias). The requested article did not appear, so its publication date and text could not be verified.\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://www.climatempo.com.br/noticia/2021/01/13/tempestade-em-corumba-ms-chuva-de-1-mes-em-3-horas-7330\"}]"
+        }
+      ],
+      "isError": false
+    }
+  },
+  "related": [
+    {
+      "retrieved_at": "2026-12-02T10:13:56.285Z",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live search did not return a CEMTEC/MS bulletin for 14–17 January 2021. Three results directly covered the Corumbá storm or the forecast for that period.\n\n| Publisher | Date shown in the live result | Passage and locator |\n|---|---|---|\n| Climatempo | 13 Jan 2021, 05:26. Updated at 21:09. | In the paragraph on statewide instability, “O risco de temporais é alto pelo menos até o domingo, 17 de janeiro.” The publication date and image caption say 2021, while the opening paragraph says 2020. [Tempestade em Corumbá (MS)](https://www.climatempo.com.br/noticia/2021/01/13/tempestade-em-corumba-ms-chuva-de-1-mes-em-3-horas-7330) |\n| Climatempo via Tempo Agora (UOL) | 13 Jan 2021 in the URL. | In the forecast paragraph for Thursday, 14 January, “a frente fria estará se afastando do litoral paulista.” The paragraph says low pressure would persist over Mato Grosso do Sul. [Risco de tempestades continua alto em Mato Grosso do Sul](https://tempoagora.uol.com.br/noticia/2021/01/13/risco-de-tempestades-continua-alto-em-mato-grosso-do-sul-7342) |\n| Capital do Pantanal | 14 Jan 2021 in the URL. | In the paragraph beginning “O acumulado de 24 horas,” the outlet reports 187.6 mm in Corumbá between approximately 15:20 local time on 12 January and 15:20 on 13 January. [Risco de tempestades continua alto em Mato Grosso do Sul](https://www.capitaldopantanal.com.br/geral/2021/01/14/risco-de-tempestades-continua-alto-em-mato-grosso-do-sul) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"13 janeiro 2021 previsão chuva Corumbá 14 janeiro CEMTEC MS Pantanal 14 17 janeiro 2021 frente fria\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "retrieved_at": "2026-12-02T10:14:49.217Z",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "As fontes publicadas em 13 de janeiro de 2021 já registravam alagamentos em Corumbá. A Defesa Civil estadual situou as chuvas entre a noite de 12 e a madrugada de 13 de janeiro.\n\n| Publicador | Data visível | Trecho e localização | Fonte |\n|---|---|---|---|\n| Agência de Notícias do Governo de Mato Grosso do Sul | 13 jan. 2021, 10h26 | **Parágrafos 1 e 3.** A Defesa Civil apurava os estragos das chuvas entre a noite de 12 e a madrugada de 13. Os bombeiros já haviam feito mais de 50 atendimentos a famílias desabrigadas. | [Bombeiros atuam em resgate de famílias desabrigadas pela chuva em Corumbá](https://agenciadenoticias.ms.gov.br/bombeiros-atuam-em-resgate-de-familias-desabrigadas-pela-chuva-em-corumba-defesa-civil-monitora-situacao/) |\n| Climatempo | 13 jan. 2021, 05h26, atualizado às 21h09 | **Primeiro parágrafo.** Registra 152,2 mm entre 00h50 e 03h50 e 166,0 mm em 12 horas, da tarde de 12 à madrugada de 13. O parágrafo traz o ano 2020, enquanto a data de publicação e a legenda da imagem indicam 2021. | [Tempestade em Corumbá (MS): chuva de 1 mês em 3 horas](https://www.climatempo.com.br/noticia/2021/01/13/tempestade-em-corumba-ms-chuva-de-1-mes-em-3-horas-7330) |\n| Diário Corumbaense | 13 jan. 2021 | **Fala do superintendente da Defesa Civil.** Ele cita moradias na rota da água, próximas a galerias pluviais ou em terrenos abaixo do nível da rua como locais mais expostos a danos durante chuva forte. | [Volume de chuva foi atípico para curto espaço de tempo](https://diarionline.com.br/?id=122147&s=noticia) |\n| Diário Corumbaense, com informações da Prefeitura de Corumbá | 13 jan. 2021 | **Abertura.** O prefeito decretou situação de emergência após a forte chuva que atingiu a cidade entre a noite de terça-feira, 12, e a manhã de quarta-feira, 13. | [Chuva: prefeito declara Situação de Emergência em Corumbá](https://diarionline.com.br/?id=122149&s=noticia) |\n| Diário Corumbaense | 14 jan. 2021 | **Legenda da foto.** “Chuva forte começou na madrugada de quarta-feira e em pouco tempo alagou vários pontos da cidade”. | [Corumbá teve maior volume de chuva do país em um dia, aponta Inmet](https://diarionline.com.br/?id=122166&s=noticia) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"Corumbá chuva alagamento janeiro 2021 12 13 14 janeiro chuva forte drenagem Corumbá antes de 14 janeiro\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

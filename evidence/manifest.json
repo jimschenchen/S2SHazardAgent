@@ -1,0 +1,10 @@
+{
+  "cases": {
+    "coffee": "c9749a4510b28859e917c6a0876fab2e23e12d9af080623b1157b805b527ad95",
+    "corumba": "4a85e996388ab33c43903d78a0c6ba8bb0664d7a1189ca8d4c7368c251519564",
+    "juiz-de-fora": "61b10b711ef56100f04b78a26019a232e8626132df3830cbd6a56e3239098f6e",
+    "jurua": "fb1ce3cd339083ac35890a742218da7df0f9832ad7dad32ea3ed5962b8f02ad5"
+  },
+  "schema": 1,
+  "source_candidate_sha256": "e96471c70a2f021dd1793cc8210a0518eff43e8ed5a558dffea8633a6e6b5aaf"
+}

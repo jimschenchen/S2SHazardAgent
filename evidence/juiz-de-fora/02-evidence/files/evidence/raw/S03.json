@@ -1,0 +1,12 @@
+{
+  "retrieved": "2026-12-02T10:20:29.350Z",
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "**Instituto Nacional de Meteorologia (INMET)** published the forecast on 26 February 2026 at 18:26 and last updated it on 11 March 2026 at 07:57 (line 121).\n\n“chuvas intensas para o leste e norte de Minas Gerais, para o Espírito Santo e para a Bahia entre sexta-feira (27) e domingo (01).” (line 138) [INMET forecast at the requested URL](https://portal.inmet.gov.br/noticias/previs%C3%A3o-de-chuvas-intensas-no-esp%C3%ADrito-santo-e-bahia-no-%C3%BAltimo-final-de-semana-de-fevereiro)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://portal.inmet.gov.br/noticias/previs%C3%A3o-de-chuvas-intensas-no-esp%C3%ADrito-santo-e-bahia-no-%C3%BAltimo-final-de-semana-de-fevereiro\"}]"
+      }
+    ],
+    "isError": false
+  }
+}

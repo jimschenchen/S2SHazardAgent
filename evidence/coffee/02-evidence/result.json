@@ -1,0 +1,94 @@
+{
+  "files": [
+    "evidence/sources.csv",
+    "evidence/discovery-findings.csv",
+    "evidence/gaps.json",
+    "evidence/raw/S01.json",
+    "evidence/raw/S02.json",
+    "evidence/raw/S03.json",
+    "evidence/raw/S04.json",
+    "evidence/raw/S05.json",
+    "evidence/raw/S06.json",
+    "evidence/raw/S07.json",
+    "evidence/raw/S08.json",
+    "evidence/raw/S09.json",
+    "evidence/raw/S10.json",
+    "evidence/raw/S11.json",
+    "evidence/raw/S12.json",
+    "evidence/raw/S13.json",
+    "evidence/raw/S14.json",
+    "evidence/raw/S15.json",
+    "evidence/raw/S16.json",
+    "evidence/raw/S17.json",
+    "evidence/raw/S18.json",
+    "evidence/raw/S19.json",
+    "evidence/raw/S20.json",
+    "evidence/raw/S21.json",
+    "evidence/raw/S22.json",
+    "evidence/raw/S23.json",
+    "evidence/raw/S24.json",
+    "evidence/raw/S25.json",
+    "evidence/raw/S26.json",
+    "evidence/raw/S27.json",
+    "evidence/raw/S28.json",
+    "evidence/raw/S29.json",
+    "evidence/raw/S30.json",
+    "evidence/raw/S31.json",
+    "evidence/raw/S32.json",
+    "evidence/raw/S33.json",
+    "evidence/raw/S34.json",
+    "evidence/raw/S35.json",
+    "evidence/raw/S36.json",
+    "evidence/raw/S37.json",
+    "evidence/raw/S38.json",
+    "evidence/raw/S39.json",
+    "evidence/raw/S40.json",
+    "evidence/raw/S41.json",
+    "evidence/handoff.md"
+  ],
+  "limitations": [
+    {
+      "gap_id": "G01",
+      "question_id": "Q01"
+    },
+    {
+      "gap_id": "G02",
+      "question_id": "Q02"
+    },
+    {
+      "gap_id": "G03",
+      "question_id": "Q03"
+    },
+    {
+      "gap_id": "G04",
+      "question_id": "Q04"
+    },
+    {
+      "gap_id": "G05",
+      "question_id": "Q05"
+    },
+    {
+      "gap_id": "G06",
+      "question_id": "Q06"
+    },
+    {
+      "gap_id": "G07",
+      "question_id": "Q07"
+    },
+    {
+      "gap_id": "G08",
+      "question_id": "Q08"
+    },
+    {
+      "gap_id": "G09",
+      "question_id": "Q09"
+    },
+    {
+      "gap_id": "G10",
+      "question_id": "Q10"
+    }
+  ],
+  "schema_version": 1,
+  "stage": "evidence",
+  "status": "limited"
+}

@@ -1,0 +1,12 @@
+{
+  "retrieved": "2026-12-02T10:17:32.904Z",
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "The live search returned NREL sources on outage backup sizing, usable battery capacity, and round-trip efficiency. None of the returned passages explicitly described islanding.\n\n| Publisher and source | Date shown by the live tool | Passage and locator |\n|---|---|---|\n| NREL, [SEIN: Breaking Barriers](https://www.nrel.gov/docs/fy22osti/81623.pdf#page=83) | Published 2.2 years ago | **Page 83, “Battery Storage Assumptions.”** The outage analysis assumed a 20% minimum state of charge and 88.9% AC-to-AC round-trip efficiency. It sized the inverter for peak backup load and evaluated battery durations from 4 to 24 hours. |\n| NREL, [Utility-Scale PV-Plus-Battery](https://atb.nrel.gov/electricity/2024/utility-scale_pv-plus-battery) | 2024 edition | The modeled oversized battery provides 240 MWh of usable stored energy after accounting for state-of-charge and round-trip efficiency constraints. |\n| NREL, [Integrating Variable Renewable Energy in Power Systems](https://www.nrel.gov/docs/fy23osti/85265.pdf#page=44) | Published 2.2 years ago | **Page 44, “Other attributes of battery storage systems.”** State of charge is the percentage of battery energy capacity still available. Round-trip efficiency measures energy recovered relative to energy put into the battery. |\n| NLR, [Utility-Scale Battery Storage](https://atb.nlr.gov/electricity/2024/utility-scale_battery_storage) | 2024 edition | **“Round-Trip Efficiency.”** The 2024 Annual Technology Baseline assumes 85% round-trip efficiency for utility-scale battery storage. |\n| AEMO, [2024 Energy Technology Cost and Technical Parameters Review](https://wa.aemo.com.au/-/media/files/major-publications/isp/2025/aurecon-2024-energy-technology-costs-and-technical-parameter-review.pdf?la=en#page=160) | December 6, 2024 | **Table 9-2, printed page 151.** The review lists beginning-of-life round-trip efficiencies of 84–85%, including auxiliary loads. It notes that some manufacturers quote total capacity with an operating state-of-charge window of 10–90%. |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"NREL battery energy storage state of charge usable capacity round trip efficiency critical load backup islanding 2024\"}]"
+      }
+    ],
+    "isError": false
+  }
+}

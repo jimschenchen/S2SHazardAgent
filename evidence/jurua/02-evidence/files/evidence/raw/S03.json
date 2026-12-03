@@ -1,0 +1,29 @@
+{
+  "retrievals": [
+    {
+      "at": "2026-12-02T10:15:41.397Z",
+      "r": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live search did not return a CPRM/SGB or ANA bulletin dated **16 February 2021** for the Rio Juruá at Cruzeiro do Sul. It returned these five related sources.\n\n| Publisher | Visible date | Passage and locator | Source |\n|---|---|---|---|\n| Folha do Acre | 16 Feb 2021, 09:52 | Opening paragraph reports a 6:00 a.m. reading of **14.02 m**, above the **13 m** overflow threshold. The article is dated 16 February, but the paragraph labels the measurement day “terça-feira (15).” | [Rio Juruá ultrapassa os 14 metros e se aproxima de cheia histórica](https://folhadoacre.com.br/cruzeiro-do-sul/rio-jurua-ultrapassa-os-14-metros-e-se-aproxima-de-cheia-historica/) |\n| Prefeitura de Cruzeiro do Sul | 18 Feb 2021 | Opening paragraph reports that the river reached **14.27 m** that afternoon, a record for the city at the time. | [Rio Juruá em Cruzeiro do Sul atinge maior cheia histórica com marca de 14,27 metros](https://www.cruzeirodosul.ac.gov.br/post/rio-juru%C3%A1-em-cruzeiro-do-sul-atinge-maior-cheia-historica-com-marca-de-14-27-metros) |\n| Ecos da Notícia | 14 Feb 2021 | Opening paragraph reports **13.20 m** on Sunday the 14th, **20 cm** above the overflow threshold. | [Rio Juruá transborda e atinge famílias em Cruzeiro do Sul](https://ecosdanoticia.net/2021/02/rio-jurua-transborda-e-atinge-familias-em-cruzeiro-do-sul/) |\n| MDPI, *Sustainability* | Exact date unavailable in the search result | The passage beginning “By 16 February 2021” says the governor of Acre had declared a flood emergency that included Cruzeiro do Sul. | [Flood Risk Mapping during the Extreme February 2021 Flood in the Juruá River](https://www.mdpi.com/2071-1050/16/7/2999) |\n| Prefeitura de Cruzeiro do Sul | Exact date unavailable in the search result | The final paragraph shown in the search result identifies **14.36 m** in February 2021 as the city’s highest recorded flood level. | [Cheia do Rio Juruá — Prefeitura de Cruzeiro do Sul decreta Situação de Emergência Nível II](https://www.cruzeirodosul.ac.gov.br/post/cheia-do-rio-juru%C3%A1-prefeitura-de-cruzeiro-do-sul-decreta-situa%C3%A7%C3%A3o-de-emerg%C3%AAncia-n%C3%ADvel-ii) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"Rio Juruá Cruzeiro do Sul boletim 16 fevereiro 2021 CPRM SGB ANA nível 2021 fevereiro Cruzeiro do Sul\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "at": "2026-12-02T10:24:22.535Z",
+      "url": "https://ecosdanoticia.net/2021/02/rio-jurua-transborda-e-atinge-familias-em-cruzeiro-do-sul/",
+      "r": {
+        "content": [
+          {
+            "type": "text",
+            "text": "**Ecos da Notícia** · 14 February 2021 (line 39)  \n[Rio Juruá transborda e atinge famílias em Cruzeiro do Sul](https://ecosdanoticia.net/2021/02/rio-jurua-transborda-e-atinge-familias-em-cruzeiro-do-sul/)\n\nThe article reports that the Juruá River rose 20 centimetres above flood stage in Cruzeiro do Sul. “Algumas famílias já foram afetadas pelas águas.” (line 43)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://ecosdanoticia.net/2021/02/rio-jurua-transborda-e-atinge-familias-em-cruzeiro-do-sul/\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

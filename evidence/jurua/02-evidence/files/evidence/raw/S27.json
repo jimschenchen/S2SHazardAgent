@@ -1,0 +1,42 @@
+{
+  "retrievals": [
+    {
+      "at": "2026-12-02T10:15:19.047Z",
+      "r": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The search did not return a standalone INMET or SIPAM forecast for Cruzeiro do Sul dated 16 or 17 February 2021. It returned four relevant sources covering rainfall estimates, forecasts, and river levels.\n\n1. **Diário Oficial do Estado do Acre** · **16 February 2021** · PDF page 2, preamble to Decree No. 8,029. The decree records estimated rainfall of **75–100 mm** in parts of the Juruá basin, including Cruzeiro do Sul, in the 24 hours ending at 12:00 GMT on 16 February. [Official gazette PDF](https://agencia.ac.gov.br/wp-content/uploads/2021/02/DO16135248803656-1.pdf#page=2)\n2. **Diário Oficial do Estado do Acre** · PDF page 1, preamble to the public calamity decree. The decree cites a NOAA/NCEP-GFS forecast of up to **100 mm** in western Acre for **16–22 February 2021** and a SIPAM outlook for above-normal rainfall across Acre from February through April. [Official gazette PDF](https://agencia.ac.gov.br/wp-content/uploads/2021/02/DO16140183667617.pdf#page=1)\n3. **O Alto Acre** · **18 February 2021** · Opening paragraphs. The article reports an INMET yellow alert covering Cruzeiro do Sul and Tarauacá from 11 a.m. Acre time on 18 February, with forecast rainfall of **20–30 mm per hour or up to 50 mm per day**. [O Alto Acre article](https://oaltoacre.com/instituto-nacional-de-meteorologia-emite-alerta-amarelo-de-chuvas-intensas-para-cinco-cidades-do-acre/)\n4. **Sustainability (MDPI)** · Search excerpt beginning “In the city of Cruzeiro do Sul.” The study reports that the Juruá River reached **13.84 m on 15 February** and **14.31 m on 19 February 2021** in Cruzeiro do Sul. [Flood risk mapping study](https://www.mdpi.com/2071-1050/16/7/2999)\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"Acre Cruzeiro do Sul Juruá chuva previsão 16 fevereiro 2021 17 fevereiro INMET SIPAM rio Juruá Defesa Civil\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "at": "2026-12-02T10:21:23.564Z",
+      "query": "\"Cruzeiro do Sul\" \"Ipixuna\" Juruá cheia hidrograma dissertação níveis 2017 2019 propagação",
+      "r": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live search did not surface a dissertation on flood-wave propagation between Cruzeiro do Sul and Ipixuna for 2017–2019. It returned four related sources.\n\n1. **Agência Nacional de Águas e Saneamento Básico (ANA) — Acompanhamento do Rio Juruá.** On page 5, the station charts compare water levels for 2024–2026. An arrow connects Cruzeiro do Sul (12500000) to Ipixuna (12520000). [ANA monitoring bulletin, page 5](https://www.gov.br/ana/pt-br/sala-de-situacao/purus/boletins/diario/boletim_15_purus_publica-1767796772.21.pdf#page=5)\n2. **MDPI, *Sustainability* — Flood Risk Mapping during the Extreme February 2021 Flood in the Juruá River.** The hydrological data description identifies ANA station 12500000 at Cruzeiro do Sul and gives its time-series coverage as 1981–2019. [Article](https://www.mdpi.com/2071-1050/16/7/2999)\n3. **Portal Amazônia — 4 February 2017.** The article reports that Guajará and Ipixuna declared emergencies during the flood and that the Cruzeiro do Sul station recorded 14.24 m on 3 February. [Flood report](https://portalamazonia.com/cidades/defesa-civil-do-amazonas-envia-ajuda-para-calha-do-jurua-por-causa-da-cheia/)\n4. **Universidade Federal de Santa Catarina, LabHidro — HidroAPP.** The station table lists Cruzeiro do Sul (12500000) and Ipixuna (12520000) under the same sub-basin. [HidroAPP station table](https://www.labhidro.ufsc.br/hidroapp/index.html)\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"\\\"Cruzeiro do Sul\\\" \\\"Ipixuna\\\" Juruá cheia hidrograma dissertação níveis 2017 2019 propagação\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "at": "2026-12-02T10:24:07.632Z",
+      "url": "https://www.mdpi.com/2071-1050/16/7/2999",
+      "r": {
+        "content": [
+          {
+            "type": "text",
+            "text": "**Flood Risk Mapping during the Extreme February 2021 Flood in the Juruá River, Western Brazilian Amazonia, State of Acre**\n\n- **Publisher:** MDPI, *Sustainability*\n- **Published:** 3 April 2024 (line 141)\n- **Exact URL:** [https://www.mdpi.com/2071-1050/16/7/2999](https://www.mdpi.com/2071-1050/16/7/2999)\n- **Passage (Abstract, line 185):** “Some vulnerable urban neighborhoods were identified: Vila Cruzeirinho, Centro, Miritizal, and Da Várzea.”\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://www.mdpi.com/2071-1050/16/7/2999\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

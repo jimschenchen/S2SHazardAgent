@@ -1,0 +1,57 @@
+{
+  "url": "https://www.cooxupe.com.br/unidades/",
+  "retrieved_at": "2026-12-02T10:28:42.442Z",
+  "response": {
+    "content": [
+      {
+        "type": "text",
+        "text": "**Unidades** — Cooxupé (Cooperativa Regional de Cafeicultores em Guaxupé Ltda.). No publication or update date is visible. [https://www.cooxupe.com.br/unidades/](https://www.cooxupe.com.br/unidades/)\n\n> “faz pedido de insumos, solicita assistência técnica e até comercializa café, sem precisar se deslocar até a matriz, em Guaxupé.”\n\nIn the “Unidades” section, line 15 describes the services growers can access at Cooxupé’s advanced units.\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://www.cooxupe.com.br/unidades/\"}]"
+      }
+    ],
+    "isError": false
+  },
+  "supporting_responses": {
+    "area": {
+      "query": "Cooxupé núcleos unidades regiões Sul de Minas Cerrado Matas de Minas São Paulo cooperativa telefone Matas de Minas área atuação",
+      "retrieved_at": "2026-12-02T10:38:04.844Z",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "A busca encontrou a página oficial de unidades, que lista **Manhuaçu–MG**, e fontes da Cooxupé que confirmam atuação nas **Matas de Minas**. O telefone da unidade de Manhuaçu não apareceu nos resultados exibidos.\n\n| Resultado | Publicador | Data visível | Trecho e localização |\n|---|---|---|---|\n| [Unidades](https://www.cooxupe.com.br/unidades/) | Cooxupé | — | “Manhuaçu-MG”, na seção **Núcleos Cooxupé**. |\n| [Quem Somos](https://www.cooxupe.com.br/quem-somos/) | Cooxupé | — | A cooperativa informa que recebe café de mais de 360 municípios do Sul de Minas, Cerrado Mineiro, Matas de Minas e Média Mogiana paulista. Seção **Cooxupé**, primeiro parágrafo. |\n| [Relatório da Cooxupé](https://www.cooxupe.com.br/wp-content/uploads/2026/03/relatorio.pdf#page=13) | Cooxupé | 2025, ano de referência | A cooperativa informa que sua área total de ação e atuação chegou a 375 municípios em 2025, incluindo as Matas de Minas. Seção **A Cooxupé**, p. 11 impressa, p. 13 do PDF. |\n| [Colheita de café alcança 12% na área de atuação da Cooxupé](https://hubdocafe.cooxupe.com.br/colheita-de-cafe-alcanca-12-na-area-de-atuacao-da-cooxupe) | Hub do Café, Cooxupé | Publicado há 5 meses, segundo a busca | O trecho de abertura informa que, até 5 de junho, a colheita alcançou 12% na área atendida, que inclui as Matas de Minas. |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"Cooxupé núcleos unidades regiões Sul de Minas Cerrado Matas de Minas São Paulo cooperativa telefone Matas de Minas área atuação\"}]"
+          }
+        ],
+        "isError": false
+      },
+      "request_started_at": "2026-12-02T10:14:05.434Z",
+      "supporting_responses": {
+        "areaReport": {
+          "url": "https://www.cooxupe.com.br/wp-content/uploads/2026/03/relatorio.pdf#page=13",
+          "retrieved_at": "2026-12-02T10:29:07.344Z",
+          "response": {
+            "content": [
+              {
+                "type": "text",
+                "text": "The hosted live web tool could not open the requested PDF. Page 13, the publication date, and any source passage were unavailable. [Cooxupé PDF, page 13](https://www.cooxupe.com.br/wp-content/uploads/2026/03/relatorio.pdf#page=13)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://www.cooxupe.com.br/wp-content/uploads/2026/03/relatorio.pdf#page=13\"}]"
+              }
+            ],
+            "isError": false
+          }
+        }
+      }
+    },
+    "areaCompany": {
+      "url": "https://www.cooxupe.com.br/quem-somos/",
+      "retrieved_at": "2026-12-02T10:28:55.527Z",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "**Publisher:** Cooxupé (Cooperativa Regional de Cafeicultores em Guaxupé)  \n**Visible publication date:** None shown  \n**Passage:** “A cooperativa recebe café de mais de 360 municípios” (“The cooperative receives coffee from more than 360 municipalities”).  \n**Locator:** “A Cooxupé,” line 15. [https://www.cooxupe.com.br/quem-somos/](https://www.cooxupe.com.br/quem-somos/)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://www.cooxupe.com.br/quem-somos/\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  }
+}

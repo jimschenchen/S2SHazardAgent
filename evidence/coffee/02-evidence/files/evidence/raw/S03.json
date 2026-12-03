@@ -1,0 +1,37 @@
+{
+  "selectors": {
+    "provider": "aifs",
+    "init": "2026-08-26T12:00:00Z",
+    "lead": 24,
+    "product": "single",
+    "product_id": "aifs:2026082612:single:f024"
+  },
+  "retrieved_at": "2026-12-02T10:14:48.651Z",
+  "response": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"provider\": \"aifs\", \"cutoff_utc\": \"2026-08-26T18:00:00+00:00\", \"products\": [{\"product_id\": \"aifs:2026082612:single:f024\", \"title\": \"ECMWF AIFS 0.25 degree deterministic forecast, +24 h\", \"source_url\": \"https://ecmwf-forecasts.s3.eu-central-1.amazonaws.com/20260826/12z/aifs-single/0p25/oper/20260826120000-24h-oper-fc.grib2\", \"source_documentation\": \"https://www.ecmwf.int/en/forecasts/datasets/open-data\", \"initialized_at\": \"2026-08-26T12:00:00Z\", \"format\": \"GRIB2\", \"file_size\": 85724767, \"available_at\": \"2026-08-26T17:24:43Z\", \"availability_basis\": \"provider_object_last_modified\", \"product\": \"single\", \"lead_hours\": 24, \"valid_at\": \"2026-08-27T12:00:00Z\", \"catalogue\": \"ECMWF Open Data AWS mirror\", \"provider\": \"aifs\", \"cutoff_eligibility\": \"eligible\"}], \"result_type\": \"catalog_metadata\"}"
+      }
+    ],
+    "isError": false
+  },
+  "supporting_list_response": {
+    "selectors": {
+      "provider": "aifs",
+      "init": "2026-08-26T12:00:00Z",
+      "lead": 24,
+      "product": "single"
+    },
+    "retrieved_at": "2026-12-02T10:16:25.938Z",
+    "response": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"provider\": \"aifs\", \"cutoff_utc\": \"2026-08-26T18:00:00+00:00\", \"products\": [{\"product_id\": \"aifs:2026082612:single:f024\", \"title\": \"ECMWF AIFS 0.25 degree deterministic forecast, +24 h\", \"source_url\": \"https://ecmwf-forecasts.s3.eu-central-1.amazonaws.com/20260826/12z/aifs-single/0p25/oper/20260826120000-24h-oper-fc.grib2\", \"source_documentation\": \"https://www.ecmwf.int/en/forecasts/datasets/open-data\", \"initialized_at\": \"2026-08-26T12:00:00Z\", \"format\": \"GRIB2\", \"file_size\": 85724767, \"available_at\": \"2026-08-26T17:24:43Z\", \"availability_basis\": \"provider_object_last_modified\", \"product\": \"single\", \"lead_hours\": 24, \"valid_at\": \"2026-08-27T12:00:00Z\", \"catalogue\": \"ECMWF Open Data AWS mirror\", \"provider\": \"aifs\", \"cutoff_eligibility\": \"eligible\"}], \"result_type\": \"catalog_metadata\"}"
+        }
+      ],
+      "isError": false
+    }
+  }
+}

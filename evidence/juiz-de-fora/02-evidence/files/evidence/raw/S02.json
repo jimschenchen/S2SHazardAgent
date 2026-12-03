@@ -1,0 +1,12 @@
+{
+  "retrieved": "2026-12-02T10:19:45.194Z",
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "**Publisher:** Instituto Nacional de Meteorologia (INMET)  \n**Published:** 24 February 2026 at 15:14. **Updated:** 11 March 2026 at 08:00 (line 121).\n\n**Passage (line 124):** By the morning of 24 February, Juiz de Fora had recorded 579.3 mm of rain that month, “volume 240% acima da média climatológica de fevereiro que é de 170,3 mm.” [Fevereiro de 2026 com chuva acima da média em Minas Gerais](https://portal.inmet.gov.br/noticias/fevereiro-de-2026-com-chuva-acima-da-m%C3%A9dia-em-minas-gerais)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://portal.inmet.gov.br/noticias/fevereiro-de-2026-com-chuva-acima-da-m%C3%A9dia-em-minas-gerais\"}]"
+      }
+    ],
+    "isError": false
+  }
+}

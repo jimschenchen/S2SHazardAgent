@@ -1,0 +1,29 @@
+{
+  "query": "ICO Coffee Market Report July 2021 Brazilian frost Brazilian Naturals June July August 2021 ICO site:ico.org",
+  "retrieved_at": "2026-12-02T10:38:04.844Z",
+  "response": {
+    "content": [
+      {
+        "type": "text",
+        "text": "The live search found the International Coffee Organization’s July 2021 *Coffee Market Report*.\n\n| Publisher | Visible date | Passage and locator | Source |\n|---|---|---|---|\n| International Coffee Organization | July 2021 | **Page 1, opening summary.** Arabica prices reached their highest levels since November 2014 as supply concerns grew. Brazil suffered a severe frost on July 20. | [July report, page 1](https://www.ico.org/documents/cy2020-21/cmr-0721-e.pdf#page=1) |\n| International Coffee Organization | July 2021 | **Page 2, group indicator prices.** The Brazilian Naturals monthly average rose 8.4% to 160.62 US cents per pound, its highest level since January 2015. | [July report, page 2](https://www.ico.org/documents/cy2020-21/cmr-0721-e.pdf#page=2) |\n| International Coffee Organization | July 2021 | **Page 3, paragraph below Figure 2.** New York Arabica futures rose 25.4%, from 165.65 US cents per pound on July 20 to 207.80 on July 26. | [July report, page 3](https://www.ico.org/documents/cy2020-21/cmr-0721-e.pdf#page=3) |\n| International Coffee Organization | August 2021 | **Page 9, Table 1.** Brazilian Naturals averaged 148.12 US cents per pound in June, 160.62 in July, and 174.89 in August. | [August report, page 9](https://dev.ico.org/documents/cy2020-21/cmr-0821-e.pdf#page=9) |\n| International Coffee Organization | 11 August 2021 | **Opening paragraph.** ICO’s announcement reports that market volatility increased after the frost and that the July composite indicator averaged 152.24 US cents per pound. | [July report announcement](https://dev.ico.org/show_news.asp?id=761) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"ICO Coffee Market Report July 2021 Brazilian frost Brazilian Naturals June July August 2021 ICO site:ico.org\"}]"
+      }
+    ],
+    "isError": false
+  },
+  "request_started_at": "2026-12-02T10:14:05.434Z",
+  "supporting_responses": {
+    "icoAug": {
+      "url": "https://dev.ico.org/documents/cy2020-21/cmr-0821-e.pdf#page=9",
+      "retrieved_at": "2026-12-02T10:32:17.494Z",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live web tool could not open [the requested PDF at page 9](https://dev.ico.org/documents/cy2020-21/cmr-0821-e.pdf#page=9). The source did not appear in the live results, so I couldn’t verify its publisher, visible date, or a passage from page 9.\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://dev.ico.org/documents/cy2020-21/cmr-0821-e.pdf#page=9\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  }
+}

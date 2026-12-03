@@ -1,0 +1,12 @@
+{
+  "retrieved": "2026-12-02T10:19:27.701Z",
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "The hosted live web tool reported that the [requested PDF, page 4](https://agenciaminas.mg.gov.br/ckeditor_assets/attachments/23950/previsao_5dis_20260226.pdf#page=4) was inaccessible. It returned no source content, so I couldn’t verify the publisher or visible date, or quote a passage from page 4.\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://agenciaminas.mg.gov.br/ckeditor_assets/attachments/23950/previsao_5dis_20260226.pdf#page=4\"}]"
+      }
+    ],
+    "isError": false
+  }
+}

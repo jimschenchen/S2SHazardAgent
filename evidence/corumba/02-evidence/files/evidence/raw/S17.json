@@ -1,0 +1,31 @@
+{
+  "capture": {
+    "retrieved_at": "2026-12-02T10:31:49.844Z",
+    "url": "https://tempoagora.uol.com.br/noticia/2021/01/13/tempestade-em-corumba-ms-chuva-de-1-mes-em-3-horas-7330",
+    "line": 190,
+    "response": {
+      "content": [
+        {
+          "type": "text",
+          "text": "**Tempo Agora (UOL)** published the article on 13 January 2021 at 05:26 and updated it at 21:09 (lines 146–148).\n\n**Line 153:** “choveu 152,2 mm” in three hours in Corumbá, close to the reported January average of 155.2 mm.\n\nLine 190 contains a related-news template placeholder. The article body gives the storm date as 13 January 2020, while the publication date and image caption show 13 January 2021 (lines 146, 153, and 173). [Open the exact Tempo Agora URL](https://tempoagora.uol.com.br/noticia/2021/01/13/tempestade-em-corumba-ms-chuva-de-1-mes-em-3-horas-7330)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://tempoagora.uol.com.br/noticia/2021/01/13/tempestade-em-corumba-ms-chuva-de-1-mes-em-3-horas-7330\"}]"
+        }
+      ],
+      "isError": false
+    }
+  },
+  "related": [
+    {
+      "retrieved_at": "2026-12-02T10:31:34.887Z",
+      "query": "\"Tempestade em Corumbá\" \"152,2\" \"17 de janeiro\" janeiro 2021 Climatempo 156 166 Corumbá 7330 chuva",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live search found the requested Climatempo article and a matching article on Tempo Agora.\n\n1. **Climatempo** — Published 13 January 2021 at 05:26 and updated at 21:09. In the opening paragraph, “choveu 152,2 mm” refers to the three hours from 00:50 to 03:50 local time. The same paragraph gives a 12-hour total of 166.0 mm. [Climatempo article](https://www.climatempo.com.br/noticia/2021/01/13/tempestade-em-corumba-ms-chuva-de-1-mes-em-3-horas-7330)\n2. **Tempo Agora (UOL)** — Published 13 January 2021 at 05:26 and updated at 21:09. In the forecast paragraph following the rainfall totals, the article says, “O risco de temporais é alto pelo menos até o domingo, 17 de janeiro.” [Tempo Agora article](https://tempoagora.uol.com.br/noticia/2021/01/13/tempestade-em-corumba-ms-chuva-de-1-mes-em-3-horas-7330)\n\nBoth articles show 2021 in the publication date and image caption, while the opening paragraph gives the storm date as 13 January 2020.\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"\\\"Tempestade em Corumbá\\\" \\\"152,2\\\" \\\"17 de janeiro\\\" janeiro 2021 Climatempo 156 166 Corumbá 7330 chuva\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

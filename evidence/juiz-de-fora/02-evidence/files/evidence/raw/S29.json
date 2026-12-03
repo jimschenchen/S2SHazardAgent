@@ -1,0 +1,12 @@
+{
+  "retrieved": "2026-12-02T10:22:51.091Z",
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "The live search did not surface a source reporting that Cemig had restored power to **97% or 99% of customers in Juiz de Fora on 26 February 2026**. The results below cover the restoration effort and the reported outages.\n\n| Publisher | Visible publication date | Short passage and locator | Exact URL |\n|---|---|---|---|\n| Cemig | 26 February 2026 | “equipes técnicas atuando de forma contínua para recompor o fornecimento de energia nas áreas afetadas” (paragraph beginning “Além da suspensão do corte de energia”). | [Cemig statement on the suspension of cuts for nonpayment](https://www.cemig.com.br/noticia/imprensa/cemig-suspende-cortes-por-inadimplencia-em-juiz-de-fora-apos-fortes-chuvas/) |\n| Estado de Minas | 26 February 2026, 20:35 | “equipes estão atuando continuamente em Juiz de Fora” (paragraph beginning “A Cemig informou ainda”). | [Estado de Minas article on the Cemig announcement](https://www.em.com.br/gerais/2026/02/7363736-juiz-de-fora-cemig-suspende-cortes-de-energia-por-inadimplencia.html) |\n| Cemig | 25 February 2026 | “a companhia mobilizou suas equipes e estruturou um plano emergencial” (opening paragraph). | [Cemig update on electricity supply in Juiz de Fora and the region](https://www.cemig.com.br/noticia/imprensa/cemig-informa-sobre-situacao-do-fornecimento-de-energia-em-juiz-de-fora-e-regiao/) |\n| Tribuna de Minas | 25 February 2026, 10:44 | “Cerca de 1.500 pessoas permanecem sem energia elétrica em Juiz de Fora” (opening paragraph, citing Cemig’s morning update). | [Tribuna de Minas report on remaining outages](https://tribunademinas.com.br/noticias/cidade/25-02-2026/chuvas-energia.html) |\n| Acessa.com | 27 February 2026, 13:39 | “permanecem somente casos pontuais de falta de energia” (paragraph beginning “A Cemig informa que”). | [Acessa.com report on isolated outages](https://www.acessa.com/cidade/2026/02/312589-cemig-registra-apenas-ocorrencias-pontuais-apos-chuvas-e-mantem-mais-de-230-profissionais-em-campo-em-juiz-de-fora.html) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"Cemig energia Juiz de Fora 26 fevereiro 2026 restabelecimento chuvas 26/02 Cemig 97% 99% clientes\"}]"
+      }
+    ],
+    "isError": false
+  }
+}

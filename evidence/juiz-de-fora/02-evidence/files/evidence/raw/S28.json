@@ -1,0 +1,12 @@
+{
+  "retrieved": "2026-12-02T10:14:24.117Z",
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"provider\": \"gfs\", \"cutoff_utc\": \"2026-02-26T20:00:00+00:00\", \"products\": [{\"product_id\": \"gfs:2026022618:pgrb2:f006\", \"title\": \"NCEP GFS 0.25 degree forecast, +6 h\", \"source_url\": \"https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20260226/18/atmos/gfs.t18z.pgrb2.0p25.f006\", \"source_documentation\": \"https://www.nco.ncep.noaa.gov/pmb/products/gfs/\", \"initialized_at\": \"2026-02-26T18:00:00Z\", \"format\": \"GRIB2\", \"file_size\": 534897279, \"available_at\": \"2026-02-26T21:36:27Z\", \"availability_basis\": \"provider_object_last_modified\", \"product\": \"pgrb2\", \"lead_hours\": 6, \"valid_at\": \"2026-02-27T00:00:00Z\", \"catalogue\": \"NOAA Open Data\", \"provider\": \"gfs\", \"cutoff_eligibility\": \"after_cutoff\"}], \"result_type\": \"catalog_metadata\"}"
+      }
+    ],
+    "isError": false
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "retrieved": "2026-12-02T10:21:59.233Z",
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "**Tribuna de Minas** — [Prefeitura divulga lista de ruas com trânsito totalmente bloqueado; confira](https://tribunademinas.com.br/noticias/cidade/26-02-2026/prefeitura-divulga-lista-de-ruas-com-transito-totalmente-bloqueado-confira.html?amp=1)\n\n**Visible date (line 6)** — “2 dias atrás.” The URL is dated 26 February 2026.\n\n**Passage (lines 11–22)** — Juiz de Fora’s city government published a “lista de ruas com bloqueio total, atualizada às 13h30.” The listed closures include Avenida Barão do Rio Branco (Mergulhão) and Ponte Domingos Alves Pereira (Ponte Vermelha).\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://tribunademinas.com.br/noticias/cidade/26-02-2026/prefeitura-divulga-lista-de-ruas-com-transito-totalmente-bloqueado-confira.html?amp=1\"}]"
+      }
+    ],
+    "isError": false
+  }
+}

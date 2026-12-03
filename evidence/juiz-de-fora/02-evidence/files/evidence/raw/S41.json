@@ -1,0 +1,12 @@
+{
+  "retrieved": "2026-12-02T10:29:57.581Z",
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "**Acessa.com** · Published February 27, 2026 at 13:39 and updated at 14:38 (line 132).\n\nAcessa.com reported that Cemig had more than 230 professionals working around the clock to restore power in Juiz de Fora. “As equipes atuam principalmente em pontos da rede elétrica afetados por deslizamentos de terra, considerados locais mais críticos.” (Line 138.) [Open the article at the exact requested URL](https://www.acessa.com/cidade/2026/02/312589-cemig-registra-apenas-ocorrencias-pontuais-apos-chuvas-e-mantem-mais-de-230-profissionais-em-campo-em-juiz-de-fora.html)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://www.acessa.com/cidade/2026/02/312589-cemig-registra-apenas-ocorrencias-pontuais-apos-chuvas-e-mantem-mais-de-230-profissionais-em-campo-em-juiz-de-fora.html\"}]"
+      }
+    ],
+    "isError": false
+  }
+}

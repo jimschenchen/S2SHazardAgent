@@ -1,0 +1,12 @@
+{
+  "retrieved": "2026-12-02T10:30:23.450Z",
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "**Tribuna de Minas** · Published February 25, 2026 at 10:44 and updated at 10:56 (line 125).\n\n> Cerca de 1.500 pessoas permanecem sem energia elétrica em Juiz de Fora devido às fortes chuvas que atingiram a região na segunda-feira (23)\n\nThe opening paragraph (line 126) attributes the outage count to Cemig’s Wednesday morning update. [Open the article](https://tribunademinas.com.br/noticias/cidade/25-02-2026/chuvas-energia.html)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://tribunademinas.com.br/noticias/cidade/25-02-2026/chuvas-energia.html\"}]"
+      }
+    ],
+    "isError": false
+  }
+}

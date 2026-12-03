@@ -1,0 +1,13 @@
+{
+  "url": "https://revistacultivar.com.br/noticias/retorno-da-chuva-coloca-colheita-do-cafe-em-alerta-no-sudeste",
+  "retrieved_at": "2026-12-02T10:26:49.251Z",
+  "response": {
+    "content": [
+      {
+        "type": "text",
+        "text": "**Revista Cultivar** published the article on **26 August 2026 at 15:34 (UTC−3)**, with the byline “Inmet, edição Revista Cultivar” (lines 13–15). [Retorno da chuva coloca colheita do café em alerta no Sudeste](https://revistacultivar.com.br/noticias/retorno-da-chuva-coloca-colheita-do-cafe-em-alerta-no-sudeste)\n\n> Precipitações previstas para regiões produtoras podem dificultar operações e afetar a qualidade dos grãos\n\n— Article subheading, line 9.\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://revistacultivar.com.br/noticias/retorno-da-chuva-coloca-colheita-do-cafe-em-alerta-no-sudeste\"}]"
+      }
+    ],
+    "isError": false
+  }
+}

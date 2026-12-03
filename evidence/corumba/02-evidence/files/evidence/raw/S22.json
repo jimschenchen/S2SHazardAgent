@@ -1,0 +1,43 @@
+{
+  "capture": {
+    "retrieved_at": "2026-12-02T10:34:37.781Z",
+    "url": "https://imprensams.com.br/urgentes/2021/01/13/prefeitura-atua-para-minimizar-transtornos-provocados-pela-chuva/",
+    "response": {
+      "content": [
+        {
+          "type": "text",
+          "text": "**Imprensa MS** published the article on January 13, 2021, at 16:58 (lines 29–32). [Prefeitura atua para minimizar transtornos provocados pela chuva](https://imprensams.com.br/urgentes/2021/01/13/prefeitura-atua-para-minimizar-transtornos-provocados-pela-chuva/)\n\nThe article reports that Corumbá received more than 187.2 mm of rain overnight. It describes the municipal response in the hardest-hit areas (lines 38–39).\n\n> “trabalhando para minimizar os problemas provocados principalmente nos bairros Cristo Redentor, Cravo Vermelho e Popular Velha” (line 39)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://imprensams.com.br/urgentes/2021/01/13/prefeitura-atua-para-minimizar-transtornos-provocados-pela-chuva/\"}]"
+        }
+      ],
+      "isError": false
+    }
+  },
+  "related": [
+    {
+      "retrieved_at": "2026-12-02T10:24:34.704Z",
+      "query": "Corumbá 13 janeiro 2021 187 188 mm 152,2 INMET chuva CEMADEN A724 estação automático horário 12 13",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live search found five relevant sources. It did not surface the original INMET A724 hourly readings or a primary CEMADEN data record for 12–13 January 2021.\n\n| Publisher | Visible date | Passage and locator | Exact URL |\n|---|---|---|---|\n| Climatempo | 13 Jan 2021 | Opening paragraph reports **152.2 mm** from 00:50 to 03:50 local time and **166.0 mm** over the 12 hours ending at 03:50. The paragraph gives the year as 2020, while the publication date and image caption give 2021. | [Article](https://www.climatempo.com.br/noticia/2021/01/13/tempestade-em-corumba-ms-chuva-de-1-mes-em-3-horas-7330) |\n| Climatempo | 13 Jan 2021 | Opening paragraph attributes about **152 mm in three hours** to CEMADEN and reports **187.6 mm in 24 hours**, from about 15:20 on 12 January to 15:20 on 13 January, local time. | [Article](https://www.climatempo.com.br/noticia/2021/01/13/risco-de-tempestades-continua-alto-em-mato-grosso-do-sul-7342) |\n| Diário Corumbaense | 14 Jan 2021 | Body paragraphs 2–3 report **131.4 mm** and **50 mm** in two distinct INMET automatic-station rainfall periods, with **181.4 mm** reported for the day. The article also attributes **187.2 mm in eight hours** to CEMADEN. | [Article](https://diarionline.com.br/?id=122166&s=noticia) |\n| Imprensa MS | 13 Jan 2021 | Body paragraphs 1 and 4 cite CEMADEN for **more than 187.2 mm** between 23:00 on 12 January and 07:00 on 13 January. The gauge at Escola Municipal Almirante Tamandaré recorded **109 mm** between 01:00 and 02:00. | [Article](https://imprensams.com.br/urgentes/2021/01/13/prefeitura-atua-para-minimizar-transtornos-provocados-pela-chuva/) |\n| SEMAGRO, Mato Grosso do Sul | Publication date not shown in the live result | Page 1 identifies **A724** as INMET’s automatic surface weather station in Corumbá and gives its installation date as **27 October 2006**. | [Report, page 1](https://www.cemtec.ms.gov.br/wp-content/uploads/2020/04/Relat%C3%B3rio-especial-de-Corumb%C3%A1_MS.pdf#page=1) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"Corumbá 13 janeiro 2021 187 188 mm 152,2 INMET chuva CEMADEN A724 estação automático horário 12 13\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "retrieved_at": "2026-12-02T10:34:37.781Z",
+      "url": "https://imprensams.com.br/urgentes/2021/01/13/prefeitura-atua-para-minimizar-transtornos-provocados-pela-chuva/",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "**Imprensa MS** published the article on January 13, 2021, at 16:58 (lines 29–32). [Prefeitura atua para minimizar transtornos provocados pela chuva](https://imprensams.com.br/urgentes/2021/01/13/prefeitura-atua-para-minimizar-transtornos-provocados-pela-chuva/)\n\nThe article reports that Corumbá received more than 187.2 mm of rain overnight. It describes the municipal response in the hardest-hit areas (lines 38–39).\n\n> “trabalhando para minimizar os problemas provocados principalmente nos bairros Cristo Redentor, Cravo Vermelho e Popular Velha” (line 39)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://imprensams.com.br/urgentes/2021/01/13/prefeitura-atua-para-minimizar-transtornos-provocados-pela-chuva/\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "gaps": [
+    {
+      "id": "G01",
+      "question_id": "Q01",
+      "description": "Need the last publicly available pre-cutoff, timed same-gauge log or original bulletin for Cruzeiro do Sul, the reading type and gauge zero, and all local reference-level definitions then in force. The 14.02 m press date conflicts with its weekday; the located bulletin that assigns the date and lists later readings includes post-cutoff material. No verified pre-cutoff edition establishes a timed 16 February series. Targeted searches for an earlier edition and the 14.08 m observation did not establish public availability by cutoff."
+    },
+    {
+      "id": "G02",
+      "question_id": "Q02",
+      "description": "No matched pre-cutoff point rain-gauge sequence, contributing-area basin mean or synchronized upstream/tributary stage and rainfall sequence was verified. The areal estimate and contemporaneous Porto Walter maximum-alert mention do not time upstream response or separate local surface flooding from the main-stem response."
+    },
+    {
+      "id": "G03",
+      "question_id": "Q02",
+      "description": "No verified local 24-hour hydrological forecast or rainfall amount valid for 17 Feb 06:00 through 18 Feb 06:00 UTC−05:00. GFS 16 Feb 18Z and 17 Feb 00Z archive records mark availability unverified and supply no basin precipitation summary. A regional weekly maximum does not isolate rain remaining after issue."
+    },
+    {
+      "id": "G04",
+      "question_id": "Q03",
+      "description": "Need municipal verification of observation times and current household, shelter, access and closure status at each named location in Cruzeiro do Sul. The Ecos report confirms impacts broadly, while the detailed ContilNet excerpts are indexed leads. No verified pre-cutoff route or passability list was retrieved."
+    },
+    {
+      "id": "G05",
+      "question_id": "Q04",
+      "description": "No pre-cutoff matched, time-aligned pair of flood hydrographs, calibrated routing study or resolved crest times for this reach were retrieved. Need station datum histories, common time basis, sampling/telemetry intervals, intervening tributary inflow and rainfall, and comparable historical events for any lag estimate."
+    },
+    {
+      "id": "G06",
+      "question_id": "Q05",
+      "description": "No verified Ipixuna station reading, recent local series, datum, sampling basis, local alert and overflow levels, or local hydrologic trend forecast as of cutoff. Need a time-stamped local measurement and applicable local thresholds by gauge before making a stage judgment."
+    },
+    {
+      "id": "G07",
+      "question_id": "Q05",
+      "description": "Need Ipixuna civil defence to confirm exact impact locations and observed times, exposed households, route or landing access, local response resources, the duty lead, and verified primary and backup channels. A same-day news report reports flooding broadly, with no verified impact particulars or operating contact. The post-cutoff gazette excerpt belongs to a Guajará decree and cannot establish Ipixuna conditions."
+    },
+    {
+      "id": "G08",
+      "question_id": "Q06",
+      "description": "Need current Cruzeiro do Sul roster, named gauge and patrol leads, sampling/feed availability, safe routes, transport, communications, shelters and capacity limits. Also need the in-force plan and local escalation and stand-down authority. Any proposed watch and patrol timetable is subject to these checks."
+    },
+    {
+      "id": "G09",
+      "question_id": "Q07",
+      "description": "No in-force Ipixuna flood contingency plan, verified duty/escalation route, notification criteria or action authority at cutoff was retrieved. Need to confirm who owns and authorizes a separate local brief, its recipients, and repeat-check and state escalation arrangements if local contact or information remains unverified."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "capture": {
+    "retrieved_at": "2026-12-02T10:21:26.696Z",
+    "query": "2020 Corumbá incêndio Pantanal antes:2021-01-14 Serra do Amolar Passo do Lontra Porto da Manga Estrada Parque queimadas setembro outubro rppn",
+    "response": {
+      "content": [
+        {
+          "type": "text",
+          "text": "1. **Marinha do Brasil — 16 October 2020.** The operation update lists areas where crews were monitoring controlled fire hotspots. Excerpt: “Serra do Amolar, Rabicho, Estrada Parque até o Porto da Manga e no Passo do Lontra”. [Operação Pantanal](https://www.marinha.mil.br/noticias/operacao-pantanal-equipes-atuam-no-monitoramento-de-focos-controlados)\n2. **Correio do Estado — 4 October 2020.** The article identifies the areas in critical condition near Corumbá: “na Serra do Amolar, Passo do Lontra e Porto Esperança, distritos do município de Corumbá.” [Pantanal de Corumbá é a área mais afetada pelo fogo](https://correiodoestado.com.br/cidades/serra-do-amolar-passo-do-lontra-e-porto-esperanca-sao-as-areas-mais-a/377816/)\n3. **Diário Corumbaense — 26 September 2020.** The article reports that firefighters brought a large fire under control “na RPPN (Reserva Particular do Patrimônio Natural) Eliezer Batista (Novos Dourados)” in the Serra do Amolar. [Força-tarefa combate incêndio em reserva natural na Serra do Amolar](https://diarionline.com.br/?id=120025&s=noticia)\n4. **Diário Corumbaense — publication date unavailable in the live result.** On page 4, the newspaper reports that Corumbá recorded 212 hotspots in 48 hours and that “nesses primeiros oito dias de outubro, já foram contabilizados 739 focos.” [Diário Corumbaense, page 4](https://diarionline.com.br/static/edicoes/diariocorumbaense-2628.pdf#page=4)\n5. **Folha de S.Paulo — 6 October 2020.** The article describes the response in the Serra do Amolar: “Nos últimos dias, Rabelo, um coronel aposentado da PM Ambiental de Mato Grosso do Sul, está na Serra do Amolar coordenando esforços contra o fogo.” [Incontrolável, fogo já consumiu 26,5% do Pantanal, mostram satélites](https://www1.folha.uol.com.br/ambiente/2020/10/incontrolavel-fogo-ja-consumiu-265-do-pantanal-mostram-satelites.shtml)\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"2020 Corumbá incêndio Pantanal antes:2021-01-14 Serra do Amolar Passo do Lontra Porto da Manga Estrada Parque queimadas setembro outubro rppn\"}]"
+        }
+      ],
+      "isError": false
+    }
+  },
+  "related": [
+    {
+      "retrieved_at": "2026-12-02T10:32:16.468Z",
+      "url": "https://www.marinha.mil.br/noticias/operacao-pantanal-equipes-atuam-no-monitoramento-de-focos-controlados",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live web tool could not open the [requested Marinha do Brasil URL](https://www.marinha.mil.br/noticias/operacao-pantanal-equipes-atuam-no-monitoramento-de-focos-controlados). The source did not appear in the tool output, so no visible date, passage, or locator was available.\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://www.marinha.mil.br/noticias/operacao-pantanal-equipes-atuam-no-monitoramento-de-focos-controlados\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

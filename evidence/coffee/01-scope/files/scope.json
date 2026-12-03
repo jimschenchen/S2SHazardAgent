@@ -1,0 +1,51 @@
+{
+  "task_id": "brazil-coffee-operations-prompt-only",
+  "task_version": "1.0.0",
+  "cutoff_utc": "2026-08-26T18:00:00+00:00",
+  "service_audience": "The coffee cooperative’s harvest and drying coordinator planning the first regional calls and preparations. The coordinator reviews the report. Responsible personnel make calls, dispatch resources and grant technical approval.",
+  "geography": "Cooxupé’s operating areas in Sul de Minas, Cerrado Mineiro and Matas de Minas in Minas Gerais, and São Paulo, Brazil, with historical evidence sought in Brazil’s main coffee-growing regions. Verify the footprint of each survey, forecast and operating area.",
+  "language": "English",
+  "decision_period": "Historical service issue and public-information cutoff at 15:00 BRT on 26 August 2026 (18:00 UTC). First regional calls targeted for 18:00 BRT on 26 August (21:00 UTC). First review at 09:00 BRT on 27 August (12:00 UTC). BRT is UTC−03:00.",
+  "questions": [
+    {
+      "id": "Q01",
+      "text": "What was the latest comparable Cooxupé 2026 harvest survey publicly available at issue for each region, what did it measure, and how far can its field-stage estimates be carried forward to 26 August? How should a region without comparable data be handled?"
+    },
+    {
+      "id": "Q02",
+      "text": "Which as-issued weather forecast covers each operating area, when was it initialized, issued and publicly available, and how do the start and end of its accumulation period relate to the first calls and first review?"
+    },
+    {
+      "id": "Q03",
+      "text": "What do pre-cutoff local accounts of past weather impacts in Brazil’s main coffee-growing regions document about the places and assets affected, and which observations are relevant to the first calls?"
+    },
+    {
+      "id": "Q04",
+      "text": "What should the first calls establish about crops still in the field, and under what weather, maturity, harvest-capacity and access conditions should a site continue, advance, pause or reassess picking?"
+    },
+    {
+      "id": "Q05",
+      "text": "What should the first calls establish about lots drying outdoors, and under what conditions should a site continue drying, cover the lots, move them to verified drying or receiving capacity, or hold for technical review?"
+    },
+    {
+      "id": "Q06",
+      "text": "What should the first calls establish about lots under cover or in storage, and under what conditions should a site monitor, segregate, arrange technical review or consider transfer?"
+    },
+    {
+      "id": "Q07",
+      "text": "What site, staffing, transport and receiving constraints must be confirmed before any arrangement is feasible, and who can approve or commit resources?"
+    },
+    {
+      "id": "Q08",
+      "text": "Which regional calls and preparations should come first given the forecast overlap, measured crop stage, possible outdoor exposure, evidence gaps and logistical constraints, and what replies would change that order?"
+    },
+    {
+      "id": "Q09",
+      "text": "How should the coordinator handle an unreachable contact, reassess the plan at 09:00 BRT on 27 August and change preparations if new information arrives?"
+    },
+    {
+      "id": "Q10",
+      "text": "What additional evidence would support a claim about local supply flow, crop production or international prices, and what can pre-cutoff historical evidence establish about each link?"
+    }
+  ]
+}

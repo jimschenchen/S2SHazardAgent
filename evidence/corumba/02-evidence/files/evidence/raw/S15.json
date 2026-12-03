@@ -1,0 +1,15 @@
+{
+  "capture": {
+    "retrieved_at": "2026-12-02T10:21:00.504Z",
+    "query": "2020 Corumbá Defesa Civil alagamento Ladeira Cunha e Cruz Porto Geral Cervejaria Jardim dos Estados enxurrada Rua Albuquerque",
+    "response": {
+      "content": [
+        {
+          "type": "text",
+          "text": "The live search did not return a 2020 source linking flooding at Ladeira Cunha e Cruz with the other locations in the query. These five results cover related incidents in Corumbá.\n\n| Publisher | Visible date | Passage and locator | Source |\n|---|---|---|---|\n| Capital do Pantanal | 17 Mar 2020, updated 3 Mar 2026 | “A Defesa Civil foi chamada para dar o suporte necessário.” The preceding sentence places the landslide near posto Ênio Cunha in Cervejaria. The passage appeared in the search result. The live tool could not open the exact URL to verify line numbers. | [Chuva causa deslizamento de encosta no bairro Cervejaria](https://www.capitaldopantanal.com.br/geral/2020/03/17/chuva-causa-deslizamento-de-encosta-no-bairro-cervejaria) |\n| Diário Corumbaense | 26 Oct 2020 | “Trecho alagado da Frei Mariano, principal rua do Centro de Corumbá” (photo caption, line 9). | [Volume de chuva já chega a 15,2 mm com ventos de até 78 km/h em Corumbá](https://diarionline.com.br/?id=120598&s=noticia) |\n| Diário Corumbaense | 13 Jan 2021 | “na região da prainha do Porto Geral, o volume de chuva foi 158,6 mm” (line 18). | [Bombeiros e voluntários resgatam moradores de áreas alagadas pela chuva](https://diarionline.com.br/?id=122127&s=noticia) |\n| Diário Corumbaense | 20 Feb 2019 | “limite entre os bairros Popular Nova e Jardim dos Estados, parte alta, novamente moradores registraram alagamento da via” (line 12, referring to Rua Rio Grande do Sul). | [Chuva provoca deslizamento e alagamentos em “velhos” pontos de Corumbá](https://www.diarionline.com.br/?id=108317&s=noticia) |\n| Diário Corumbaense | 22 Jan 2024 | “ruas onde são recorrentes os alagamentos, como na rua Albuquerque esquina com a General Dutra” (line 18, attributed to the Defesa Civil coordinator). | [Volume de chuva desta segunda-feira chegou aos 100 milímetros em Corumbá](https://www.diarionline.com.br/?id=142917&s=noticia) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"2020 Corumbá Defesa Civil alagamento Ladeira Cunha e Cruz Porto Geral Cervejaria Jardim dos Estados enxurrada Rua Albuquerque\"}, {\"type\": \"open_page\", \"url\": \"https://diarionline.com.br/?id=120598&s=noticia\"}]"
+        }
+      ],
+      "isError": false
+    }
+  }
+}

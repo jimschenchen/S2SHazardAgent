@@ -1,0 +1,12 @@
+{
+  "retrieved": "2026-12-02T10:24:16.078Z",
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "**Regras e Procedimentos de Distribuição (Prodist)**\n\n- **Publisher:** Agência Nacional de Energia Elétrica (ANEEL)\n- **Visible dates (line 5):** Published 8 February 2022 at 15:15. Updated 21 May 2026 at 15:11.\n- **Passage (line 14, “Procedimento de Distribuição - Prodist”):** ANEEL says Normative Resolution No. 956/2021 established the electricity distribution procedures for Brazil’s National Electric System and took effect on 1 January 2022.\n\n[Exact URL](https://www.gov.br/aneel/pt-br/centrais-de-conteudos/procedimentos-regulatorios/prodist)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://www.gov.br/aneel/pt-br/centrais-de-conteudos/procedimentos-regulatorios/prodist\"}]"
+      }
+    ],
+    "isError": false
+  }
+}

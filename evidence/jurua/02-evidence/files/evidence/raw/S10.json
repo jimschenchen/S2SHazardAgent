@@ -1,0 +1,42 @@
+{
+  "retrievals": [
+    {
+      "at": "2026-12-02T10:16:43.512Z",
+      "r": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live search did not surface the municipal flood contingency plan documents for Ipixuna (AM) or Cruzeiro do Sul (AC). Cruzeiro do Sul’s February 2021 emergency decree explicitly cites its operational plan. For Ipixuna, the search surfaced the state decree ratifying the municipality’s flood emergency.\n\n1. **Diário Oficial do Estado do Amazonas** · 5 March 2021 · Decree No. 43.515, p. 1, Art. 1. The state ratified Ipixuna’s emergency declaration after the Juruá and its tributaries flooded neighborhoods and rural and Indigenous communities. The preamble cites Ipixuna Municipal Decree No. 076 of 22 February 2021. [Official PDF](https://www.pge.am.gov.br/wp-content/uploads/2021/03/57-Decreto-de-05-de-marco-de-2021..pdf#page=1)\n2. **Diário Oficial do Estado do Acre**, hosted by Escavador · 18 February 2021 · p. 19, Arts. 1–2. Cruzeiro do Sul declared a Level II flood emergency in the riverside area identified in its operational contingency plan and assigned response planning to municipal Civil Defense. [Gazette page](https://www.escavador.com/diarios/4444312/DOEAC/unico/2021-02-18?page=19)\n3. **Portal Estado do Acre Notícias** · 15 February 2021 · Closing quote from Mayor Zequinha Lima. “Temos o plano de contingência,” the mayor said, adding that the municipality was monitoring families who needed help. [Emergency declaration coverage](https://estadodoacre.com.br/2021/02/prefeitura-de-cruzeiro-do-sul-decreta-situacao-de-emergencia-em-razao-de-enchente-nos-rios/)\n4. **Portal Estado do Acre Notícias** · 18 February 2021 · Headline and paragraph beginning “Desde o início da gestão.” The outlet reported that the Juruá had reached 14.27 m and that the city had prepared a contingency plan to support families as the water rose. [Flood report](https://estadodoacre.com.br/2021/02/rio-jurua-em-cruzeiro-do-sul-atinge-maior-cheia-historica-com-marca-de-1427-metros/)\n5. **Folha do Acre** · 12 January 2021 · Paragraph beginning “Segundo o Plano de Contingência.” The plan had been revised for the pandemic and called for placing the first displaced families in housing paid for through *aluguel social* if needed. [January flood coverage](https://folhadoacre.com.br/cruzeiro-do-sul/enchente-em-cruzeiro-ja-atinge-20-mil-pessoas-e-tendencia-e-que-rio-continue-subindo/)\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"Ipixuna Amazonas plano contingência inundação 2020 2021 Defesa Civil municipal Cruzeiro do Sul Acre plano contingência Rio Juruá fevereiro 2021\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "at": "2026-12-02T10:17:04.526Z",
+      "query": "\"Juruá\" \"16 de fevereiro de 2021\" \"Cruzeiro do Sul\" enchente",
+      "r": {
+        "content": [
+          {
+            "type": "text",
+            "text": "1. **Diário Oficial do Estado do Acre**, 18 February 2021. Municipal Decree No. 110/2021, dated 16 February, declared a Level II emergency in Cruzeiro do Sul and recorded the Juruá at **14.02 m**, above its **13.00 m** flood threshold. Locator: page 19, first recital of the decree. [Diário Oficial, archived by Escavador](https://www.escavador.com/diarios/4444312/DOEAC/unico/2021-02-18?page=19)\n\n2. **Diário Oficial do Estado do Acre**, 16 February 2021. State Decree No. 8.029 declared a state of emergency in flood-affected areas of ten municipalities, including Cruzeiro do Sul. Locator: issue 12.982, page 1, decree heading. [Official gazette PDF](https://agencia.ac.gov.br/wp-content/uploads/2021/02/DO16135248803656-1.pdf#page=1)\n\n3. **ac24horas**, 16 February 2021 at 20:36. Edmilson Ferreira reported that the Juruá was at maximum alert in Cruzeiro do Sul and Porto Walter. Locator: paragraph beginning “O Rio Tarauacá está em nível de atenção”. [ac24horas article](https://ac24horas.com/2021/02/16/nivel-do-riozinho-do-rola-sobe-muito-nesta-terca-feira-e-entra-em-alerta-maximo/)\n\n4. **O Dia SP**, 16 February 2021. The newspaper reported that the Juruá in Cruzeiro do Sul and the Purus in Santa Rosa do Purus were on alert. Locator: page 3, paragraph beginning “O Rio Juruá, em Cruzeiro do Sul”. [O Dia SP edition PDF](https://www.jornalodiasp.com.br/wp-content/uploads/2021/02/20210216.pdf#page=3)\n\n5. **Portal da Legislação do Estado do Acre**, decree dated 22 February 2021. State Decree No. 8.084 declared a state of public calamity and cited historic flood levels in Cruzeiro do Sul, Sena Madureira, and Tarauacá. Locator: recital beginning “CONSIDERANDO a evolução gradual”. [Decree No. 8.084](https://www.legis.ac.gov.br/detalhar/4311)\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"\\\"Juruá\\\" \\\"16 de fevereiro de 2021\\\" \\\"Cruzeiro do Sul\\\" enchente\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "at": "2026-12-02T10:28:35.960Z",
+      "url": "https://www.escavador.com/diarios/4444312/DOEAC/unico/2021-02-18?page=19",
+      "r": {
+        "content": [
+          {
+            "type": "text",
+            "text": "- **Publisher** — Diário Oficial do Estado do Acre, hosted by Escavador.\n- **Visible date** — 18 February 2021, *Único* edition, page 19.\n- **Passage** — Cruzeiro do Sul’s Decree No. 110/2021 declares a “SITUAÇÃO DE EMERGÊNCIA NÍVEL II” in areas of the municipality affected by the 2021 floods (web text, lines 99–100). [Open the exact source URL](https://www.escavador.com/diarios/4444312/DOEAC/unico/2021-02-18?page=19)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://www.escavador.com/diarios/4444312/DOEAC/unico/2021-02-18?page=19\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

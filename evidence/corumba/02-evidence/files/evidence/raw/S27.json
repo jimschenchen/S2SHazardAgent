@@ -1,0 +1,30 @@
+{
+  "capture": {
+    "retrieved_at": "2026-12-02T10:29:20.879Z",
+    "query": "Ladário Corumbá cota 2020 dezembro janeiro 2021 Paraguai boletim hidrológico janeiro 2021 8 12 ANA CPRM Imasul Ladário antes:2021-01-14",
+    "response": {
+      "content": [
+        {
+          "type": "text",
+          "text": "The live search did not return a January 8 or January 12, 2021 hydrological bulletin for Ladário. The closest official bulletin returned was dated January 18 and reported a January 1 reading of 20 cm.\n\n| Publisher | Visible date | Passage and locator | Exact URL |\n|---|---|---|---|\n| IMASUL | December 15, 2020 | Opening paragraph. The Ladário gauge was just 3 cm above its minimum reference level. | [IMASUL article](https://www.imasul.ms.gov.br/nivel-do-rio-paraguai-continua-preocupando-e-previsao-e-de-poucas-chuvas-ate-fim-do-ano/) |\n| Imprensa MS | December 22, 2020 | Article body. Citing IMASUL, the article reported little improvement in December and gave 256 cm as the normal level at the Ladário gauge. | [Imprensa MS article](https://imprensams.com.br/ultimas/2020/12/22/dois-meses-apos-fim-da-estiagem-rio-paraguai-continua-com-nivel-abaixo-do-normal/) |\n| Serviço Geológico do Brasil (SGB/CPRM) | January 18, 2021, from the bulletin filename | Page 7, Figure 6 discussion. Ladário’s January 1 level of 20 cm was comparable to readings in several past drought years. | [January 18 bulletin, page 7](https://www.sgb.gov.br/sace/boletins/Paraguai/20210118_17-20210118%20-%20170705.pdf#page=7) |\n| Serviço Geológico do Brasil (SGB/CPRM) | December 2021 | Annual report, §9, p. 34. SGB/CPRM said it had warned from the first week of January that there was a 97% probability of below-normal high-water levels in 2021. | [Annual report, page 34](https://rigeo.sgb.gov.br/jspui/bitstream/doc/22535/3/relatorio_SAH_paraguai_2021%20.pdf#page=34) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"Ladário Corumbá cota 2020 dezembro janeiro 2021 Paraguai boletim hidrológico janeiro 2021 8 12 ANA CPRM Imasul Ladário antes:2021-01-14\"}]"
+        }
+      ],
+      "isError": false
+    }
+  },
+  "related": [
+    {
+      "retrieved_at": "2026-12-02T10:32:54.285Z",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live search did not return a CPRM forecast dated **8 January 2021**. The annual report says SGB/CPRM had been warning of a 97% chance of below-normal flooding since the first week of January. The special bulletin identified in the results was released on **18 January 2021**.\n\n1. **Serviço Geológico do Brasil (SGB/CPRM)** · 18 January 2021 · Special bulletin, page 6, text before Figure 4. “Existe a probabilidade de 97% de o rio ter uma cheia abaixo da média em 2021.” The passage gives Ladário’s average annual flood peak as 4.51 m. [Special bulletin, page 6](https://www.sgb.gov.br/sace/boletins/Paraguai/20210118_17-20210118%20-%20170705.pdf#page=6)\n2. **CPRM** · 2021 · Annual operations report, repository abstract. The report dates the 97% warning to “a partir da primeira semana de janeiro” and says the forecast was reinforced over the course of the year. [Annual operations report](https://rigeo.sgb.gov.br/items/8d54e2f7-25f2-4166-a03d-2e587a8399f7)\n3. **Capital do Pantanal** · 21 January 2021 · Opening paragraph. The article reports that SGB/CPRM released its first special bulletin forecasting the 2021 flood season on Monday, 18 January. [Capital do Pantanal article](https://www.capitaldopantanal.com.br/geral/2021/01/21/servico-geologico-do-brasil-divulga-prognostico-para-cheia-na-bacia-do-rio-paraguai)\n4. **Campo Grande News** · 20 January 2021, 18:59 · Opening two paragraphs. The article attributes the 97% estimate to SGB/CPRM and reports a 3% chance of reaching Ladário’s average annual peak of 4.51 m. [Campo Grande News article](https://www.campograndenews.com.br/meio-ambiente/ano-deve-repetir-seca-intensa-no-pantanal-com-rio-paraguai-em-nivel-critico)\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"CPRM janeiro 2021 97% cheia abaixo normal Ladário primeira previsão 2021 8 janeiro rio Paraguai Ladário CPRM\"}]"
+          }
+        ],
+        "isError": false
+      },
+      "query": "CPRM janeiro 2021 97% cheia abaixo normal Ladário primeira previsão 2021 8 janeiro rio Paraguai Ladário CPRM"
+    }
+  ]
+}

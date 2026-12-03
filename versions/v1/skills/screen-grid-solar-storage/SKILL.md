@@ -1,0 +1,13 @@
+---
+name: screen-grid-solar-storage
+description: Screen candidate cities that would rely on grid and solar charging. Use events with overlapping disruptions and multiyear solar generation for a fixed configuration to support conditional site screening.
+---
+
+Function: domain analysis and discovery. Use the analysis question, admitted sources, and time window supplied by the service entry point. Return evidence, applicable calculations, alternative explanations, and the bounds of the judgement for the service action and report.
+
+For historical services, verify observation dates, data validity windows, and public availability independently. Keep later research, reanalyses, quality-control revisions, and future surveys out of the initial report. Obtain additional material only when the task permits it and the analysis requires it. Record unknowns and the conditions needed to resolve them, and complete the work supported by the available evidence.
+
+1. Use city names, nearby coordinates, and terms such as alagamento, deslizamento, apagão, vendaval, granizo, and raios to find candidate reports. Verify whether the city was affected, supplied a rescue team, or was within the warning area. Bound the same episode using the start date in local incident records and the utility's repair dates.
+2. If admitted daily irradiance covers the full window, extract values for the same representative point in the city and the corresponding interval. When requested and the baseline is available, compare descriptively with a multiyear monthly average. A full-day value for a day still in progress was unavailable at issue. For slopes, roads, feeders, solar generation, and storage, distinguish observed exposure from failure pathways requiring verification. Check susceptibility-map scale and state site conditions at the supported spatial precision.
+3. Only for long-term resource or siting tasks with suitable inputs, estimate the annual generation of a reference solar system using its specified capacity, orientation, tilt, and losses on a full year of hourly data. Use a continuous source period for a separate multiyear horizontal irradiance series. Verify units, leap-year hour counts, and timestamps. Give the trend, period, and range separately.
+4. Use planning trends and shift-level service assessments separately. Scope the shift-level task to the operational decision. Use the event to identify which compound failure configurations to check and use historical resource changes to constrain long-term supply judgements. Where site and feeder records are absent, express investment judgements as verifiable siting, connection, and available-energy conditions.

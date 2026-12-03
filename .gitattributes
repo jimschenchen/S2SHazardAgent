@@ -1,0 +1,4 @@
+# Fingerprints cover the exact bytes of evidence, task materials and Agent versions.
+evidence/** -text
+tasks/** -text
+versions/** -text

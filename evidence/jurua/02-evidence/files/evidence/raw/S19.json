@@ -1,0 +1,43 @@
+{
+  "retrievals": [
+    {
+      "at": "2026-12-02T10:18:58.768Z",
+      "query": "site:gov.br inmet \"16/02/2021\" chuva Acre aviso",
+      "r": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live search did not surface an INMET rain warning for Acre dated 16 February 2021. It returned these related official sources.\n\n| Publisher | Visible date | Passage and locator | Exact URL |\n|---|---|---|---|\n| Diário Oficial do Estado do Acre | 16 February 2021 | The decree cites a forecast from CPTEC/INPE, INMET and FUNCEME indicating a higher probability of above-normal rainfall across much of northern Brazil, including Acre. Issue 12,982, p. 2, decree recitals. | [Diário Oficial, p. 2](https://agencia.ac.gov.br/wp-content/uploads/2021/02/DO16135248803656-1.pdf#page=2) |\n| Secretaria de Estado de Meio Ambiente do Acre | 16–22 February 2021 (forecast period) | The technical note cites a NOAA/NCEP-GFS forecast of up to 100 mm of rain over the week in both western and eastern Acre. Technical Note 03, p. 2, text preceding Figure 3. | [Technical note, p. 2](https://sema.ac.gov.br/wp-content/uploads/2021/02/NOTA_TECNICA_03_20210216_SITUA%C3%87%C3%83O-DE-INUNDA%C3%87%C3%95ES-NO-ESTADO-DO-ACRE-EM-FEVEREIRO-DE-2021.pdf#page=2) |\n| Secretaria de Estado de Meio Ambiente do Acre | 16 February 2021 (end of measurement period) | The satellite-based bulletin estimates up to 150 mm of rain upstream of Tarauacá in the 24 hours ending at 12:00 GMT. P. 1, “Bacia do Tarauacá e Envira.” | [Rainfall monitoring bulletin, p. 1](https://sema.ac.gov.br/wp-content/uploads/2021/02/16_02_INFORMATIVO-HIDROESTIMADOR-FEVEREIRO-2021_FINAL.pdf#page=1) |\n| Prefeitura de Rio Branco | 16 February 2021 | At 6 a.m., the Rio Acre measured 15.52 m in the capital, 1.52 m above flood stage. “Boletim Rio Acre 16/02/2021,” opening paragraph. | [Rio Acre bulletin](https://www.riobranco.ac.gov.br/noticias/3750/) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"site:gov.br inmet \\\"16/02/2021\\\" chuva Acre aviso\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "at": "2026-12-02T10:20:59.961Z",
+      "query": "Acre fevereiro 2021 chuvas Cruzeiro do Sul 16 fevereiro mm CEMADEN INMET chuva acumulada 2021",
+      "r": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The closest match is Acre’s official estimate of **75–100 mm of rain in the Juruá basin region that includes Cruzeiro do Sul**, for the 24 hours ending at 12:00 GMT on 16 February 2021. The live results did not include a CEMADEN or INMET station reading for Cruzeiro do Sul for that period. [Diário Oficial do Estado do Acre, p. 2](https://agencia.ac.gov.br/wp-content/uploads/2021/02/DO16135248803656-1.pdf#page=2)\n\n| Publisher | Visible date | Passage and locator | Exact URL |\n|---|---|---|---|\n| Diário Oficial do Estado do Acre | 16 February 2021 | Page 2, decree preamble. The 24-hour estimate lists 75–100 mm for the part of the Juruá basin that includes Cruzeiro do Sul, Porto Walter, and neighboring municipalities. | [Official gazette, p. 2](https://agencia.ac.gov.br/wp-content/uploads/2021/02/DO16135248803656-1.pdf#page=2) |\n| Secretaria de Estado de Meio Ambiente do Acre | 16 February 2021, date of the estimate | Page 2, paragraph introducing Figure 4. The technical note gives the estimate window as 12:00 GMT on 15 February to 12:00 GMT on 16 February and identifies areas of concern in Acre’s main river basins. | [Technical note, p. 2](https://sema.ac.gov.br/wp-content/uploads/2021/02/NOTA_TECNICA_03_20210216_SITUA%C3%87%C3%83O-DE-INUNDA%C3%87%C3%95ES-NO-ESTADO-DO-ACRE-EM-FEVEREIRO-DE-2021.pdf#page=2) |\n| Diário Oficial do Estado do Acre | Publication date not visible in the result | Page 1, decree preamble. It repeats the 75–100 mm estimate for the Juruá basin region and gives a separate forecast of up to 100 mm for western Acre from 16 to 22 February. | [Official gazette, p. 1](https://agencia.ac.gov.br/wp-content/uploads/2021/02/DO16140183667617.pdf#page=1) |\n| Instituto Nacional de Meteorologia (INMET) | March 2021 issue | Page 5, February climate analysis. The bulletin reports monthly rainfall above 200 mm in Brazil’s North Region. The visible passage gives no daily figure for Cruzeiro do Sul. | [INMET bulletin, p. 5](https://portal.inmet.gov.br/uploads/boletinsAgroclimatologicos/BoletimAgro_2021-03.pdf#page=5) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"Acre fevereiro 2021 chuvas Cruzeiro do Sul 16 fevereiro mm CEMADEN INMET chuva acumulada 2021\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "at": "2026-12-02T10:31:09.811Z",
+      "url": "https://sema.ac.gov.br/wp-content/uploads/2021/02/NOTA_TECNICA_03_20210216_SITUA%C3%87%C3%83O-DE-INUNDA%C3%87%C3%95ES-NO-ESTADO-DO-ACRE-EM-FEVEREIRO-DE-2021.pdf",
+      "r": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live web tool could not open the [requested PDF](https://sema.ac.gov.br/wp-content/uploads/2021/02/NOTA_TECNICA_03_20210216_SITUA%C3%87%C3%83O-DE-INUNDA%C3%87%C3%95ES-NO-ESTADO-DO-ACRE-EM-FEVEREIRO-DE-2021.pdf). The source did not appear in the live results, so I could not verify its publisher or visible date, or provide a passage with a locator.\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://sema.ac.gov.br/wp-content/uploads/2021/02/NOTA_TECNICA_03_20210216_SITUA%C3%87%C3%83O-DE-INUNDA%C3%87%C3%95ES-NO-ESTADO-DO-ACRE-EM-FEVEREIRO-DE-2021.pdf\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

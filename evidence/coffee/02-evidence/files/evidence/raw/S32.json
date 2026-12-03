@@ -1,0 +1,57 @@
+{
+  "url": "https://portal.inmet.gov.br/noticias/inmet-divulga-previsao-para-semana-de-24-a-31-de-agosto-de-2026",
+  "retrieved_at": "2026-12-02T10:25:50.685Z",
+  "response": {
+    "content": [
+      {
+        "type": "text",
+        "text": "**Publisher:** Instituto Nacional de Meteorologia (INMET)  \n**Published:** 24 August 2026 at 08:50. **Updated:** 24 August 2026 at 13:37.\n\n**Passage (line 122):** “os acumulados podem superar os 150 mm.” INMET forecast that weekly rainfall could exceed 150 mm in parts of Rio Grande do Sul and southern Santa Catarina. [INMET forecast for 24–31 August 2026](https://portal.inmet.gov.br/noticias/inmet-divulga-previsao-para-semana-de-24-a-31-de-agosto-de-2026)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://portal.inmet.gov.br/noticias/inmet-divulga-previsao-para-semana-de-24-a-31-de-agosto-de-2026\"}]"
+      }
+    ],
+    "isError": false
+  },
+  "supporting_responses": {
+    "weather": {
+      "query": "previsão chuva 26 agosto 2026 27 agosto 2026 Sul de Minas Cerrado Mineiro Matas de Minas São Paulo INMET CPTEC café",
+      "retrieved_at": "2026-12-02T10:38:04.844Z",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "A busca retornou previsões do INMET para 26 e 27 de agosto de 2026 e matérias sobre chuva nas regiões cafeeiras. Nenhuma publicação do CPTEC apareceu nos resultados.\n\n1. **INMET — 25/08/2026, 14h35.** Para 26 e 27 de agosto, o boletim indica chuva isolada pela manhã em São Paulo, no Triângulo Mineiro e no Sul de Minas, com chuva e trovoadas à tarde em São Paulo e no sudeste mineiro. A **Figura 3** mostra a previsão de chuva acumulada nos dois dias. [Previsão para quarta-feira (26) e quinta-feira (27)](https://portal.inmet.gov.br/noticias/previs%C3%A3o-para-quarta-feira-26-e-quinta-feira-27)\n\n2. **INMET — data de publicação não exibida.** No parágrafo sobre a **Região Sudeste**, o boletim prevê aumento da instabilidade a partir de 26 de agosto e trovoadas no leste de São Paulo e no Sul de Minas entre 27 e 28 de agosto. [Previsão semanal de 24 a 31 de agosto de 2026](https://portal.inmet.gov.br/noticias/inmet-divulga-previsao-para-semana-de-24-a-31-de-agosto-de-2026)\n\n3. **INMET — 26/08/2026, 13h40.** A abertura do boletim prevê chuva, trovoadas e tempestades em áreas do Sudeste nos dias 27 e 28, com risco de tempestades em Minas Gerais, Rio de Janeiro e Espírito Santo. [Previsão para quinta-feira (27) e sexta-feira (28)](https://portal.inmet.gov.br/noticias/previs%C3%A3o-para-quinta-feira-27-e-sexta-feira-28)\n\n4. **Notícias Agrícolas — data de publicação não exibida.** Na previsão do modelo GFS para **26 de agosto a 11 de setembro**, citada junto à **Figura 1**, os maiores acumulados no Cerrado Mineiro são esperados nas áreas central, sul e sudoeste. Nas Matas de Minas, a tendência é de volumes maiores no setor sul. [Previsão de chuva nas áreas cafeeiras do Sudeste](https://www.noticiasagricolas.com.br/noticias/tempo-e-clima/427033-inmet-previsao-indica-retorno-da-chuva-e-aumenta-a-atencao-na-colheita-e-secagem-do-cafe-no-sudeste.html)\n\n5. **Notícias Agrícolas — data de publicação não exibida.** No parágrafo sobre **São Paulo**, a matéria atribui ao INMET uma previsão de acumulados geralmente entre 40 e 80 mm na Alta Mogiana, Região do Pinhal, Mogiana e centro-oeste paulista. A matéria cita a janela de **26 de agosto a 11 de setembro**. [Chuva em áreas produtoras de café](https://www.noticiasagricolas.com.br/noticias/tempo-e-clima/427150-ciclone-e-frente-fria-levam-chuva-ventos-e-granizo-a-areas-produtoras-de-cafe.amp.html)\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"previsão chuva 26 agosto 2026 27 agosto 2026 Sul de Minas Cerrado Mineiro Matas de Minas São Paulo INMET CPTEC café\"}]"
+          }
+        ],
+        "isError": false
+      },
+      "request_started_at": "2026-12-02T10:14:05.434Z",
+      "supporting_responses": {
+        "in26": {
+          "url": "https://portal.inmet.gov.br/noticias/previs%C3%A3o-para-quinta-feira-27-e-sexta-feira-28",
+          "retrieved_at": "2026-12-02T10:26:19.186Z",
+          "response": {
+            "content": [
+              {
+                "type": "text",
+                "text": "The live web tool could not open the exact [INMET URL](https://portal.inmet.gov.br/noticias/previs%C3%A3o-para-quinta-feira-27-e-sexta-feira-28). The requested source did not appear in the tool output, so no publication date, passage, or line locator was available.\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://portal.inmet.gov.br/noticias/previs%C3%A3o-para-quinta-feira-27-e-sexta-feira-28\"}]"
+              }
+            ],
+            "isError": false
+          }
+        },
+        "regionalShort": {
+          "query": "26 agosto 2026 previsão 27 agosto 2026 chuva INMET antes 15h São Paulo Sul de Minas Matas Cerrado tempo 26 27 agosto CPTEC CEMADEN SIMGE milho e café aviso",
+          "retrieved_at": "2026-12-02T10:35:55.723Z",
+          "response": {
+            "content": [
+              {
+                "type": "text",
+                "text": "A busca ao vivo encontrou uma previsão do INMET para 27 de agosto publicada em **26/08/2026 às 13h40**, antes das 15h.\n\n| Publicador | Data visível | Trecho e localizador | Fonte |\n|---|---|---|---|\n| Instituto Nacional de Meteorologia (INMET) | Publicado em 26/08/2026 às 13h40 | No parágrafo sobre quinta-feira (27), o INMET prevê “pancadas de chuva com trovoadas isoladas no centro-leste de Minas Gerais”. | [Previsão para 27 e 28 de agosto](https://portal.inmet.gov.br/noticias/previs%C3%A3o-para-quinta-feira-27-e-sexta-feira-28) |\n| Instituto Nacional de Meteorologia (INMET) | Publicado em 25/08/2026 às 14h35 | O trecho sobre quarta-feira (26) indica aviso amarelo de tempestade em São Paulo e no centro-sul de Minas. O trecho sobre quinta-feira (27) prevê pancadas e trovoadas isoladas no litoral norte paulista e no leste mineiro. | [Previsão para 26 e 27 de agosto](https://portal.inmet.gov.br/noticias/previs%C3%A3o-para-quarta-feira-26-e-quinta-feira-27) |\n| Instituto Nacional de Meteorologia (INMET) | Período da previsão: 24 a 31/08/2026 | No parágrafo sobre o Sudeste, o boletim prevê aumento da instabilidade a partir de 26/08 e trovoadas no leste paulista e no Sul de Minas entre 27 e 28/08. | [Previsão semanal do INMET](https://portal.inmet.gov.br/noticias/inmet-divulga-previsao-para-semana-de-24-a-31-de-agosto-de-2026) |\n| SIMGE / SISEMA | Alertas em 26/08/2026 às 15h57 e 27/08/2026 às 12h03 | As entradas de 26 e 27 de agosto na página de busca descrevem alertas de tempestade com rajadas e chuva moderada a forte, ambos com duração de duas horas. | [Busca de alertas do SIMGE](https://simge.mg.gov.br/web/simge/busca?delta=60&start=110) |\n| Notícias Agrícolas | Período da previsão: 26/08 a 11/09/2026 | No parágrafo sobre o modelo GFS (Figura 1), os maiores volumes em Minas são previstos para o Sul de Minas e a Serra da Mantiqueira. No Cerrado Mineiro, os volumes mais significativos são previstos para o centro, sul e sudoeste. | [Previsão de chuva nas áreas cafeeiras](https://www.noticiasagricolas.com.br/noticias/tempo-e-clima/427033-inmet-previsao-indica-retorno-da-chuva-e-aumenta-a-atencao-na-colheita-e-secagem-do-cafe-no-sudeste.html) |\n\nA busca não retornou publicações diretas do **CPTEC** ou do **CEMADEN**, nem trechos específicos sobre **milho** ou **Matas de Minas**.\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"26 agosto 2026 previsão 27 agosto 2026 chuva INMET antes 15h São Paulo Sul de Minas Matas Cerrado tempo 26 27 agosto CPTEC CEMADEN SIMGE milho e café aviso\"}]"
+              }
+            ],
+            "isError": false
+          }
+        }
+      }
+    }
+  }
+}

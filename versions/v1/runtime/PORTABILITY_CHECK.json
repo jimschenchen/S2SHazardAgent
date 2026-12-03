@@ -1,0 +1,226 @@
+{
+  "date": "2026-11-09",
+  "scope": "offline parse/import/CLI help and install-layout check only",
+  "python": "3.10.9",
+  "python_files_parsed": 31,
+  "checks": [
+    {
+      "layout": "pack",
+      "script": "disaster-db-event-search/scripts/search_event.py",
+      "check": "import_and_help",
+      "exit_code": 0,
+      "passed": true,
+      "error": null
+    },
+    {
+      "layout": "pack",
+      "script": "disaster-db-event-search/scripts/ask_event.py",
+      "check": "import_and_help",
+      "exit_code": 0,
+      "passed": true,
+      "error": null
+    },
+    {
+      "layout": "pack",
+      "script": "disaster-db-event-dossier/scripts/load_dossier.py",
+      "check": "import_and_help",
+      "exit_code": 0,
+      "passed": true,
+      "error": null
+    },
+    {
+      "layout": "pack",
+      "script": "disaster-db-linkage-trace/scripts/trace_linkage.py",
+      "check": "import_and_help",
+      "exit_code": 0,
+      "passed": true,
+      "error": null
+    },
+    {
+      "layout": "pack",
+      "script": "disaster-db-sql-core/scripts/query_sql.py",
+      "check": "import_and_help",
+      "exit_code": 0,
+      "passed": true,
+      "error": null
+    },
+    {
+      "layout": "pack",
+      "script": "disaster-db-sql-core/scripts/describe_schema.py",
+      "check": "import_and_help",
+      "exit_code": 0,
+      "passed": true,
+      "error": null
+    },
+    {
+      "layout": "pack",
+      "script": "disaster-db-forecast-reader/scripts/read_forecast.py",
+      "check": "import_and_help",
+      "exit_code": 0,
+      "passed": true,
+      "error": null
+    },
+    {
+      "layout": "pack",
+      "script": "disaster-db-risk-assessment/scripts/detect_hazard_signals.py",
+      "check": "import_and_help",
+      "exit_code": 0,
+      "passed": true,
+      "error": null
+    },
+    {
+      "layout": "pack",
+      "script": "disaster-db-risk-assessment/scripts/query_disaster_history.py",
+      "check": "import_and_help",
+      "exit_code": 0,
+      "passed": true,
+      "error": null
+    },
+    {
+      "layout": "pack",
+      "script": "disaster-db-risk-assessment/scripts/find_analog_events.py",
+      "check": "import_and_help",
+      "exit_code": 0,
+      "passed": true,
+      "error": null
+    },
+    {
+      "layout": "pack",
+      "script": "disaster-db-risk-assessment/scripts/generate_hazard_report.py",
+      "check": "import_and_help",
+      "exit_code": 0,
+      "passed": true,
+      "error": null
+    },
+    {
+      "layout": "pack",
+      "script": "disaster-db-risk-assessment/scripts/report_visuals.py",
+      "check": "import_and_help",
+      "exit_code": 0,
+      "passed": true,
+      "error": null
+    },
+    {
+      "layout": "installed",
+      "script": "disaster-db-event-search/scripts/search_event.py",
+      "check": "import_and_help_from_other_cwd",
+      "exit_code": 0,
+      "passed": true,
+      "error": null
+    },
+    {
+      "layout": "installed",
+      "script": "disaster-db-event-search/scripts/ask_event.py",
+      "check": "import_and_help_from_other_cwd",
+      "exit_code": 0,
+      "passed": true,
+      "error": null
+    },
+    {
+      "layout": "installed",
+      "script": "disaster-db-event-dossier/scripts/load_dossier.py",
+      "check": "import_and_help_from_other_cwd",
+      "exit_code": 0,
+      "passed": true,
+      "error": null
+    },
+    {
+      "layout": "installed",
+      "script": "disaster-db-linkage-trace/scripts/trace_linkage.py",
+      "check": "import_and_help_from_other_cwd",
+      "exit_code": 0,
+      "passed": true,
+      "error": null
+    },
+    {
+      "layout": "installed",
+      "script": "disaster-db-sql-core/scripts/query_sql.py",
+      "check": "import_and_help_from_other_cwd",
+      "exit_code": 0,
+      "passed": true,
+      "error": null
+    },
+    {
+      "layout": "installed",
+      "script": "disaster-db-sql-core/scripts/describe_schema.py",
+      "check": "import_and_help_from_other_cwd",
+      "exit_code": 0,
+      "passed": true,
+      "error": null
+    },
+    {
+      "layout": "installed",
+      "script": "disaster-db-forecast-reader/scripts/read_forecast.py",
+      "check": "import_and_help_from_other_cwd",
+      "exit_code": 0,
+      "passed": true,
+      "error": null
+    },
+    {
+      "layout": "installed",
+      "script": "disaster-db-risk-assessment/scripts/detect_hazard_signals.py",
+      "check": "import_and_help_from_other_cwd",
+      "exit_code": 0,
+      "passed": true,
+      "error": null
+    },
+    {
+      "layout": "installed",
+      "script": "disaster-db-risk-assessment/scripts/query_disaster_history.py",
+      "check": "import_and_help_from_other_cwd",
+      "exit_code": 0,
+      "passed": true,
+      "error": null
+    },
+    {
+      "layout": "installed",
+      "script": "disaster-db-risk-assessment/scripts/find_analog_events.py",
+      "check": "import_and_help_from_other_cwd",
+      "exit_code": 0,
+      "passed": true,
+      "error": null
+    },
+    {
+      "layout": "installed",
+      "script": "disaster-db-risk-assessment/scripts/generate_hazard_report.py",
+      "check": "import_and_help_from_other_cwd",
+      "exit_code": 0,
+      "passed": true,
+      "error": null
+    },
+    {
+      "layout": "installed",
+      "script": "disaster-db-risk-assessment/scripts/report_visuals.py",
+      "check": "import_and_help_from_other_cwd",
+      "exit_code": 0,
+      "passed": true,
+      "error": null
+    },
+    {
+      "check": "unsupported_llm_dedup_is_explicit",
+      "passed": true,
+      "exit_code": 2
+    }
+  ],
+  "all_checks_passed": true,
+  "source_files_unchanged": true,
+  "dependencies_available": {
+    "numpy": true,
+    "xarray": true,
+    "netCDF4": true,
+    "matplotlib": true,
+    "pandas": true,
+    "PIL": true,
+    "psycopg": true,
+    "supabase": true,
+    "openai": true,
+    "weasyprint": false
+  },
+  "not_executed": [
+    "database query",
+    "forecast analysis",
+    "image API",
+    "PDF export",
+    "four-case report generation"
+  ]
+}

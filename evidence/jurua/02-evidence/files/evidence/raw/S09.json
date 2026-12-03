@@ -1,0 +1,30 @@
+{
+  "retrievals": [
+    {
+      "at": "2026-12-02T10:18:38.511Z",
+      "query": "\"Ipixuna\" \"fevereiro de 2021\" cheia rio Juruá Amazonas",
+      "r": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live search found five relevant sources on the February 2021 flooding in Ipixuna, Amazonas. The original municipal emergency decree did not appear as a standalone result. The state decree identifies it as Decree No. 076 of 22 February 2021 and says it was published on 23 February.\n\n1. **CM7 Brasil, 16 February 2021.** The opening paragraph reports that flooding was already affecting Ipixuna and that an emergency declaration was expected within hours or days. [CM7 Brasil article](https://www.cm7brasil.com/amazonas/urgente-ipixuna-esta-debaixo-dagua-e-deve-entrar-em-alerta-ja-nas-proximas-horas-veja-video/)\n\n2. **Assembleia Legislativa do Estado do Amazonas, 25 February 2021.** The summary of Request 658/2021 calls for urgent assistance to Ipixuna and nearby areas, including medicines, drinking water, food baskets, and personnel. [Legislative record](https://sapl.al.am.leg.br/materia/pesquisar-materia?ano=2021&autoria__autor=6&autoria__primeiro_autor=True&page=1&tipo=3)\n\n3. **Governo do Estado do Amazonas, 5 March 2021.** Article 1 ratifies Ipixuna’s emergency declaration after the Juruá and its tributaries flooded outlying and riverside neighborhoods and rural and Indigenous communities. [State decree, PDF page 1](https://www.pge.am.gov.br/wp-content/uploads/2021/03/57-Decreto-de-05-de-marco-de-2021..pdf#page=1)\n\n4. **Secretaria Nacional de Proteção e Defesa Civil, 10 March 2021.** Article 1 of Ordinance No. 416 recognizes the emergency at the federal level. The Ipixuna row lists flooding, municipal Decree No. 076, and the decree date of 22 February 2021. [Federal ordinance, PDF page 11](https://www.gov.br/previdencia/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/camara-de-recursos-da-previdencia-complementar/consulta-a-jurisprudencia/integra-dos-acordaos/processos/102a-ro-44011-000234-2017-50.pdf#page=11)\n\n5. **Diário Oficial da União, 1 April 2021.** An Ipixuna procurement notice on printed page 138 records a bidding waiver to buy 3,500 food baskets for families affected by flooding from the Juruá and its tributaries. [Diário Oficial da União, issue 61-A](https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=01%2F04%2F2021&jornal=608&pagina=138#page=1)\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"\\\"Ipixuna\\\" \\\"fevereiro de 2021\\\" cheia rio Juruá Amazonas\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "at": "2026-12-02T10:30:23.441Z",
+      "url": "https://www.cm7brasil.com/amazonas/urgente-ipixuna-esta-debaixo-dagua-e-deve-entrar-em-alerta-ja-nas-proximas-horas-veja-video/",
+      "r": {
+        "content": [
+          {
+            "type": "text",
+            "text": "**CM7 Brasil** · February 16, 2021, at 7:45 (line 22)\n\n> “a cidade deve declarar emergência já nos próximos dias ou nas próximas horas.”\n\nThe article reports river flooding in Ipixuna, Amazonas, and says municipal officials were monitoring the situation (lines 29–31). [Read the original article](https://www.cm7brasil.com/amazonas/urgente-ipixuna-esta-debaixo-dagua-e-deve-entrar-em-alerta-ja-nas-proximas-horas-veja-video/)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://www.cm7brasil.com/amazonas/urgente-ipixuna-esta-debaixo-dagua-e-deve-entrar-em-alerta-ja-nas-proximas-horas-veja-video/\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

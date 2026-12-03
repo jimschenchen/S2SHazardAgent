@@ -1,0 +1,13 @@
+{
+  "url": "https://www.noticiasagricolas.com.br/noticias/tempo-e-clima/427033-inmet-previsao-indica-retorno-da-chuva-e-aumenta-a-atencao-na-colheita-e-secagem-do-cafe-no-sudeste.html",
+  "retrieved_at": "2026-12-02T10:26:34.363Z",
+  "response": {
+    "content": [
+      {
+        "type": "text",
+        "text": "**Notícias Agrícolas** · The article credits INMET. Published August 26, 2026 at 16:41 and updated at 18:02 (lines 191–193). [Open the article](https://www.noticiasagricolas.com.br/noticias/tempo-e-clima/427033-inmet-previsao-indica-retorno-da-chuva-e-aumenta-a-atencao-na-colheita-e-secagem-do-cafe-no-sudeste.html)\n\n> “a chuva poderá reduzir temporariamente a disponibilidade de dias favoráveis para as operações de colheita e para a secagem dos grãos.”\n\nLine 197, in the paragraph on forecast rainfall in São Paulo’s coffee-growing regions.\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://www.noticiasagricolas.com.br/noticias/tempo-e-clima/427033-inmet-previsao-indica-retorno-da-chuva-e-aumenta-a-atencao-na-colheita-e-secagem-do-cafe-no-sudeste.html\"}]"
+      }
+    ],
+    "isError": false
+  }
+}

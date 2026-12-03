@@ -1,0 +1,42 @@
+{
+  "capture": {
+    "retrieved_at": "2026-12-02T10:14:12.419Z",
+    "selector": {
+      "provider": "gfs",
+      "product": "pgrb2",
+      "init": "2021-01-13T18:00:00Z",
+      "lead": 84,
+      "product_id": "gfs:2021011318:pgrb2:f084"
+    },
+    "response": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"provider\": \"gfs\", \"cutoff_utc\": \"2021-01-14T04:00:00+00:00\", \"products\": [{\"product_id\": \"gfs:2021011318:pgrb2:f084\", \"title\": \"NCEP GFS 0.25 degree forecast, +84 h\", \"source_url\": \"https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20210113/18/gfs.t18z.pgrb2.0p25.f084\", \"source_documentation\": \"https://www.nco.ncep.noaa.gov/pmb/products/gfs/\", \"initialized_at\": \"2021-01-13T18:00:00Z\", \"format\": \"GRIB2\", \"file_size\": 338212875, \"archive_last_modified\": \"2024-04-13T13:26:04Z\", \"product\": \"pgrb2\", \"lead_hours\": 84, \"valid_at\": \"2021-01-17T06:00:00Z\", \"catalogue\": \"NOAA Open Data\", \"provider\": \"gfs\", \"cutoff_eligibility\": \"unverified\"}], \"result_type\": \"catalog_metadata\"}"
+        }
+      ],
+      "isError": false
+    }
+  },
+  "related": [
+    {
+      "retrieved_at": "2026-12-02T10:14:00.446Z",
+      "selector": {
+        "provider": "gfs",
+        "product": "pgrb2",
+        "init": "2021-01-13T18:00:00Z",
+        "lead": 84,
+        "limit": 2
+      },
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"provider\": \"gfs\", \"cutoff_utc\": \"2021-01-14T04:00:00+00:00\", \"products\": [{\"product_id\": \"gfs:2021011318:pgrb2:f084\", \"title\": \"NCEP GFS 0.25 degree forecast, +84 h\", \"source_url\": \"https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20210113/18/gfs.t18z.pgrb2.0p25.f084\", \"source_documentation\": \"https://www.nco.ncep.noaa.gov/pmb/products/gfs/\", \"initialized_at\": \"2021-01-13T18:00:00Z\", \"format\": \"GRIB2\", \"file_size\": 338212875, \"archive_last_modified\": \"2024-04-13T13:26:04Z\", \"product\": \"pgrb2\", \"lead_hours\": 84, \"valid_at\": \"2021-01-17T06:00:00Z\", \"catalogue\": \"NOAA Open Data\", \"provider\": \"gfs\", \"cutoff_eligibility\": \"unverified\"}], \"result_type\": \"catalog_metadata\"}"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

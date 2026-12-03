@@ -1,0 +1,12 @@
+{
+  "retrieved": "2026-12-02T10:17:10.578Z",
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "The live search returned the June 2025 Cemig ND‑5.30 PDF. ANEEL’s official PRODIST Module 3 did not appear in the results, although third-party reproductions did.\n\n| Publisher | Visible date | Locator and passage | Source |\n|---|---|---|---|\n| Cemig D | June 2025 | **p. 31** — For isolated operation with hybrid inverters or storage, the standard lists interlocking, transfer systems, or independent converter outputs with internal interlocking to prevent the utility and on-site generation from feeding loads simultaneously. | [ND‑5.30, p. 31](https://www.cemig.com.br/wp-content/uploads/2025/10/ND_5.30_Conexao-em-BT.pdf#page=31) |\n| Cemig D | June 2025 | **p. 34, note 5** — When utility voltage is absent or distributed generation operates in isolation, protection must physically disconnect the customer’s load and generation from the distribution network. | [ND‑5.30, p. 34](https://www.cemig.com.br/wp-content/uploads/2025/10/ND_5.30_Conexao-em-BT.pdf#page=34) |\n| Cemig D | June 2025 | **p. 33, § 3.3.2.1, Table 2** — The table lists anti-islanding among the required protections for non-inverter generators up to 75 kW and cites PRODIST § 3.1. | [ND‑5.30, p. 33](https://www.cemig.com.br/wp-content/uploads/2026/02/ND_5.30_Conexao-em-BT-1.pdf#page=33) |\n| Cemig D | June 2025 | **p. 6, § 1.1** — ND‑5.30 covers low-voltage microgeneration up to 75 kW and directs medium-voltage microgeneration and minigeneration to ND‑5.31. | [ND‑5.30, p. 6](https://www.cemig.com.br/wp-content/uploads/2025/10/ND_5.30_Conexao-em-BT.pdf#page=6) |\n| Cemig D | June 2025 | **p. 14, § 1.4** — The references include PRODIST and ABNT NBR IEC 62116, the anti-islanding test procedure for grid-connected photovoltaic inverters. | [ND‑5.30, p. 14](https://www.cemig.com.br/wp-content/uploads/2025/10/ND_5.30_Conexao-em-BT.pdf#page=14) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"ANEEL PRODIST módulo 3 conexão microgeração minigeração operação ilhada anti-ilhamento Cemig ND 5.30 2025 PDF armazenamento\"}]"
+      }
+    ],
+    "isError": false
+  }
+}

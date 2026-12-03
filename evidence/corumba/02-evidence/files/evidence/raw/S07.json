@@ -1,0 +1,30 @@
+{
+  "capture": {
+    "retrieved_at": "2026-12-02T10:17:59.636Z",
+    "response": {
+      "content": [
+        {
+          "type": "text",
+          "text": "The live search found two reports from January 13, 2021, and a January 14 forecast in Campo Grande News’s archive. No relevant result from *Correio do Estado* appeared.\n\n1. **Campo Grande News — January 13, 2021, 10:59.** “O alerta laranja do Inmet tem validade até esta quinta-feira (14) às 10h, em grande parte do Estado.” The passage is in the search excerpt, in the paragraph after the photo caption about an Energisa vehicle in Corumbá. The live tool could not open the exact URL. [Inmet renova alertas de temporais na Capital e todo Estado](https://www.campograndenews.com.br/brasil/cidades/inmet-renova-alertas-de-temporais-na-capital-e-todo-estado)\n\n2. **Agência de Notícias do Governo de Mato Grosso do Sul — January 13, 2021, 10:26.** “Na região da prainha do Porto Geral choveu 158,6 mm e no aeroporto foram mais 123,2 mm”. The passage is in the second body paragraph of the search excerpt. The live tool could not open the exact URL. [Bombeiros atuam em resgate de famílias desabrigadas pela chuva em Corumbá](https://agenciadenoticias.ms.gov.br/bombeiros-atuam-em-resgate-de-familias-desabrigadas-pela-chuva-em-corumba-defesa-civil-monitora-situacao/)\n\n3. **Campo Grande News — January 14, 2021, 06:15.** The listing for “Prepare o guarda-chuva: previsão é de temporal em MS nesta quinta-feira” cites Inmet’s warning of flooding, power outages, lightning, and falling trees. The title, date, and excerpt appear at lines 203–208. [Campo Grande News archive listing](https://www.campograndenews.com.br/buscar/pagina-108?ed=3&fs=&q=alagamento&sd=01%2F01%2F2018)\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"Pantanal Corumbá 13 janeiro 2021 alerta chuvas quinta 14 site:ms.gov.br OR site:correiodoestado.com.br OR site:campograndenews.com.br\"}, {\"type\": \"open_page\", \"url\": \"https://www.campograndenews.com.br/brasil/cidades/inmet-renova-alertas-de-temporais-na-capital-e-todo-estado\"}]"
+        }
+      ],
+      "isError": false
+    },
+    "query": "Pantanal Corumbá 13 janeiro 2021 alerta chuvas quinta 14 site:ms.gov.br OR site:correiodoestado.com.br OR site:campograndenews.com.br"
+  },
+  "related": [
+    {
+      "retrieved_at": "2026-12-02T10:28:07.470Z",
+      "url": "https://www.campograndenews.com.br/brasil/cidades/inmet-renova-alertas-de-temporais-na-capital-e-todo-estado",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live web tool could not open the requested [Campo Grande News article](https://www.campograndenews.com.br/brasil/cidades/inmet-renova-alertas-de-temporais-na-capital-e-todo-estado). It returned no article text, visible date, or passage locator.\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://www.campograndenews.com.br/brasil/cidades/inmet-renova-alertas-de-temporais-na-capital-e-todo-estado\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

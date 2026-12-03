@@ -1,0 +1,42 @@
+{
+  "capture": {
+    "retrieved_at": "2026-12-02T10:14:16.519Z",
+    "selector": {
+      "provider": "gfs",
+      "product": "pgrb2",
+      "init": "2021-01-14T00:00:00Z",
+      "lead": 102,
+      "product_id": "gfs:2021011400:pgrb2:f102"
+    },
+    "response": {
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"provider\": \"gfs\", \"cutoff_utc\": \"2021-01-14T04:00:00+00:00\", \"products\": [{\"product_id\": \"gfs:2021011400:pgrb2:f102\", \"title\": \"NCEP GFS 0.25 degree forecast, +102 h\", \"source_url\": \"https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20210114/00/gfs.t00z.pgrb2.0p25.f102\", \"source_documentation\": \"https://www.nco.ncep.noaa.gov/pmb/products/gfs/\", \"initialized_at\": \"2021-01-14T00:00:00Z\", \"format\": \"GRIB2\", \"file_size\": 338545038, \"archive_last_modified\": \"2024-04-28T16:43:31Z\", \"product\": \"pgrb2\", \"lead_hours\": 102, \"valid_at\": \"2021-01-18T06:00:00Z\", \"catalogue\": \"NOAA Open Data\", \"provider\": \"gfs\", \"cutoff_eligibility\": \"unverified\"}], \"result_type\": \"catalog_metadata\"}"
+        }
+      ],
+      "isError": false
+    }
+  },
+  "related": [
+    {
+      "retrieved_at": "2026-12-02T10:14:04.442Z",
+      "selector": {
+        "provider": "gfs",
+        "product": "pgrb2",
+        "init": "2021-01-14T00:00:00Z",
+        "lead": 102,
+        "limit": 2
+      },
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"provider\": \"gfs\", \"cutoff_utc\": \"2021-01-14T04:00:00+00:00\", \"products\": [{\"product_id\": \"gfs:2021011400:pgrb2:f102\", \"title\": \"NCEP GFS 0.25 degree forecast, +102 h\", \"source_url\": \"https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20210114/00/gfs.t00z.pgrb2.0p25.f102\", \"source_documentation\": \"https://www.nco.ncep.noaa.gov/pmb/products/gfs/\", \"initialized_at\": \"2021-01-14T00:00:00Z\", \"format\": \"GRIB2\", \"file_size\": 338545038, \"archive_last_modified\": \"2024-04-28T16:43:31Z\", \"product\": \"pgrb2\", \"lead_hours\": 102, \"valid_at\": \"2021-01-18T06:00:00Z\", \"catalogue\": \"NOAA Open Data\", \"provider\": \"gfs\", \"cutoff_eligibility\": \"unverified\"}], \"result_type\": \"catalog_metadata\"}"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

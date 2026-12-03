@@ -1,0 +1,12 @@
+{
+  "retrieved": "2026-12-02T10:27:41.080Z",
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "**Atlas Pluviométrico do Brasil — Equações Intensidade-Duração-Frequência**  \nPublished by CPRM – Serviço Geológico do Brasil, Porto Alegre, **2014**. [Open PDF at page 2](https://rigeo.sgb.gov.br/server/api/core/bitstreams/ff999b7b-3123-462c-9d60-14380abd09a0/content#page=2)\n\n> Estação Pluviográfica: Juiz de Fora  \n> Códigos: 02143056 (ANA) e 83692 (INMET)\n\nLocator — PDF page 2, title page, live text lines 24–25.\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://rigeo.sgb.gov.br/server/api/core/bitstreams/ff999b7b-3123-462c-9d60-14380abd09a0/content#page=2\"}]"
+      }
+    ],
+    "isError": false
+  }
+}

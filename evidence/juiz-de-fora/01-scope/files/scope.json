@@ -1,0 +1,51 @@
+{
+  "task_id": "juiz-de-fora-storage-operations-prompt-only",
+  "task_version": "1.0.0",
+  "cutoff_utc": "2026-02-26T20:00:00+00:00",
+  "service_audience": "The operations and site safety lead and next shift for a proposed grid-connected solar photovoltaic and battery storage project. This is a historical service study with no participating operating site.",
+  "geography": "Juiz de Fora, Minas Gerais, Brazil. Include relevant river reaches, weather and hazard coverage, access corridors and electricity service areas that may affect the municipality. The project parcel, feeder, roads and access routes are unspecified.",
+  "language": "English",
+  "decision_period": "Issue and evidence cutoff at 17:00 BRT on 26 February 2026 (20:00 UTC). The next-shift service window runs from issue through 17:00 BRT on 27 February 2026 (20:00 UTC). First planned review at 21:00 BRT on 26 February 2026 (00:00 UTC on 27 February). BRT is UTC−03:00.",
+  "questions": [
+    {
+      "id": "Q01",
+      "text": "What observed rainfall and other local weather, and what as-issued weather forecast or warnings, should inform the next shift in Juiz de Fora, including the conditions relevant to safe outdoor work and photovoltaic generation?"
+    },
+    {
+      "id": "Q02",
+      "text": "Which river or drainage observations and warnings could affect low-lying areas or access in Juiz de Fora during the service window, and where do coverage and timing limit that assessment?"
+    },
+    {
+      "id": "Q03",
+      "text": "Which documented landslide or slope hazards could constrain site entry, travel or field verification in Juiz de Fora, and what local clearance would change that decision?"
+    },
+    {
+      "id": "Q04",
+      "text": "Can personnel reach the proposed site safely, and which route, vehicle, staffing and authority checks are needed before dispatch or entry?"
+    },
+    {
+      "id": "Q05",
+      "text": "What can pre-issue electricity outage and restoration evidence establish for Juiz de Fora, and what would the supplier and on-site operator have to confirm before relying on supply at the proposed point of connection?"
+    },
+    {
+      "id": "Q06",
+      "text": "How much battery energy is available above the required reserve, how long could it supply critical and auxiliary loads, and what replenishment would close a conditional energy shortfall before the next review or end of service?"
+    },
+    {
+      "id": "Q07",
+      "text": "When could grid or photovoltaic charging replenish the battery within the service window, and which source, equipment and charging limits would govern how much energy could be accepted?"
+    },
+    {
+      "id": "Q08",
+      "text": "Can the equipment carry the critical loads within its power and protection limits, including through grid loss, islanded operation and reconnection, and what tests or approvals are prerequisites?"
+    },
+    {
+      "id": "Q09",
+      "text": "Which overlaps in weather, river or slope hazards, travel restrictions, grid interruption and limited photovoltaic or battery supply could constrain critical-load service, and what evidence would establish a shared exposure at the proposed site?"
+    },
+    {
+      "id": "Q10",
+      "text": "What should the next shift do about standby, verification, charging and safe entry, who should own each decision, and what new information would change the action or permit operations to resume?"
+    }
+  ]
+}

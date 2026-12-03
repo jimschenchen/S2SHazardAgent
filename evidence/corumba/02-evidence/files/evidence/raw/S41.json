@@ -1,0 +1,14 @@
+{
+  "capture": {
+    "retrieved_at": "2026-12-02T10:16:25.800Z",
+    "response": {
+      "content": [
+        {
+          "type": "text",
+          "text": "The live search did not return a Marinha do Brasil or Capitania Fluvial do Pantanal table of daily river levels for Ladário in January 2021. The closest results report the 2021 annual minimum or describe conditions at specific points in the year.\n\n| Publisher | Visible date | Passage and locator | Exact URL |\n|---|---|---|---|\n| Instituto de Meio Ambiente de Mato Grosso do Sul (IMASUL) | March 2022 bulletin | Page 11, “Tabela de cotas em cm.” The Ladário gauge’s 2021 annual minimum was **−60 cm on 16 October**, and its annual maximum was **182 cm on 3 April**. | [March 2022 bulletin, p. 11](https://www.imasul.ms.gov.br/wp-content/uploads/2022/04/Boletim-mensal-03-2022-pdf.pdf#page=11) |\n| Itaporã MS News | No calendar date shown in the search result | Opening paragraph. January rains helped the Paraguay River at Ladário rise after a severe drought. The passage gives no daily readings. | [Após seca histórica, nível do Rio Paraguai volta a subir com a chegada da chuva](https://www.itaporamsnews.com.br/noticia/5910/ap-oacute-s-seca-hist-oacute-rica-n-iacute-vel-do-rio-paraguai-volta-a-subir-com-a-chegada-da-chuva) |\n| Diário Corumbaense | 30 July 2021 | Opening paragraph. Citing the Marinha’s Centro de Hidrografia e Navegação do Oeste, the article reports that the Ladário gauge was below one metre on 30 July. | [Nível do rio Paraguai já está abaixo de um metro na régua de Ladário](https://www.diarionline.com.br/?id=126015&s=noticia) |\n| Climatempo | 5 October 2021, as shown in the URL | “Comparativo com o nível do rio em Ladário (MS) no Pantanal.” Using the 5 October reading, the article placed 2021 sixth among the lowest levels in its comparison going back to 1900. | [Nível do Rio Paraguai chega a menor marca da história](https://www.climatempo.com.br/noticia/2021/10/05/nivel-do-rio-paraguai-chega-ao-seu-nivel-historico-2224) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"Marinha Ladário nível rio Paraguai 2021 tabela janeiro 2021 cotas mínima dados diários Capitania Fluvial Pantanal\"}]"
+        }
+      ],
+      "isError": false
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "capture": {
+    "retrieved_at": "2026-12-02T10:18:22.245Z",
+    "response": {
+      "content": [
+        {
+          "type": "text",
+          "text": "The live search found the CPRM susceptibility map for Corumbá and Ladário dated **2015**, and Corumbá risk-sector records dated **2013** and **2019**. No 2014 Corumbá risk map or SGB source specifically identifying **Córrego Tamengo** appeared in the results.\n\n| Result | Publisher | Visible date | Passage and locator |\n|---|---|---|---|\n| [Susceptibility map for Corumbá and Ladário](https://rigeo.sgb.gov.br/items/60580f34-862b-4e29-9305-6f718da18cd1) | CPRM / Serviço Geológico do Brasil | 2015 | **Citação** and **Arquivos** list one color map at 1:120,000, `CS-CorumbaLadario.pdf`, with separate vector GIS files. |\n| [Corumbá geological risk sectorization](https://rigeo.sgb.gov.br/items/b236d346-5a40-44fd-856b-c2a9807b21d5/full) | CPRM | 2013 | The full record describes high and very high geological risk areas in Corumbá. The `dc.subject` field lists “INUNDAÇÃO.” |\n| [Updated Corumbá risk sectorization](https://rigeo.sgb.gov.br/items/7abcf312-24e9-43b4-b456-fe638cc96c3a) | CPRM | July 2019 | **Arquivos** lists a package with the report, maps, forms and risk sectors, plus a separate vector GIS package. **Histórico de Versões** records a mapping update on 5 November 2019. |\n| [Mato Grosso do Sul susceptibility mapping index](https://sgb.gov.br/pt/web/guest/mato-grosso-do-sul-cartografia-de-suscetibilidade) | Serviço Geológico do Brasil | — | The **Corumbá e Ladário** row links to the map, vector GIS, base cartography, imagery and digital elevation products. |\n| [Geological Map of Brazil, Corumbá sheet](https://rigeo.sgb.gov.br/items/a8953b43-22a5-4420-ae10-1734165e2d57) | CPRM | 2004 | The **Mapa** entry lists `se21_corumba.pdf` for the Corumbá sheet of the 1:1,000,000 geological map series. |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"Corumbá CPRM carta suscetibilidade inundação Corumbá mapa áreas risco 2014 Ladário Córrego Tamengo Corumbá geologia SGB\"}]"
+        }
+      ],
+      "isError": false
+    },
+    "query": "Corumbá CPRM carta suscetibilidade inundação Corumbá mapa áreas risco 2014 Ladário Córrego Tamengo Corumbá geologia SGB"
+  },
+  "related": [
+    {
+      "retrieved_at": "2026-12-02T10:28:32.384Z",
+      "url": "https://rigeo.sgb.gov.br/items/7abcf312-24e9-43b4-b456-fe638cc96c3a",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live web tool could not open the [exact requested URL](https://rigeo.sgb.gov.br/items/7abcf312-24e9-43b4-b456-fe638cc96c3a). The requested source did not appear in the tool output, so I couldn’t verify its publisher, date, or any passage.\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://rigeo.sgb.gov.br/items/7abcf312-24e9-43b4-b456-fe638cc96c3a\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

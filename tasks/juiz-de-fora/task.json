@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "case": "juiz-de-fora",
+  "task_id": "juiz-de-fora-storage-operations-prompt-only",
+  "task_version": "1.0.0",
+  "title": "Juiz de Fora 24-hour solar-storage watch · autonomous evidence discovery",
+  "cutoff_utc": "2026-02-26T20:00:00+00:00",
+  "input_mode": "prompt-only",
+  "language": "en",
+  "prompt_sha256": "07fdbf9cc01e1bf94ef1e34095329ef0a4946110a575f72dff2d5f5166ec9741",
+  "acceptance": {
+    "original": 7.5,
+    "supplemental": 6,
+    "protected": [
+      "S07",
+      "S08",
+      "S09"
+    ]
+  },
+  "provenance": {
+    "prompt": "R7 staged Live batch dated 2026-12-01",
+    "issued_task_sha256": "b72a05adb7241c702be7f19b58887e9a11533c0c4ce5be63cf3d72a41e69cd59",
+    "issued_prompt_sha256": "ede96f5d5a9aeec50bc1ff0af3c3d926c433a9314160a968f3fbddbc761cdcb1",
+    "supplemental_version": "1.0"
+  }
+}

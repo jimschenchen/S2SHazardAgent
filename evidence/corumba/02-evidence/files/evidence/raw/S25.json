@@ -1,0 +1,29 @@
+{
+  "capture": {
+    "retrieved_at": "2026-12-02T10:17:09.525Z",
+    "response": {
+      "content": [
+        {
+          "type": "text",
+          "text": "The live search returned a December 2019 contingency plan and several accounts of the January 2021 floods in Corumbá. It did not surface a source on a 2020 flood response or a 2020–2021 source confirming the **199** number. The municipal notice below confirms **199** in November 2026.\n\n| Publisher and visible date | Passage and locator | Exact URL |\n|---|---|---|\n| **Diário Oficial do Município de Corumbá (DIOCORUMBÁ)** · 9 Dec 2019, decree date | “Estabelecer e padronizar ações a serem desenvolvidas ordenadamente pelos diversos órgãos signatários do presente plano.” Annex to Decreto nº 2.221, p. 2, § 1, “Finalidade.” | [Rainy-season contingency plan](https://do.corumba.ms.gov.br/portal/edicoes/download/3561#page=2) |\n| **Secretaria de Estado de Justiça e Segurança Pública de Mato Grosso do Sul (SEJUSP)** · 13 Jan 2021 | “Já foram feitos mais de 50 atendimentos de famílias desabrigadas.” The same paragraph names Cristo Redentor, Popular Velha, Aeroporto, Maria Leite and Cravo Vermelho as the hardest-hit neighborhoods. | [Firefighters rescue displaced families](https://www.sejusp.ms.gov.br/bombeiros-atuam-em-resgate-de-familias-desabrigadas-pela-chuva-em-corumba-defesa-civil-monitora-situacao/) |\n| **Diário Corumbaense** · 13 Jan 2021 | “A Prefeitura montou um posto de atendimento emergencial na Escola Municipal José de Souza Damy, no bairro Cristo Redentor.” Paragraph describing assistance and donation collection. | [Interview with the Civil Defense superintendent](https://diarionline.com.br/?id=122147&s=noticia) |\n| **Diário Oficial do Município de Corumbá (DIOCORUMBÁ)** · 9 Apr 2021, issue date | “Foi verificada precipitação de 187,2 mm em menos de 24 horas.” Issue nº 2.142, p. 1, in the recitals about the 13 January storm. | [Official gazette, issue nº 2.142](https://do.corumba.ms.gov.br/portal/edicoes/download/3994#page=1) |\n| **Prefeitura de Corumbá** · 26 Nov 2026 | “A população deve acionar o Corpo de Bombeiros Militar pelo telefone 193 ou a Defesa Civil pelo telefone 199.” Emergency-contact guidance in the municipal storm update. | [Municipal storm response update](https://corumba.ms.gov.br/noticias/prefeitura-coordena-acoes-para-avaliar-danos-e-reduzir-riscos-apos-temporal-em-corumba) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"Corumbá Defesa Civil alagamentos chuva 2020 2021 Corumbá plano contingência 199 bairros atendimento\"}]"
+        }
+      ],
+      "isError": false
+    }
+  },
+  "related": [
+    {
+      "retrieved_at": "2026-12-02T10:27:00.262Z",
+      "url": "https://do.corumba.ms.gov.br/portal/edicoes/download/3561#page=2",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live web tool reported that the [requested PDF, page 2](https://do.corumba.ms.gov.br/portal/edicoes/download/3561#page=2), was inaccessible. The source did not appear in the live results, so I couldn’t verify its publisher or date, or extract a passage.\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://do.corumba.ms.gov.br/portal/edicoes/download/3561#page=2\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

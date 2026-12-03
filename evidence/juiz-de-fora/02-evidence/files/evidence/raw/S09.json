@@ -1,0 +1,12 @@
+{
+  "retrieved": "2026-12-02T10:14:21.003Z",
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "A busca encontrou um boletim do INMET com previsão para 27/02/2026 e reportagens sobre o alerta de chuva em Juiz de Fora e na Zona da Mata. A página original do alerta do INMET não apareceu nos resultados.\n\n| Publicador | Data visível | Trecho e localização | URL |\n|---|---|---|---|\n| INMET, 5º Distrito de Meteorologia | 26/02/2026, indicado no nome do PDF | “Céu encoberto a nublado com pancadas de chuva e trovoadas isoladas na Zona da Mata.” Página 4, seção “Previsão para o dia: 27/02”. | [Boletim do INMET](https://agenciaminas.mg.gov.br/ckeditor_assets/attachments/23950/previsao_5dis_20260226.pdf#page=4) |\n| Tribuna de Minas | 26/02/2026, 15h46. Atualizada às 16h09. | “A previsão para esta quinta-feira (26) indica manutenção da instabilidade em Juiz de Fora e em toda a Zona da Mata.” Abertura da reportagem. | [Reportagem da Tribuna de Minas](https://tribunademinas.com.br/noticias/previsao-do-tempo-mg/26-02-2026/inmet-e-simge-alertam-para-chuva-persistente-e-acumulados-elevados-em-juiz-de-fora.html) |\n| Rádio Itatiaia | 26/02/2026, 07h05 | “A lista, divulgada pelo Instituto Nacional de Meteorologia (Inmet), tem Juiz de Fora, Ubá e Matias Barbosa.” Parágrafo de abertura, sobre o alerta até a noite de sexta-feira (27). | [Reportagem da Rádio Itatiaia](https://www.itatiaia.com.br/brasil/sudeste/mg/previsao-do-tempo-mostra-combo-de-alerta-de-chuva-para-zona-da-mata-grande-perigo/) |\n| Agência Brasil | 25/02/2026, 10h43 | “alerta de grande perigo para chuvas até as 23h59min de sexta-feira (27) na Zona da Mata de Minas Gerais”. Parágrafo de abertura. | [Reportagem da Agência Brasil](https://agenciabrasil.ebc.com.br/geral/noticia/2026-02/meteorologia-preve-risco-de-mais-chuvas-para-minas-gerais) |\n| Folha de S.Paulo | 26/02/2026, 05h00 | “Juiz de Fora e outras partes do Sudeste seguem em alerta vermelho para chuva nesta quinta (26)”. Manchete. | [Reportagem da Folha de S.Paulo](https://www1.folha.uol.com.br/cotidiano/2026/02/juiz-de-fora-e-outras-partes-do-sudeste-seguem-em-alerta-vermelho-para-chuva-nesta-quinta-26.shtml) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"26/02/2026 Juiz de Fora previsão 27 fevereiro 2026 INMET alerta chuva Zona da Mata 26 fevereiro quinta sexta\"}]"
+      }
+    ],
+    "isError": false
+  }
+}

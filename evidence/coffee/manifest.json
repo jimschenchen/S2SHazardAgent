@@ -1,0 +1,16 @@
+{
+  "case": "coffee",
+  "commits": {
+    "evidence": "a7fa631d5879a5f4eb39acc531eb616c35d80fdc7e2480f39c700eca13c84ea4",
+    "scope": "b3806f8c9a777679678c31bc432603c1bdbfe39a9142646825f5d142b5af86a8"
+  },
+  "cutoff_utc": "2026-08-26T18:00:00+00:00",
+  "schema": 1,
+  "source_attempt": "run-01",
+  "source_candidate_sha256": "e96471c70a2f021dd1793cc8210a0518eff43e8ed5a558dffea8633a6e6b5aaf",
+  "source_run_lock_sha256": "c70ed957ebf8d98e3c08309f9b5cc403dff805296eff1f1d4a672c65a663941d",
+  "source_run_sha256": "0ab0430228786c1f3a334902ae11d44aae0df1985b60d91e17eb386f491cf2fd",
+  "task_id": "brazil-coffee-operations-prompt-only",
+  "task_sha256": "6435c8d2c921eda3896547b2efaa68da6057d2e215b54762b6fcb713f0979099",
+  "task_version": "1.0.0"
+}

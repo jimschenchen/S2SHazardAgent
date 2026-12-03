@@ -1,0 +1,28 @@
+{
+  "captures": [
+    {
+      "retrieved": "2026-12-02T10:29:25.527Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "**Hoje em Dia** published the article on February 26, 2026, at 14:27 and updated it at 14:33. [Pelo menos 26 vias seguem interditadas após temporal em Juiz de Fora](https://www.hojeemdia.com.br/minas/pelo-menos-26-vias-seguem-interditadas-apos-temporal-em-juiz-de-fora-1.1105877?amp=1)\n\n> “Trechos de pelo menos 26 ruas e avenidas seguem totalmente bloqueados em Juiz de Fora”\n\nThe passage appears in the opening paragraph, at line 98 of the live page.\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://www.hojeemdia.com.br/minas/pelo-menos-26-vias-seguem-interditadas-apos-temporal-em-juiz-de-fora-1.1105877?amp=1\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "retrieved": "2026-12-02T10:15:33.661Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "A busca encontrou cinco resultados relevantes de **26 de fevereiro de 2026**. Entre os resultados, não apareceu um boletim de interdições daquela data publicado diretamente pela Prefeitura de Juiz de Fora, pela PRF, pelo DER ou pelo DNIT.\n\n| Publicador | Data visível | Trecho e localização na fonte | URL exata |\n|---|---|---|---|\n| Tribuna de Minas | 26/02/2026, lista atualizada às 13h30 | No parágrafo de abertura, a reportagem informa que a Prefeitura atualizou às 13h30 a lista de vias com bloqueio total. A BR-267 (Estrada União Indústria) aparece na lista. | [Prefeitura divulga lista de ruas com trânsito totalmente bloqueado](https://tribunademinas.com.br/noticias/cidade/26-02-2026/prefeitura-divulga-lista-de-ruas-com-transito-totalmente-bloqueado-confira.html?amp=1) |\n| Hoje em Dia | 26/02/2026, 14h27 | Na lista de pelo menos 26 vias interditadas, a BR-267 (Estrada União Indústria) aparece com a indicação “Acesso pelo bairro Vila Ideal”. | [Pelo menos 26 vias seguem interditadas após temporal em Juiz de Fora](https://www.hojeemdia.com.br/minas/pelo-menos-26-vias-seguem-interditadas-apos-temporal-em-juiz-de-fora-1.1105877?amp=1) |\n| Rádio Itatiaia | 26/02/2026, 07h53 | No parágrafo de abertura, a reportagem atribui à PRF o alerta daquela manhã sobre interdições na BR-040 e na BR-267 na Zona da Mata. | [Temporais provocam interdições em rodovias na Zona da Mata](https://www.itatiaia.com.br/brasil/sudeste/mg/temporais-provocam-interdicoes-em-rodovias-na-zona-da-mata-veja-trechos/) |\n| Rádio Itatiaia | 26/02/2026, 12h24 | No trecho sobre o km 757,6 da BR-040, em Ewbank da Câmara, a reportagem informa que, por volta das 11h20, o tráfego passou a operar em mão dupla nas faixas do sentido Juiz de Fora. | [Chuva causa interdições e altera tráfego na BR-040 e outras rodovias da Zona da Mata](https://www.itatiaia.com.br/brasil/sudeste/mg/chuva-causa-interdicoes-e-altera-trafego-na-br-040-e-outras-rodovias-da-zona-da-mata/) |\n| Acessa.com | 26/02/2026, 13h44 | Antes da lista de interdições, a reportagem identifica o risco de alagamento como motivo do bloqueio preventivo na Rua Benjamin Guimarães. | [Confira os locais interditados por causa das chuvas em Juiz de Fora](https://www.acessa.com/cidade/2026/02/312313-confira-os-locais-interditados-por-causa-das-chuvas-em-juiz-de-fora.html) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"Juiz de Fora interdições vias BR-267 BR-040 26 fevereiro 2026 26/02/2026 prefeitura PRF DER DNIT bloqueio\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

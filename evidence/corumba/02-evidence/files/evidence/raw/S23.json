@@ -1,0 +1,43 @@
+{
+  "capture": {
+    "retrieved_at": "2026-12-02T10:18:36.896Z",
+    "response": {
+      "content": [
+        {
+          "type": "text",
+          "text": "**Marinha do Brasil · “LADÁRIO 2021”**  \nThe table covers January–December 2021. The search result lists publication as “11 months ago” and shows no exact publication date.\n\nOn page 6, the **JAN** column shows **0,20** on day 1 and **1,38** on day 31. The summary below the table gives a maximum of **1,88**, a mean of **0,87**, and a minimum of **−0,6**. [LADÁRIO 2021, PDF page 6](https://www.marinha.mil.br/chn-6/sites/www.marinha.mil.br.chn-6/files/04%20-%20LAD%C3%81RIO.02_1.pdf#page=6)\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"rio Paraguai Ladário 2021 site:marinha.mil.br \\\"JAN\\\" nível 2021 tabela régua cotas Ladário alerta\"}]"
+        }
+      ],
+      "isError": false
+    },
+    "query": "rio Paraguai Ladário 2021 site:marinha.mil.br \"JAN\" nível 2021 tabela régua cotas Ladário alerta"
+  },
+  "related": [
+    {
+      "retrieved_at": "2026-12-02T10:28:59.617Z",
+      "url": "https://www.marinha.mil.br/chn-6/sites/www.marinha.mil.br.chn-6/files/04%20-%20LAD%C3%81RIO.02_1.pdf#page=6",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live web tool could not open the [requested PDF at page 6](https://www.marinha.mil.br/chn-6/sites/www.marinha.mil.br.chn-6/files/04%20-%20LAD%C3%81RIO.02_1.pdf#page=6). The source did not appear in the tool output, so I couldn’t verify a publisher, date, or passage.\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://www.marinha.mil.br/chn-6/sites/www.marinha.mil.br.chn-6/files/04%20-%20LAD%C3%81RIO.02_1.pdf#page=6\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "retrieved_at": "2026-12-02T10:34:50.708Z",
+      "url": "https://diarionline.com.br/static/edicoes/diariocorumbaense-2634.pdf#page=1",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live web tool could not open the [requested PDF](https://diarionline.com.br/static/edicoes/diariocorumbaense-2634.pdf#page=1). The source did not appear in the tool output, so I couldn’t verify its publisher or date, or quote a passage from page 1.\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://diarionline.com.br/static/edicoes/diariocorumbaense-2634.pdf#page=1\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

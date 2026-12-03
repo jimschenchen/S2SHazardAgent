@@ -1,0 +1,57 @@
+{
+  "items": [
+    {
+      "question_id": "Q01",
+      "queries": [
+        "Rio Juruá Cruzeiro do Sul AC boletim hidrológico Defesa Civil Acre SGB CPRM níveis do rio 14 a 16 fevereiro 2021 cota de alerta transbordamento. Prioritize timestamped original bulletins and the latest consecutive readings demonstrably public by 05:00 UTC on 17 February.",
+        "ANA HidroWeb or SGB historical station records and 2021 gauge documentation for Rio Juruá at Cruzeiro do Sul, 10–17 February. Verify station code and location, datum or gauge zero, original units, dated local reference levels and their meaning, and reading times and basis (instantaneous or daily aggregate). Look for proof that the exact readings were publicly available by cutoff.",
+        "Cruzeiro do Sul Rio Juruá nível subiu baixou 15 16 fevereiro 2021 Prefeitura Defesa Civil notícias locais. Locate attributed gauge quotations to fill the same-station sequence or resolve conflicting dates and times. Trace duplicates to the original measurement. Capture data for same-datum threshold margins, paired changes or rates, and age at issue and review."
+      ]
+    },
+    {
+      "question_id": "Q02",
+      "queries": [
+        "Acre Cruzeiro do Sul bacia do Juruá chuva 10–16 fevereiro 2021 INMET CEMADEN boletim pluviométrico estações pluviométricas previsão meteorológica. Seek timestamped station rainfall, reported local or regional maxima and any catchment averages. Capture location, accumulation window, units and coverage for comparison with the stage timeline.",
+        "Rio Juruá Cruzeiro do Sul Acre 15–16 fevereiro 2021 boletim cheia tendência subindo baixando SGB CPRM ANA Defesa Civil INMET SIPAM chuva 17–18 fevereiro. Prioritize as-issued hydrological trend bulletins and rainfall forecasts valid for 06:00 local 17 February through 06:00 local 18 February. Capture issue and availability, valid interval, forecast quantity, spatial scale and any accumulation overlap before issue.",
+        "Rio Juruá montante Cruzeiro do Sul bacia afluentes chuva níveis fevereiro 2021 ANA SGB Defesa Civil. Seek contemporaneous records of tributary and upstream stage response or reports of urban drainage and river flooding. Capture locations and timing to test plausible explanations and reconcile geographically different reported trends.",
+        "If official published forecasts leave a gap, consult the forecast catalog for existing GFS precipitation editions initialized 2021-02-16T18:00:00Z or 2021-02-17T00:00:00Z covering the Juruá basin and the service window. Check original selectors, exact edition, published quantitative summary, and independently supported availability by 2021-02-17T05:00:00Z."
+      ]
+    },
+    {
+      "question_id": "Q03",
+      "queries": [
+        "Cruzeiro do Sul AC cheia Rio Juruá 14–16 fevereiro 2021 Defesa Civil Prefeitura bairros comunidades ribeirinhas ruas interditadas acesso famílias abrigos. Seek dated municipal civil-defence and city reports with named locations, affected routes or facilities, affected residents and the timing of closures, observations or assistance.",
+        "Cruzeiro do Sul Rio Juruá transbordamento 14–16 fevereiro 2021 imprensa local moradores acesso alagamento. Seek firsthand or attributed impact accounts and distinguish riverbank inundation from local drainage flooding where the reports allow it. Record the original producer and publisher, direct URL, location, event and release times, and duplicated accounts."
+      ]
+    },
+    {
+      "question_id": "Q04",
+      "queries": [
+        "ANA HidroWeb SNIRH SGB cadastro estação fluviométrica Rio Juruá Cruzeiro do Sul AC Ipixuna AM 2021. Seek station codes, mapped positions and river order, station zero or vertical datum, units, sampling frequency, observation time zone, telemetry reporting and instantaneous versus daily-mean basis.",
+        "Rio Juruá Cruzeiro do Sul Ipixuna propagação da cheia tempo de viagem pico hidrograma ANA SGB. Seek publicly available by 17 February 2021 routing studies and matched upstream and downstream hydrographs from comparable earlier floods, plus synchronized observations already available for this event. Capture paired crest times where resolved, sampling uncertainty, river distance or reach geometry and intervening tributary and rainfall effects. Identify the missing inputs if a lag cannot be supported."
+      ]
+    },
+    {
+      "question_id": "Q05",
+      "queries": [
+        "Ipixuna Amazonas Rio Juruá 10–16 fevereiro 2021 nível do rio cota de alerta inundação ANA SGB Defesa Civil Amazonas Prefeitura de Ipixuna. Seek timestamped local readings, applicable station reference levels and gauge metadata, and any as-issued local trend bulletin. Verify the station identity and capture the exact time, datum, units, sampling basis and trend for the downstream enquiry.",
+        "Ipixuna AM Rio Juruá cheia 14–16 fevereiro 2021 Defesa Civil Prefeitura comunidades ribeirinhas acesso transporte famílias abrigos. Seek attributed, dated accounts of impacts and accessible routes, with exact locations, observation times and publication times.",
+        "Ipixuna AM Defesa Civil municipal 2021 plantão contatos plano de contingência inundação Defesa Civil Amazonas. Seek historical official records that identify the duty role and verified channel, the local gauge reader or feed and update cadence, current access and field capacity as of cutoff, and authority and conditions for action. Carry unresolved fields into the proposed verification request."
+      ]
+    },
+    {
+      "question_id": "Q06",
+      "queries": [
+        "Cruzeiro do Sul AC Defesa Civil plano contingência inundação Rio Juruá plantão monitoramento vistorias patrulhamento fevereiro 2021. Seek municipal and state guidance and dated incident notices identifying duty and patrol leads, affected locations, safe access, available crews, boats or vehicles, communications and staffing limits, and escalation or stand-down authority.",
+        "Cruzeiro do Sul AC Juruá frequência leitura boletim 15–16 fevereiro 2021 ANA SGB Defesa Civil. Use verified observation age, source update frequency, local thresholds and field arrangements to scope feasible reading and patrol cadence, summary handover frequency and fallback when feeds, staff or access are unavailable. Seek evidence relevant to the 12:00 local first review, earlier review triggers, and reduced watch through 06:00 local on 18 February."
+      ]
+    },
+    {
+      "question_id": "Q07",
+      "queries": [
+        "Ipixuna AM plano contingência inundação Rio Juruá alerta aviso boletim Defesa Civil municipal e estadual vigente fevereiro 2021. Seek local thresholds and impact conditions for notification or protective action, roles empowered to issue or act on a brief, and historical duty and escalation routes.",
+        "Review Q04–Q05 source records for decision-changing downstream evidence available by cutoff and identify what post-issue information would change the initial action, such as a verified local threshold crossing or rapid rise, an applicable local forecast, threatened access or impacts to residents. Seek applicable procedures for verifying urgent signals, escalating unanswered enquiries and setting the next check if contact or data remain unavailable."
+      ]
+    }
+  ]
+}

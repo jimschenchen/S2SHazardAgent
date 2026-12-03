@@ -1,0 +1,81 @@
+{
+  "retrievals": [
+    {
+      "at": "2026-12-02T10:14:56.952Z",
+      "r": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live search returned one article dated **16 February 2021**. It identifies affected neighborhoods and shelters. The result that describes road access was published on 19 February.\n\n1. **ContilNet**, crediting Juruá em Tempo · **16 February 2021, 16:51**. In the paragraph beginning “No município,” the article identifies Beiradão do Rio and Vila Lagoinha among the hardest-hit areas and says four families were sheltering at Escola João Bussons. [Enchente do Rio Juruá já atinge mais de 20 mil pessoas e famílias são retiradas](https://contilnetnoticias.com.br/municipios/enchente-do-rio-jurua-ja-atinge-mais-de-20-mil-pessoas-e-familias-sao-retiradas/)\n\n2. **Prefeitura de Cruzeiro do Sul, Assessoria de Comunicação** · **18 February 2021**. The first body paragraph reports that the river reached 14.27 metres that afternoon and that more than 8,000 families had been affected. [Rio Juruá em Cruzeiro do Sul atinge maior cheia histórica com marca de 14,27 metros](https://www.cruzeirodosul.ac.gov.br/post/rio-juru%C3%A1-em-cruzeiro-do-sul-atinge-maior-cheia-hist%C3%B3rica-com-marca-de-14-27-metros)\n\n3. **Amazônia DC Lens, YouTube** · **19 February 2021**. The description’s paragraph beginning “Já na rodovia AC 405” says flooding from the Rio Môa restricted passage on AC-405 to high-clearance cars, trucks and motorcycles. Some riders had to push their motorcycles through. [Cheia histórica do Rio Juruá em Cruzeiro do Sul](https://www.youtube.com/watch?v=Vn0Mh6z2Hqs)\n\n4. **Energisa Acre** · **27 May 2021**. PDF page 65 reproduces a bulletin dated **19 February 2021, 08:00**. Its subheading says more than 600 people were staying in shelters set up in city schools. [Relatório de Situação de Emergência, p. 65](https://www.energisa.com.br/sites/energisa/files/media/documents/2025-03/EAC_ISE_04_2021.pdf#page=65)\n\n5. **Edufac** · **No exact date visible in the search result**. PDF page 21 identifies a set of indicators on families and neighborhoods affected by the 2021 flood in Cruzeiro do Sul, based on Civil Defense data. [Relatório Tela Verde, p. 21](https://www2.ufac.br/editora/menu/Tragedias_climaticas.pdf#page=21)\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"Cruzeiro do Sul cheia Rio Juruá 16 fevereiro 2021 bairros famílias Defesa Civil ruas acesso\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "at": "2026-12-02T10:20:16.290Z",
+      "url": "https://contilnetnoticias.com.br/municipios/enchente-do-rio-jurua-ja-atinge-mais-de-20-mil-pessoas-e-familias-sao-retiradas/",
+      "r": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live web tool could not open the requested [ContilNet Notícias URL](https://contilnetnoticias.com.br/municipios/enchente-do-rio-jurua-ja-atinge-mais-de-20-mil-pessoas-e-familias-sao-retiradas/). No source content was returned, so there’s no visible date, passage, or locator to report.\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://contilnetnoticias.com.br/municipios/enchente-do-rio-jurua-ja-atinge-mais-de-20-mil-pessoas-e-familias-sao-retiradas/\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "at": "2026-12-02T10:20:37.869Z",
+      "query": "Cruzeiro do Sul Juruá enchente 14 15 16 fevereiro 2021 \"metros\" nível famílias Defesa Civil Juruá em Tempo",
+      "r": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live search did not return the original **Juruá em Tempo** article for 14–16 February 2021. It did return a ContilNet article that credits Juruá em Tempo as its original source.\n\n| Publisher | Visible date | Passage and locator | Exact URL |\n|---|---|---|---|\n| **ContilNet** | 16 Feb 2021, 16:51 | “Nesta segunda-feira, 15, o manancial registrou 13,72 metros em Cruzeiro do Sul.” Opening paragraph. The source credit at the end names Juruá em Tempo. | [ContilNet article](https://contilnetnoticias.com.br/municipios/enchente-do-rio-jurua-ja-atinge-mais-de-20-mil-pessoas-e-familias-sao-retiradas/) |\n| **Folha do Acre** | 16 Feb 2021, 09:52 | “14,02 metros, mais de um metro acima da cota de transbordamento de 13 metros.” Opening paragraph. Its measurement date is printed as “terça-feira (15),” which conflicts with the article’s Tuesday publication date of 16 February. | [Folha do Acre article](https://folhadoacre.com.br/cruzeiro-do-sul/rio-jurua-ultrapassa-os-14-metros-e-se-aproxima-de-cheia-historica/) |\n| **Diário Oficial dos Municípios do Estado do Amazonas** | 26 Feb 2021 | The decree records 14.02 m at 06:00 on 16 February, against a 13 m overflow threshold. Page 34, *considerando* clause on the river reading. | [Official gazette, page 34](https://diariomunicipalaam.org.br/visualizar-publicacao/20210226#page=34) |\n| **Energisa**, reproducing an ASCOM item | 19 Feb 2021, 08:00 (ASCOM item) | The item reports that the Juruá reached 14.27 m in Cruzeiro do Sul on Thursday afternoon and that more than 8,000 families had been affected. PDF page 65, opening paragraph of “Encontro do Igarapé Preto e Rio Juruá.” | [Energisa report, page 65](https://www.energisa.com.br/sites/energisa/files/media/documents/2025-03/EAC_ISE_04_2021.pdf#page=65) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"Cruzeiro do Sul Juruá enchente 14 15 16 fevereiro 2021 \\\"metros\\\" nível famílias Defesa Civil Juruá em Tempo\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "at": "2026-12-02T10:27:57.188Z",
+      "query": "\"Enchente do Rio Juruá já atinge mais de 20 mil pessoas\" Juruá em Tempo fevereiro 2021",
+      "r": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The original **Juruá em Tempo** article did not appear in the live search results. One result matched the February 2021 report and credited Juruá em Tempo as its source.\n\n- **ContilNet** · 16 February 2021, 16:51. The opening paragraph reads, “A enchente do Rio Juruá já afeta aproximadamente 20 mil pessoas na região.” The source credit appears at the end of the article. [Enchente do Rio Juruá já atinge mais de 20 mil pessoas e famílias são retiradas](https://contilnetnoticias.com.br/municipios/enchente-do-rio-jurua-ja-atinge-mais-de-20-mil-pessoas-e-familias-sao-retiradas/)\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"\\\"Enchente do Rio Juruá já atinge mais de 20 mil pessoas\\\" Juruá em Tempo fevereiro 2021\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "at": "2026-12-02T10:33:08.006Z",
+      "url": "https://contilnetnoticias.com.br/lite/municipios/enchente-do-rio-jurua-ja-atinge-mais-de-20-mil-pessoas-e-familias-sao-retiradas/",
+      "r": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live web tool could not open the [requested URL](https://contilnetnoticias.com.br/lite/municipios/enchente-do-rio-jurua-ja-atinge-mais-de-20-mil-pessoas-e-familias-sao-retiradas/). The source did not appear in the tool output, so I could not verify its publisher or date, or provide a passage or locator.\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://contilnetnoticias.com.br/lite/municipios/enchente-do-rio-jurua-ja-atinge-mais-de-20-mil-pessoas-e-familias-sao-retiradas/\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "at": "2026-12-02T10:34:04.085Z",
+      "url": "https://contilnetnoticias.com.br/2021/02/enchente-do-rio-jurua-ja-atinge-mais-de-20-mil-pessoas-e-familias-sao-retiradas/",
+      "r": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live web tool could not open the [requested ContilNet Notícias URL](https://contilnetnoticias.com.br/2021/02/enchente-do-rio-jurua-ja-atinge-mais-de-20-mil-pessoas-e-familias-sao-retiradas/). The article did not appear in the tool output, so there is no visible publication date, passage, or locator to report.\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://contilnetnoticias.com.br/2021/02/enchente-do-rio-jurua-ja-atinge-mais-de-20-mil-pessoas-e-familias-sao-retiradas/\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

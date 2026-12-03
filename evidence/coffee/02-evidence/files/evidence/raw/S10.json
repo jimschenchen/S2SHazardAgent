@@ -1,0 +1,69 @@
+{
+  "url": "https://portal.inmet.gov.br/noticias/previs%C3%A3o-indica-retorno-da-chuva-e-aumenta-a-aten%C3%A7%C3%A3o-na-colheita-e-secagem-do-caf%C3%A9-no-sudeste",
+  "retrieved_at": "2026-12-02T10:27:17.240Z",
+  "response": {
+    "content": [
+      {
+        "type": "text",
+        "text": "**Instituto Nacional de Meteorologia (INMET)** published the article on 26 August 2026 at 13:32 and last modified it on 18 November 2026 at 09:16 (line 121).\n\n“Chuvas podem desacelerar a colheita e estimular a florada nos cafezais.” (Line 119, article subheading.) [INMET article on rain and the coffee harvest](https://portal.inmet.gov.br/noticias/previs%C3%A3o-indica-retorno-da-chuva-e-aumenta-a-aten%C3%A7%C3%A3o-na-colheita-e-secagem-do-caf%C3%A9-no-sudeste)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://portal.inmet.gov.br/noticias/previs%C3%A3o-indica-retorno-da-chuva-e-aumenta-a-aten%C3%A7%C3%A3o-na-colheita-e-secagem-do-caf%C3%A9-no-sudeste\"}]"
+      }
+    ],
+    "isError": false
+  },
+  "supporting_responses": {
+    "weather2": {
+      "query": "26/08/2026 chuva café 27/08/2026 previsão regiões produtoras Safras Notícias Agrícolas Climatempo INMET",
+      "retrieved_at": "2026-12-02T10:38:04.844Z",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live search found a coffee-specific forecast from INMET and a regional forecast from Notícias Agrícolas. No matching result from Safras appeared. The only Climatempo bulletin returned was from 2024. Record News carried a forecast for 27 August 2026 that credited Climatempo.\n\n| Publisher | Visible publication date | Passage and locator | Exact URL |\n|---|---|---|---|\n| Instituto Nacional de Meteorologia (INMET) | 26/08/2026, 13h32 | In the paragraph beginning “Em São Paulo,” INMET forecasts 40–80 mm across coffee-growing areas including Alta Mogiana, Região do Pinhal, Mogiana and central-western São Paulo. Figure 1 covers 26 August–11 September. | [INMET coffee forecast](https://portal.inmet.gov.br/noticias/previs%C3%A3o-indica-retorno-da-chuva-e-aumenta-a-aten%C3%A7%C3%A3o-na-colheita-e-secagem-do-caf%C3%A9-no-sudeste) |\n| Notícias Agrícolas | 26/08/2026, 11:04 | The paragraph beginning “De acordo com a previsão” attributes instability over the Center-West, Southeast and northern part of the South on Wednesday the 26th to an elongated low-pressure system. | [Notícias Agrícolas weather report](https://beta.noticiasagricolas.com.br/noticias/tempo-e-clima/427002-chuva-chega-mais-cedo-ao-campo-mas-calor-exige-atencao-do-produtor.html) |\n| Revista Cultivar | 26/08/2026, 15:34 (UTC−3) | The opening paragraph says rain during the final stages of the coffee harvest could make field operations and drying harder and increase the risk of quality losses. | [Revista Cultivar coffee report](https://revistacultivar.com.br/noticias/retorno-da-chuva-coloca-colheita-do-cafe-em-alerta-no-sudeste) |\n| Band Agro | 29/08/2026, 11:22 | The paragraph beginning “De acordo com a previsão” identifies Sul de Minas and Serra da Mantiqueira as the areas expected to receive the most rain in Minas Gerais, with uneven rainfall in Cerrado Mineiro and Matas de Minas. | [Band Agro coffee report](https://www.band.com.br/agro/chuvas-podemprejudicar-colheita-e-secagem-de-cafe-na-regiao-sudeste) |\n| Record News | 26/08/2026 | The video description, which credits Climatempo, forecasts continued rain on Thursday the 27th across much of Minas Gerais and Espírito Santo and throughout Rio de Janeiro. | [Record News forecast](https://www.youtube.com/watch?v=1SrJ5IxSozs) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"26/08/2026 chuva café 27/08/2026 previsão regiões produtoras Safras Notícias Agrícolas Climatempo INMET\"}]"
+          }
+        ],
+        "isError": false
+      },
+      "request_started_at": "2026-12-02T10:14:05.434Z"
+    },
+    "incoffeeBody": {
+      "url": "https://portal.inmet.gov.br/noticias/previs%C3%A3o-indica-retorno-da-chuva-e-aumenta-a-aten%C3%A7%C3%A3o-na-colheita-e-secagem-do-caf%C3%A9-no-sudeste",
+      "line": 137,
+      "retrieved_at": "2026-12-02T10:35:13.338Z",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "**Instituto Nacional de Meteorologia (INMET)**  \nPublished 26 August 2026 at 13:32. Last modified 18 November 2026 at 09:16. Both timestamps appear on line 121.\n\nLine 137 is an image marker. In the preceding paragraph (line 136), INMET recommends monitoring its forecasts and weather advisories to reduce operational risks and plan field work. [Open the INMET article](https://portal.inmet.gov.br/noticias/previs%C3%A3o-indica-retorno-da-chuva-e-aumenta-a-aten%C3%A7%C3%A3o-na-colheita-e-secagem-do-caf%C3%A9-no-sudeste)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://portal.inmet.gov.br/noticias/previs%C3%A3o-indica-retorno-da-chuva-e-aumenta-a-aten%C3%A7%C3%A3o-na-colheita-e-secagem-do-caf%C3%A9-no-sudeste\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    "coffeeWxExact": {
+      "query": "INMET \"Previsão indica retorno da chuva\" \"colheita\" \"26 de agosto\" \"11 de setembro\" 2026 GFS rodada UTC figura 1 acumulado chuva Sul de Minas Cerrado Matas",
+      "retrieved_at": "2026-12-02T10:34:26.151Z",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live search found the requested article from **Instituto Nacional de Meteorologia (INMET)**. It was published on **26 August 2026 at 13:32** and last modified on **18 November 2026 at 09:16**.\n\n**Forecast paragraph, immediately before Figure 1.** The GFS forecast covered 26 August through 11 September 2026. INMET wrote, “Em Minas Gerais, os maiores volumes são previstos para o Sul de Minas e Serra da Mantiqueira.” It projected higher totals in central, southern, and southwestern Cerrado Mineiro, and generally in the southern part of Matas de Minas. [Original INMET article](https://portal.inmet.gov.br/noticias/previs%C3%A3o-indica-retorno-da-chuva-e-aumenta-a-aten%C3%A7%C3%A3o-na-colheita-e-secagem-do-caf%C3%A9-no-sudeste)\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"INMET \\\"Previsão indica retorno da chuva\\\" \\\"colheita\\\" \\\"26 de agosto\\\" \\\"11 de setembro\\\" 2026 GFS rodada UTC figura 1 acumulado chuva Sul de Minas Cerrado Matas\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    "inArchive": {
+      "query": "\"Previsão indica retorno da chuva\" \"26/08/2026\" \"13h32\" café INMET antes 15h archive Boletim 26 agosto GFS chuvas Matas Minas agosto setembro 2026 nota",
+      "retrieved_at": "2026-12-02T10:35:31.365Z",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live search found the requested INMET article and a news listing that shows the same posting time.\n\n1. **Instituto Nacional de Meteorologia (INMET), original article.** Published **26/08/2026 at 13h32**. Last modified **18/11/2026 at 09h16**. In the paragraph describing the GFS forecast for 26 August to 11 September 2026, INMET says, “Nas Matas de Minas, a precipitação também deverá ocorrer de forma irregular, com tendência de maiores volumes no setor sul.” [INMET article](https://portal.inmet.gov.br/noticias/previs%C3%A3o-indica-retorno-da-chuva-e-aumenta-a-aten%C3%A7%C3%A3o-na-colheita-e-secagem-do-caf%C3%A9-no-sudeste)\n2. **Instituto Nacional de Meteorologia (INMET), Notícias listing.** The coffee forecast entry shows **26/08/2026 at 13h32**. Its subtitle reads, “Chuvas podem desacelerar a colheita e estimular a florada nos cafezais.” [INMET Notícias listing](https://portal.inmet.gov.br/noticias/p13?csrt=15556178383686370)\n\nThe search did not surface a separately archived copy of the article from before 15h on 26 August.\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"\\\"Previsão indica retorno da chuva\\\" \\\"26/08/2026\\\" \\\"13h32\\\" café INMET antes 15h archive Boletim 26 agosto GFS chuvas Matas Minas agosto setembro 2026 nota\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  }
+}

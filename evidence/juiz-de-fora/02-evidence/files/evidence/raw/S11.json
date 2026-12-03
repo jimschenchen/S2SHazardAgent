@@ -1,0 +1,12 @@
+{
+  "retrieved": "2026-12-02T10:21:15.072Z",
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "**Publisher** — Centro Nacional de Monitoramento e Alertas de Desastres Naturais (Cemaden/MCTI)  \n**Published** — 27 February 2026 at 03:30 (line 221)\n\n**Passage** — “Permanece MUITO ALTA […] a possibilidade de ocorrência de movimentos de massa na Região Geográfica Intermediária de Juiz de Fora (MG)” (“Risco Geológico,” line 241). [27/02/2026 - Previsão de Riscos Geo-Hidrológicos](https://www.gov.br/cemaden/pt-br/assuntos/riscos-geo-hidrologicos/27-02-2026-previsao-de-riscos-geo-hidrologicos-1)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://www.gov.br/cemaden/pt-br/assuntos/riscos-geo-hidrologicos/27-02-2026-previsao-de-riscos-geo-hidrologicos-1\"}]"
+      }
+    ],
+    "isError": false
+  }
+}

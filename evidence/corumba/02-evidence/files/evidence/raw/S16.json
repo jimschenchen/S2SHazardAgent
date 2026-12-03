@@ -1,0 +1,56 @@
+{
+  "capture": {
+    "retrieved_at": "2026-12-02T10:30:52.277Z",
+    "url": "https://www.voxms.com.br/geral/bombeiros-atuam-em-resgate-de-familias-desabrigadas-pela-chuva-em-corumba",
+    "response": {
+      "content": [
+        {
+          "type": "text",
+          "text": "**VoxMS** · January 13, 2021, at 10:05 (line 3)  \n[Bombeiros atuam em resgate de famílias desabrigadas pela chuva em Corumbá](https://www.voxms.com.br/geral/bombeiros-atuam-em-resgate-de-familias-desabrigadas-pela-chuva-em-corumba)\n\n> “já foram feitos mais de 50 atendimentos de famílias desabrigadas. Animais, idosos e crianças estão entre os resgatados.” (Line 11)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://www.voxms.com.br/geral/bombeiros-atuam-em-resgate-de-familias-desabrigadas-pela-chuva-em-corumba\"}]"
+        }
+      ],
+      "isError": false
+    }
+  },
+  "related": [
+    {
+      "retrieved_at": "2026-12-02T10:18:54.123Z",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live search returned one article dated before January 14, 2021 that gives a Paraguay River reading at Ladário. Two other articles from January 13 cover the same rainfall.\n\n| Publisher | Visible date | Passage and locator |\n|---|---|---|\n| Diário Corumbaense | January 13, 2021 | The Ladário gauge rose 18 cm from the previous day, from 0.46 m to 0.64 m, after the previous year’s severe drought. River-level paragraph in the search excerpt. [Estabelecimentos comerciais também são atingidos por enxurrada](https://diarionline.com.br/?id=122133&s=noticia) |\n| Diário Corumbaense | January 13, 2021 | A stream overflowed near Rua Saldanha da Gama in Ladário, sending rainwater into the street and some homes. Second paragraph. [Moradores de Ladário sofrem com estragos deixados pela forte chuva](https://diarionline.com.br/?id=122139&s=noticia) |\n| VoxMS | January 13, 2021, 10:05 | The Porto Geral waterfront in Corumbá recorded 158.6 mm of rain, and the airport recorded 123.2 mm. Second paragraph. [Bombeiros atuam em resgate de famílias desabrigadas pela chuva em Corumbá](https://www.voxms.com.br/geral/bombeiros-atuam-em-resgate-de-familias-desabrigadas-pela-chuva-em-corumba) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"\\\"janeiro de 2021\\\" \\\"Ladário\\\" nível rio Paraguai 13 14 janeiro 2021 seca Corumbá notícia antes:2021-01-14\"}]"
+          }
+        ],
+        "isError": false
+      },
+      "query": "\"janeiro de 2021\" \"Ladário\" nível rio Paraguai 13 14 janeiro 2021 seca Corumbá notícia antes:2021-01-14"
+    },
+    {
+      "retrieved_at": "2026-12-02T10:22:32.043Z",
+      "query": "\"Corumbá\" \"chuva\" \"13/01/2021\" alagamento emergência bairros 12 janeiro 2021 capital do pantanal",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "Capital do Pantanal did not appear in the live search results. These five results cover the 12–13 January 2021 flooding in Corumbá.\n\n| Publisher | Visible date | Passage and locator | Exact URL |\n|---|---|---|---|\n| Diário Oficial do Município de Corumbá | 9 April 2021, reprinting a decree first published 13 January 2021 | Page 1, Decree No. 2,465, preamble and Art. 1. The decree records 187.2 mm of rain in under 24 hours and declares a state of emergency due to flash flooding. | [Official gazette, page 1](https://do.corumba.ms.gov.br/portal/edicoes/download/3994#page=1) |\n| Idest – Portal de Notícias | 13 January 2021, 14:36 | Third body paragraph. Firefighters reported more than 50 responses involving displaced families. The hardest-hit neighborhoods were Cristo Redentor, Popular Velha, Aeroporto, Maria Leite, and Cravo Vermelho. | [Idest article](https://idest.com.br/cidades/bombeiros-atuam-em-resgate-de-familias-desabrigadas-pela-chuva-em-corumba) |\n| Midiamax | 13 January 2021, 14:48 | First two body paragraphs. The article reported at least 100 families displaced and said municipal Civil Defense was still determining how many people would need shelter. | [Midiamax article](https://midiamax.com.br/cotidiano/2021/video-em-menos-de-24h-chove-acima-do-esperado-para-o-mes-e-100-familias-sao-afetadas-em-corumba/) |\n| RCN67 | 13 January 2021, 09:51 | Opening paragraph. At least 60 homes flooded across Corumbá and neighboring Ladário. Firefighters had been assisting families since 1:30 a.m. | [RCN67 article](https://www.rcn67.com.br/campo-grande/chuva-intensa-durante-a-madrugada-alaga-cerca-de-60-casas-em/) |\n| Climatempo, via Tempo Agora | 13 January 2021, 19:36, updated 21:13 | Opening paragraph. Cemaden recorded about 152 mm in three hours. The 24-hour total through approximately 3:20 p.m. on 13 January reached 187.6 mm. | [Tempo Agora article](https://tempoagora.uol.com.br/noticia/2021/01/13/risco-de-tempestades-continua-alto-em-mato-grosso-do-sul-7342) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"\\\"Corumbá\\\" \\\"chuva\\\" \\\"13/01/2021\\\" alagamento emergência bairros 12 janeiro 2021 capital do pantanal\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "retrieved_at": "2026-12-02T10:33:21.916Z",
+      "url": "https://idest.com.br/cidades/bombeiros-atuam-em-resgate-de-familias-desabrigadas-pela-chuva-em-corumba",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "**Idest** · Published January 13, 2021, at 14:36 (line 7)\n\n> “já foram feitos mais de 50 atendimentos de famílias desabrigadas. Idosos, crianças e animais já foram resgatados.” (line 21)\n\n[https://idest.com.br/cidades/bombeiros-atuam-em-resgate-de-familias-desabrigadas-pela-chuva-em-corumba](https://idest.com.br/cidades/bombeiros-atuam-em-resgate-de-familias-desabrigadas-pela-chuva-em-corumba)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://idest.com.br/cidades/bombeiros-atuam-em-resgate-de-familias-desabrigadas-pela-chuva-em-corumba\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "capture": {
+    "retrieved_at": "2026-12-02T10:27:29.543Z",
+    "url": "https://diarionline.com.br/?id=122127&s=noticia",
+    "response": {
+      "content": [
+        {
+          "type": "text",
+          "text": "**Diário Corumbaense** · January 13, 2021 · By Rosana Nunes and Leonardo Cabral\n\n> No bairro Popular Velha, voluntários também se juntaram aos bombeiros, com o uso de corda, para resgatar moradores.\n\n[Original article, line 24](https://diarionline.com.br/?id=122127&s=noticia)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://diarionline.com.br/?id=122127&s=noticia\"}]"
+        }
+      ],
+      "isError": false
+    }
+  },
+  "related": [
+    {
+      "retrieved_at": "2026-12-02T10:17:31.845Z",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live search returned several **Diário Corumbaense** articles about the January 2021 flooding. No **Conexão MS** result appeared.\n\n1. **Diário Corumbaense — January 13, 2021.** Firefighters and volunteers rescued residents. The article reports “mais de cinquenta chamados de moradores que tiveram as casas inundadas pela enxurrada” (fourth body paragraph). [Bombeiros e voluntários resgatam moradores de áreas alagadas pela chuva](https://diarionline.com.br/?id=122127&s=noticia)\n\n2. **Agência de Notícias do Governo de Mato Grosso do Sul — January 13, 2021, 10:26 a.m.** The state report lists the hardest-hit neighborhoods as “Cristo Redentor, Popular Velha, Aeroporto, Maria Leite e Cravo Vermelho” (third body paragraph). [Bombeiros atuam em resgate de famílias desabrigadas pela chuva em Corumbá; Defesa Civil monitora situação](https://agenciadenoticias.ms.gov.br/bombeiros-atuam-em-resgate-de-familias-desabrigadas-pela-chuva-em-corumba-defesa-civil-monitora-situacao/)\n\n3. **Diário Corumbaense — January 13, 2021.** The report describes “pelo menos três horas de chuva forte, que deixou o centro e bairros da cidade com pontos de alagamento” (opening paragraph). [Chuva deixa Corumbá literalmente “embaixo d’água”](https://diarionline.com.br/?id=122126&s=noticia)\n\n4. **Diário Corumbaense — January 13, 2021.** Mayor Marcelo Iunes declared a state of emergency. The article says the measure took into account “a precipitação de 187,2 mm em menos de 24 horas” (second body paragraph). [Chuva: prefeito declara Situação de Emergência em Corumbá](https://diarionline.com.br/?id=122149&s=noticia)\n\n5. **Diário Corumbaense — January 5, 2021.** During an earlier storm, “Em menos de uma hora, várias regiões da cidade registraram pontos de alagamento, principalmente em ruas” (opening paragraph). [Chuva forte deixa vários pontos de alagamento em Corumbá](https://diarionline.com.br/?id=121972&s=noticia)\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"Corumbá alagamento chuva temporal janeiro 2021 Corumbá Diário Corumbaense Conexão MS antes:2021-01-14 after:2020-12-01\"}]"
+          }
+        ],
+        "isError": false
+      },
+      "query": "Corumbá alagamento chuva temporal janeiro 2021 Corumbá Diário Corumbaense Conexão MS antes:2021-01-14 after:2020-12-01"
+    },
+    {
+      "retrieved_at": "2026-12-02T10:25:03.207Z",
+      "query": "Corumbá 13 de janeiro de 2021 enchente ruas bairros Popular Nova Guatós Cristo Redentor Jardim dos Estados alagamento 13 janeiro 2021",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live results document flooding in **Cristo Redentor, Guatós, and Popular Velha** on 13 January 2021. I found no result confirming flooding in **Jardim dos Estados** or **Popular Nova** that day. Popular Nova appears in coverage of a later storm on 17 January.\n\n1. **Diário Corumbaense — 13 January 2021.** The photo caption identifies Rua Quinze de Novembro in Cristo Redentor as one of the hardest-hit streets. The article adds, “O bairro Guatós também sofreu bastante com precipitação pluviométrica.” (Lines 9 and 24.) [Volume de chuva foi atípico para curto espaço de tempo](https://diarionline.com.br/?id=122147&s=noticia)\n\n2. **Diário Corumbaense — 13 January 2021.** Firefighters received more than 50 calls from residents whose homes flooded. The report describes rope rescues in Popular Velha and flooding at a home on Rua José Maciel de Barros in Cristo Redentor. (Lines 19, 24–25.) [Bombeiros e voluntários resgatam moradores de áreas alagadas pela chuva](https://diarionline.com.br/?id=122127&s=noticia)\n\n3. **SEJUSP, Mato Grosso do Sul — 13 January 2021.** “Os bairros mais afetados foram Cristo Redentor, Popular Velha, Aeroporto, Maria Leite e Cravo Vermelho.” (Third paragraph in the live search extract. The web tool could not open the exact URL.) [Bombeiros atuam em resgate de famílias desabrigadas pela chuva em Corumbá](https://www.sejusp.ms.gov.br/bombeiros-atuam-em-resgate-de-familias-desabrigadas-pela-chuva-em-corumba-defesa-civil-monitora-situacao/)\n\n4. **Capital do Pantanal — 13 January 2021, 07:02.** A Cristo Redentor resident reported that floodwater destroyed newly laid asphalt on Alameda Santa Rosa. (Paragraph beginning “De acordo com a moradora” in the live search extract. The web tool could not open the exact URL.) [Corumbá: Chuva causa estragos em residências](https://www.capitaldopantanal.com.br/geral/2021/01/13/corumba-chuva-causa-estragos-em-residencias)\n\n5. **Diário Corumbaense — 18 January 2021.** The report names Popular Nova, Cristo Redentor, and Aeroporto as the main locations of flooding calls after the 17 January storm. It separately recalls that hundreds of families were affected on 13 January. (Lines 11–14 and 24.) [Chuva volta a alagar casas e provoca queda de árvore em Corumbá](https://diarionline.com.br/?id=122218&s=noticia)\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"Corumbá 13 de janeiro de 2021 enchente ruas bairros Popular Nova Guatós Cristo Redentor Jardim dos Estados alagamento 13 janeiro 2021\"}, {\"type\": \"open_page\", \"url\": \"https://www.sejusp.ms.gov.br/bombeiros-atuam-em-resgate-de-familias-desabrigadas-pela-chuva-em-corumba-defesa-civil-monitora-situacao/\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

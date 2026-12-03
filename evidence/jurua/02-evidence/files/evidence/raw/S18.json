@@ -1,0 +1,17 @@
+{
+  "retrievals": [
+    {
+      "at": "2026-12-02T10:18:17.208Z",
+      "query": "site:sgb.gov.br Juruá Cruzeiro do Sul Ipixuna sistema alerta hidrológico fevereiro 2021",
+      "r": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live search did not surface a February 2021 Juruá hydrological alert that names both Cruzeiro do Sul and Ipixuna. The closest result was an Amazonas bulletin that discusses rainfall in the Juruá basin.\n\n| Result | Publisher | Date | Source passage and locator |\n|---|---|---|---|\n| [Amazonas monitoring bulletin](https://www.sgb.gov.br/sace/boletins/Amazonas/20210219_15-20210219%20-%20154129.pdf#page=7) | Serviço Geológico do Brasil (CPRM), with analysis by SIPAM | 19 February 2021, as indicated by the filename | PDF p. 7 describes the Juruá and Javari basins as “caracterizadas como muito chuvoso” for 19 January–17 February 2021. The live tool returned this passage in search but could not open the PDF directly. |\n| [2021 Amazonas Hydrological Alert System operations report](https://rigeo.sgb.gov.br/items/45867460-98f6-4aff-b9cb-4ab4684c295b) | CPRM | December 2021 | Abstract, line 37. The system “emite semanalmente os Boletins de Monitoramento Hidrológico da Amazônia Ocidental” with river levels across the Amazon basin. |\n| [Cruzeiro do Sul rainfall study](https://rigeo.sgb.gov.br/jspui/bitstream/doc/23219/1/AC_cruzeiro%20do%20sul%20relatorio%20IDF%202022.pdf#page=9) | Serviço Geológico do Brasil (CPRM) | 2022, title page | PDF p. 9, “Introdução,” places the Cruzeiro do Sul rain gauge in “sub-bacia 12, sub-bacia dos rios Solimões, Juruá, Japurá e outros.” Direct opening returned a repository stub, so the passage comes from the live search result. |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"site:sgb.gov.br Juruá Cruzeiro do Sul Ipixuna sistema alerta hidrológico fevereiro 2021\"}, {\"type\": \"open_page\", \"url\": \"https://www.sgb.gov.br/sace/boletins/Amazonas/20210219_15-20210219%20-%20154129.pdf#page=7\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

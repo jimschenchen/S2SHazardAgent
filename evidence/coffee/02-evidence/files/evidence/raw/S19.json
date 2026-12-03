@@ -1,0 +1,29 @@
+{
+  "query": "chuva colheita café terreiro Alta Mogiana Franca Caconde São Paulo produtor secagem estrada 2025 OR 2024 OR 2026",
+  "retrieved_at": "2026-12-02T10:38:04.844Z",
+  "response": {
+    "content": [
+      {
+        "type": "text",
+        "text": "The live search found reports on rain delaying the coffee harvest in Alta Mogiana, humidity affecting drying near Franca, and drought reducing a Caconde grower’s harvest. It did not surface a report on rain disrupting drying yards or road access in Caconde.\n\n| Publisher | Visible date | Passage and locator |\n|---|---|---|\n| CBN Ribeirão | 19 Aug 2026 | “A umidade pode acelerar o processo de secagem do café cereja, afetar o potencial de qualidade.” The same sentence says humidity can make fallen fruit harder to collect. Locator: search excerpt, paragraph on humidity. [Safra de café na Alta Mogiana deve crescer 10% mesmo com impactos das chuvas](https://cbnribeirao.com.br/safra-de-cafe-na-alta-mogiana-deve-crescer-10-mesmo-com-impactos-das-chuvas/) |\n| ACI Franca | 21 Jul 2025 | “As chuvas mais recentes, embora tenham atrasado parte da colheita entre maio e junho, contribuíram para a recuperação das lavouras.” Locator: paragraph following Rafael Stefani’s account of the dry spell. [Colheita de café na Alta Mogiana atinge 50%](https://www.acifranca.com.br/noticias%3Acolheita-de-cafe-na-alta-mogiana-atinge-50---mas-baixa-produtividade-preocupa-produtores) |\n| Associated Press | 20 Sep 2024 | “Almeida expected to harvest 120 sacks of coffee beans this harvest season, but instead managed just 100.” Locator: third paragraph, on Silvio Almeida’s farm in Caconde. [Brazil drought punishes coffee farms and threatens to push prices even higher](https://apnews.com/article/a6516a4b314e6ba7c11513c08afb6996) |\n| Associação dos Produtores de Cafés Especiais da Alta Mogiana | 2025/2026 crop year, publication date unavailable | “o café recém colhido é submetido à secagem em terreiro e/ou secador com todas as suas partes constituintes.” Locator: PDF page 2, Article 2, footnote 1 on dry processing. [Regulamento do 23º concurso](https://amsc.com.br/pdf/regulamento-23_concurso.pdf#page=2) |\n| Revista Cultivar | 1 Sep 2025 | “Grãos mal granados e menos pesados exigiram mais frutos para completar o peso de uma saca.” Locator: harvest-results paragraph following the account of February’s dry spell. [Clima castiga cafezais da Alta Mogiana e quebra chega a 30%](https://revistacultivar.com.br/noticias/clima-castiga-cafezais-da-alta-mogiana-e-quebra-chega-a-30) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"chuva colheita café terreiro Alta Mogiana Franca Caconde São Paulo produtor secagem estrada 2025 OR 2024 OR 2026\"}]"
+      }
+    ],
+    "isError": false
+  },
+  "request_started_at": "2026-12-02T10:14:05.434Z",
+  "supporting_responses": {
+    "apSP": {
+      "url": "https://apnews.com/article/a6516a4b314e6ba7c11513c08afb6996",
+      "retrieved_at": "2026-12-02T10:32:04.800Z",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live web tool could not open the [Associated Press article](https://apnews.com/article/a6516a4b314e6ba7c11513c08afb6996). It returned no article text, visible date, or passage locator.\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://apnews.com/article/a6516a4b314e6ba7c11513c08afb6996\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  }
+}

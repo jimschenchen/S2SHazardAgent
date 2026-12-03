@@ -1,0 +1,48 @@
+{
+  "items": [
+    {
+      "question_id": "Q01",
+      "queries": [
+        "Search timestamped INMET, CPTEC/INPE, CEMTEC-MS and civil defence archives for forecast and warning editions covering Corumbá, Ladário and nearby Pantanal catchments, valid 14–17 January 2021, demonstrably public by 04:00 UTC on 14 January. Retrieve exact issue, public availability, validity, coverage, warning criteria, rainfall units and accumulation windows, including any portion of the service period left uncovered.",
+        "If bulletins leave a timing or coverage gap, search issued forecast catalogs for operational GFS runs initialized on 13 January 2021 UTC or at 00:00 UTC on 14 January, with precipitation leads valid through 17 January over Corumbá and adjacent catchments. Confirm the exact edition and its public release before cutoff separately from initialization, and seek citable values or published summaries at their native spatial and temporal scale."
+      ]
+    },
+    {
+      "question_id": "Q02",
+      "queries": [
+        "Find contemporaneously released INMET, ANA, CEMADEN or state rainfall observations for Corumbá, Ladário and relevant nearby catchments in the days leading to 00:00 local on 14 January 2021. Capture station location, accumulation windows, units, duration, source time zone, data age, any comparable local reference amount, and evidence that the edition was available at issue.",
+        "Search Corumbá municipal civil defence notices and timestamped local reporting through the cutoff for chuva forte, alagamento, enxurrada, drenagem and interdição. Prioritize reports with named locations, observed impacts, observation and publication times, and attributable firsthand sources. Trace duplicate coverage to its original observation and verify geographic names."
+      ]
+    },
+    {
+      "question_id": "Q03",
+      "queries": [
+        "Find pre-cutoff Corumbá municipal contingency or drainage plans, SGB/CPRM risk-sector mapping, and dated civil defence incident records. Identify named streets, neighbourhoods, low points, drainage outlets, crossings, riverside sites, facilities and settlements with documented exposure in urban Corumbá and its relevant surroundings.",
+        "Search Corumbá municipal, Mato Grosso do Sul road authority and DNIT records available by the cutoff for closures, vulnerable crossings, alternative access and routes serving exposed sites. Compare mapped exposure and access with recent local observations and forecast coverage to support a conditional check order at 06:00 local."
+      ]
+    },
+    {
+      "question_id": "Q04",
+      "queries": [
+        "Find 2020 fire-perimeter or burned-area products for Corumbá, Ladário and adjacent Pantanal drainage areas released by 00:00 local on 14 January 2021, prioritizing dated INPE, IBAMA or traceable satellite products and official fire records. Capture date, footprint, resolution and any severity or cover evidence. Use hotspot reports to locate leads and seek corroborating burn extent.",
+        "Seek pre-cutoff terrain, drainage, culvert, crossing and receptor maps for candidate burn scars in the Corumbá service area. Check the route from scar through downslope flow or a channel to an exposed receptor, overlap with forecast rainfall, and site checks for runoff, debris or blockage that would change the patrol order relative to the ordinary rain watch.",
+        "Search research available by issue for measured or modelled post-fire rainfall response in Pantanal or comparable wetland catchments. Seek rainfall timing, controls and runoff or vegetation response, and check for local observations that support or weaken the proposed pathway. Record the limits of applying regional or modelled results to a named site."
+      ]
+    },
+    {
+      "question_id": "Q05",
+      "queries": [
+        "Find ANA/Hidroweb, CPRM and Marinha do Brasil daily Paraguay River readings or dated bulletins for the Ladário gauge leading up to issue on 14 January 2021. Recover station identifier, datum, units, observation dates and times, reading type, as-issued publication and recent series for direction and change. Check the original legend or official station guidance for each reference level, its classification direction and equality rule, and any operational threshold.",
+        "Seek pre-cutoff Upper Paraguay basin rainfall, upstream and relevant neighbouring gauge bulletins, and official reach or floodplain maps for Corumbá and Ladário. Test whether the latest readings support a main-stem or backwater concern at named exposed sites, and whether local drainage evidence supports an independent response. Seek catchment or routing evidence before drawing conclusions about lag or attributing a stage change to fires."
+      ]
+    },
+    {
+      "question_id": "Q06",
+      "queries": [
+        "Search pre-cutoff Corumbá civil defence and partner protocols for watch roles, communication channels, duty contacts, dispatch or closure authority, and conditions for safe site access. Seek time-stamped evidence of actual shift capability if available. Carry staffing, vehicles, communications, road access and authority into the handover as confirmations where current capability remains unknown.",
+        "Identify the documented forecast, warning and gauge update schedules and local observation channels for 14–17 January 2021. Plan what the duty officer should request at the 06:00 local first review, including new warnings, rainfall, local impacts, scar-to-site drainage observations, gauge trend, access and resource status. Tie provisional review frequency, stand-down and earlier escalation to observable changes, availability of readings and confirmation of authority. Keep information first available after issue for the review or limitations with its own timestamp.",
+        "For each main judgement across the questions, retain the direct source link, relevant observation time or forecast validity, exact edition and evidence of public availability at cutoff, and log retrieval separately. Carry these citations and the conditional duty handover into the full English initial report for final delivery."
+      ]
+    }
+  ]
+}

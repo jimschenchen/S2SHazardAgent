@@ -1,0 +1,546 @@
+[
+  {
+    "name": "detect_hazard_signals",
+    "description": "Assess four hazard categories across Brazil regions in a 56-day, date-anchored window. Return triggered signals, complete assessment_results and input_manifest. If a report was requested, continue to report generation even with no detected signals; missing data never establishes absence of risk.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "forecast_path": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1
+            }
+          ],
+          "description": "Admitted local forecast file path(s); CLI --forecast accepts one or more files."
+        },
+        "forecast_start": {
+          "type": "string",
+          "description": "Requested assessment start date (YYYY-MM-DD); preserve actual per-file initialization in input_manifest."
+        },
+        "climate_normals_path": {
+          "type": "string",
+          "description": "Optional. File path to 1991-2020 climate normals dataset (NetCDF). If provided, anomaly detection uses standardized sigma thresholds. If omitted, raw physical thresholds are used (indicative mode)."
+        },
+        "regions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "Northeast",
+              "Southeast",
+              "Amazon",
+              "South",
+              "CenterWest"
+            ]
+          },
+          "description": "Optional. List of Brazil regions to assess. Defaults to all five regions if omitted."
+        }
+      },
+      "required": [
+        "forecast_path",
+        "forecast_start"
+      ]
+    },
+    "returns": {
+      "type": "object",
+      "properties": {
+        "has_signals": {
+          "type": "boolean",
+          "description": "True if any hazard signals were detected."
+        },
+        "signals": {
+          "type": "array",
+          "description": "List of detected hazard signals.",
+          "items": {
+            "type": "object",
+            "properties": {
+              "hazard": {
+                "type": "string",
+                "enum": [
+                  "flood",
+                  "drought",
+                  "wildfire",
+                  "gale",
+                  "storm"
+                ]
+              },
+              "region": {
+                "type": "string",
+                "enum": [
+                  "Northeast",
+                  "Southeast",
+                  "Amazon",
+                  "South",
+                  "CenterWest"
+                ]
+              },
+              "risk_level": {
+                "type": "string",
+                "enum": [
+                  "Low",
+                  "Medium",
+                  "High"
+                ]
+              },
+              "peak_week": {
+                "type": "integer",
+                "description": "Drought: driest reference week for a full-window test. Other hazards: threshold detection week. Not peak impact."
+              },
+              "anomaly_values": {
+                "type": "object",
+                "description": "Key-value pairs of variable name to anomaly magnitude, e.g. {'PRECT_mm_day': 21.3} or {'PRECT_sigma': 2.1}."
+              },
+              "detection_mode": {
+                "type": "string",
+                "enum": [
+                  "sigma",
+                  "raw_threshold"
+                ],
+                "description": "Whether climatology-based or raw threshold detection was used."
+              }
+            }
+          }
+        },
+        "assessment_results": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          },
+          "description": "Every region x flood/drought/wildfire/extreme_wind: detected, below_threshold, insufficient_data or excluded_by_scope."
+        },
+        "input_manifest": {
+          "type": "object",
+          "description": "Input metadata, units, valid-time coverage, common intervals and warnings."
+        }
+      }
+    },
+    "execution": "local Python CLI; this schema is documentation, not automatic tool registration",
+    "script": "scripts/detect_hazard_signals.py",
+    "cli_mapping": {
+      "forecast_path": "--forecast",
+      "forecast_start": "--start",
+      "climate_normals_path": "--normals",
+      "regions": "--regions"
+    }
+  },
+  {
+    "name": "query_disaster_history",
+    "description": "Read current recorded historical statistics; source and missingness fields retained. No automatic historical publication cutoff. Custom natural-language queries are not auto-answered.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "region": {
+          "type": "string",
+          "enum": [
+            "Northeast",
+            "Southeast",
+            "Amazon",
+            "South",
+            "CenterWest"
+          ],
+          "description": "Brazil region to query."
+        },
+        "hazard_type": {
+          "type": "string",
+          "enum": [
+            "flood",
+            "drought",
+            "wildfire",
+            "gale",
+            "storm"
+          ],
+          "description": "Hazard type to query."
+        },
+        "forecast_start": {
+          "type": "string",
+          "description": "Start month and following month for event context; not an as-of date filter for cohort statistics."
+        },
+        "query_examples": {
+          "type": "array",
+          "description": "Optional. List of natural language queries to execute against the database in addition to the standard query set. Use to retrieve specific contextual information needed for the report narrative.",
+          "items": {
+            "type": "string"
+          },
+          "examples_of_values": [
+            "What were the most severe flood events in Southeast Brazil in the last 20 years?",
+            "How has drought frequency in Northeast Brazil changed since 2000?",
+            "What is the average duration of wildfire events in the Amazon during June-July?",
+            "Which municipalities in Northeast Brazil have the highest drought mortality rate?",
+            "Were there compound flood and landslide events in Southeast Brazil after 2010?",
+            "What was the economic impact of the 2012 Northeast Brazil drought?",
+            "How many people were displaced by wind storms in South Brazil in the past decade?"
+          ]
+        }
+      },
+      "required": [
+        "region",
+        "hazard_type",
+        "forecast_start"
+      ]
+    },
+    "returns": {
+      "type": "object",
+      "properties": {
+        "standard_queries": {
+          "type": "object",
+          "description": "Results of the fixed standard query set, always returned.",
+          "properties": {
+            "total_events": {
+              "type": "integer",
+              "description": "Total number of recorded events in the same seasonal window historically."
+            },
+            "annual_frequency": {
+              "type": "number",
+              "description": "Average number of events per year."
+            },
+            "seasonal_distribution": {
+              "type": "object",
+              "description": "Event count by month (keys are month numbers 1-12)."
+            },
+            "severity_breakdown": {
+              "type": "object",
+              "description": "Event count by severity level: {Low, Medium, High}."
+            },
+            "total_deaths": {
+              "type": "integer"
+            },
+            "avg_deaths_per_event": {
+              "type": "number"
+            },
+            "total_economic_loss_usd": {
+              "type": "number"
+            },
+            "avg_loss_per_event_usd": {
+              "type": "number"
+            },
+            "trend": {
+              "type": "string",
+              "enum": [
+                "increasing",
+                "stable",
+                "decreasing"
+              ],
+              "description": "Long-term trend in event frequency."
+            },
+            "most_affected_states": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Top 3 most frequently affected Brazilian states within the region."
+            }
+          }
+        },
+        "custom_query_results": {
+          "type": "array",
+          "description": "Results for each entry in query_examples, in the same order.",
+          "items": {
+            "type": "object",
+            "properties": {
+              "query": {
+                "type": "string"
+              },
+              "result": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "execution": "local Python CLI; this schema is documentation, not automatic tool registration",
+    "script": "scripts/query_disaster_history.py",
+    "cli_mapping": {
+      "region": "--region",
+      "hazard_type": "--hazard",
+      "forecast_start": "--start",
+      "query_examples": "--queries"
+    }
+  },
+  {
+    "name": "find_analog_events",
+    "description": "Return impact-ranked historical records from the current read model. Meteorological fingerprints are not stored; similarity_score is an impact proxy.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "region": {
+          "type": "string",
+          "enum": [
+            "Northeast",
+            "Southeast",
+            "Amazon",
+            "South",
+            "CenterWest"
+          ]
+        },
+        "hazard_type": {
+          "type": "string",
+          "enum": [
+            "flood",
+            "drought",
+            "wildfire",
+            "gale",
+            "storm"
+          ]
+        },
+        "anomaly_fingerprint": {
+          "type": "object",
+          "description": "Signal values retained as query context; they do not establish meteorological similarity.",
+          "examples_of_values": [
+            {
+              "PRECT_mm_day": 21.3
+            },
+            {
+              "TREFHT_max_K": 307.5,
+              "PRECT_mm_day": 0.4
+            },
+            {
+              "wind_speed_ms": 16.2
+            },
+            {
+              "PRECT_sigma": -2.1
+            },
+            {
+              "TREFHT_max_sigma": 2.4,
+              "PRECT_sigma": -1.2
+            }
+          ]
+        },
+        "top_n": {
+          "type": "integer",
+          "description": "Number of analog events to return. Defaults to 2.",
+          "default": 2,
+          "minimum": 1,
+          "maximum": 5
+        }
+      },
+      "required": [
+        "region",
+        "hazard_type",
+        "anomaly_fingerprint"
+      ]
+    },
+    "returns": {
+      "type": "object",
+      "properties": {
+        "analogs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "year": {
+                "type": "integer"
+              },
+              "month": {
+                "type": "integer"
+              },
+              "severity": {
+                "type": "string",
+                "enum": [
+                  "Low",
+                  "Medium",
+                  "High"
+                ]
+              },
+              "deaths": {
+                "type": "integer"
+              },
+              "economic_loss_usd": {
+                "type": "number"
+              },
+              "affected_population": {
+                "type": "integer"
+              },
+              "description": {
+                "type": "string"
+              },
+              "similarity_score": {
+                "type": "number",
+                "description": "Impact-based ranking proxy, not climate similarity or calibrated probability."
+              }
+            }
+          }
+        }
+      }
+    },
+    "execution": "local Python CLI; this schema is documentation, not automatic tool registration",
+    "script": "scripts/find_analog_events.py",
+    "cli_mapping": {
+      "region": "--region",
+      "hazard_type": "--hazard",
+      "anomaly_fingerprint": "--anomaly",
+      "top_n": "--top_n"
+    }
+  },
+  {
+    "name": "generate_hazard_report",
+    "description": "Render the original illustrated regional report and provenance sidecars from supplied signals, full statuses, input metadata and evidence. It is not the industry L4 template.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "forecast_path": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1
+            }
+          ],
+          "description": "Admitted local forecast file path(s); CLI --forecast accepts one or more files."
+        },
+        "forecast_start": {
+          "type": "string",
+          "description": "Requested assessment start date (YYYY-MM-DD); preserve actual per-file initialization in input_manifest."
+        },
+        "signals": {
+          "type": "array",
+          "description": "Full signals list from detect_hazard_signals output.",
+          "items": {
+            "type": "object",
+            "properties": {
+              "hazard": {
+                "type": "string"
+              },
+              "region": {
+                "type": "string"
+              },
+              "risk_level": {
+                "type": "string"
+              },
+              "peak_week": {
+                "type": "integer"
+              },
+              "anomaly_values": {
+                "type": "object"
+              },
+              "detection_mode": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "history_results": {
+          "type": "array",
+          "description": "List of results from query_disaster_history, one entry per (region, hazard) pair.",
+          "items": {
+            "type": "object",
+            "properties": {
+              "region": {
+                "type": "string"
+              },
+              "hazard_type": {
+                "type": "string"
+              },
+              "data": {
+                "type": "object",
+                "description": "Full return value from query_disaster_history."
+              }
+            }
+          }
+        },
+        "analog_results": {
+          "type": "array",
+          "description": "Optional. List of results from find_analog_events, one entry per (region, hazard) pair queried.",
+          "items": {
+            "type": "object",
+            "properties": {
+              "region": {
+                "type": "string"
+              },
+              "hazard_type": {
+                "type": "string"
+              },
+              "data": {
+                "type": "object",
+                "description": "Full return value from find_analog_events."
+              }
+            }
+          }
+        },
+        "output_path": {
+          "type": "string",
+          "description": "Local output PDF; explicitly use the run reports/ directory. Without --output the script uses a temporary-directory path."
+        },
+        "report_language": {
+          "type": "string",
+          "enum": [
+            "en"
+          ],
+          "description": "Reports are written in English.",
+          "default": "en"
+        },
+        "layout": {
+          "type": "string",
+          "enum": [
+            "brief",
+            "detailed"
+          ],
+          "default": "brief",
+          "description": "Illustrated report; detailed is a compatibility alias. Nominal six-page body can flow to more pages."
+        },
+        "assessment_results": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          },
+          "description": "Full detector assessment_results; preserve non-triggered and missing-data statuses."
+        },
+        "input_manifest": {
+          "type": "object",
+          "description": "Full detector input_manifest."
+        },
+        "generate_images": {
+          "type": "boolean",
+          "default": true,
+          "description": "Generate conceptual Images API artwork; false means no new calls and valid cached artwork may be reused. Missing artwork is partial."
+        }
+      },
+      "required": [
+        "forecast_path",
+        "forecast_start",
+        "signals",
+        "history_results"
+      ]
+    },
+    "returns": {
+      "type": "object",
+      "properties": {
+        "report_path": {
+          "type": "string",
+          "description": "Absolute file path to the generated PDF report."
+        },
+        "report_summary": {
+          "type": "string",
+          "description": "One-paragraph plain-text summary of the report findings, suitable for logging or notification."
+        }
+      }
+    },
+    "execution": "local Python CLI; this schema is documentation, not automatic tool registration",
+    "script": "scripts/generate_hazard_report.py",
+    "cli_mapping": {
+      "forecast_path": "--forecast",
+      "forecast_start": "--start",
+      "signals": "--signals JSON_FILE (full detector object)",
+      "history_results": "--history JSON_FILE",
+      "analog_results": "--analogs JSON_FILE",
+      "output_path": "--output",
+      "report_language": "--lang",
+      "layout": "--layout",
+      "assessment_results": "inside --signals JSON_FILE",
+      "input_manifest": "inside --signals JSON_FILE",
+      "generate_images": "omit --no-images for true; include for false"
+    }
+  }
+]

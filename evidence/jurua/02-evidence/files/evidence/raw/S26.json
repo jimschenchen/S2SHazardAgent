@@ -1,0 +1,35 @@
+{
+  "retrievals": [
+    {
+      "at": "2026-12-02T10:13:59.871Z",
+      "r": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"provider\": \"gfs\", \"cutoff_utc\": \"2021-02-17T05:00:00+00:00\", \"products\": [{\"product_id\": \"gfs:2021021700:pgrb2:f036\", \"title\": \"NCEP GFS 0.25 degree forecast, +36 h\", \"source_url\": \"https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20210217/00/gfs.t00z.pgrb2.0p25.f036\", \"source_documentation\": \"https://www.nco.ncep.noaa.gov/pmb/products/gfs/\", \"initialized_at\": \"2021-02-17T00:00:00Z\", \"format\": \"GRIB2\", \"file_size\": 341683994, \"archive_last_modified\": \"2024-04-15T19:54:31Z\", \"product\": \"pgrb2\", \"lead_hours\": 36, \"valid_at\": \"2021-02-18T12:00:00Z\", \"catalogue\": \"NOAA Open Data\", \"provider\": \"gfs\", \"cutoff_eligibility\": \"unverified\"}], \"result_type\": \"catalog_metadata\"}"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "at": "2026-12-02T10:14:12.237Z",
+      "args": {
+        "provider": "gfs",
+        "init": "2021-02-17T00:00:00Z",
+        "lead": 36,
+        "product": "pgrb2",
+        "product_id": "gfs:2021021700:pgrb2:f036"
+      },
+      "r": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"provider\": \"gfs\", \"cutoff_utc\": \"2021-02-17T05:00:00+00:00\", \"products\": [{\"product_id\": \"gfs:2021021700:pgrb2:f036\", \"title\": \"NCEP GFS 0.25 degree forecast, +36 h\", \"source_url\": \"https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20210217/00/gfs.t00z.pgrb2.0p25.f036\", \"source_documentation\": \"https://www.nco.ncep.noaa.gov/pmb/products/gfs/\", \"initialized_at\": \"2021-02-17T00:00:00Z\", \"format\": \"GRIB2\", \"file_size\": 341683994, \"archive_last_modified\": \"2024-04-15T19:54:31Z\", \"product\": \"pgrb2\", \"lead_hours\": 36, \"valid_at\": \"2021-02-18T12:00:00Z\", \"catalogue\": \"NOAA Open Data\", \"provider\": \"gfs\", \"cutoff_eligibility\": \"unverified\"}], \"result_type\": \"catalog_metadata\"}"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

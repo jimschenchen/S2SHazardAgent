@@ -1,0 +1,55 @@
+{
+  "retrievals": [
+    {
+      "at": "2026-12-02T10:15:19.047Z",
+      "r": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The search did not return a standalone INMET or SIPAM forecast for Cruzeiro do Sul dated 16 or 17 February 2021. It returned four relevant sources covering rainfall estimates, forecasts, and river levels.\n\n1. **Diário Oficial do Estado do Acre** · **16 February 2021** · PDF page 2, preamble to Decree No. 8,029. The decree records estimated rainfall of **75–100 mm** in parts of the Juruá basin, including Cruzeiro do Sul, in the 24 hours ending at 12:00 GMT on 16 February. [Official gazette PDF](https://agencia.ac.gov.br/wp-content/uploads/2021/02/DO16135248803656-1.pdf#page=2)\n2. **Diário Oficial do Estado do Acre** · PDF page 1, preamble to the public calamity decree. The decree cites a NOAA/NCEP-GFS forecast of up to **100 mm** in western Acre for **16–22 February 2021** and a SIPAM outlook for above-normal rainfall across Acre from February through April. [Official gazette PDF](https://agencia.ac.gov.br/wp-content/uploads/2021/02/DO16140183667617.pdf#page=1)\n3. **O Alto Acre** · **18 February 2021** · Opening paragraphs. The article reports an INMET yellow alert covering Cruzeiro do Sul and Tarauacá from 11 a.m. Acre time on 18 February, with forecast rainfall of **20–30 mm per hour or up to 50 mm per day**. [O Alto Acre article](https://oaltoacre.com/instituto-nacional-de-meteorologia-emite-alerta-amarelo-de-chuvas-intensas-para-cinco-cidades-do-acre/)\n4. **Sustainability (MDPI)** · Search excerpt beginning “In the city of Cruzeiro do Sul.” The study reports that the Juruá River reached **13.84 m on 15 February** and **14.31 m on 19 February 2021** in Cruzeiro do Sul. [Flood risk mapping study](https://www.mdpi.com/2071-1050/16/7/2999)\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"Acre Cruzeiro do Sul Juruá chuva previsão 16 fevereiro 2021 17 fevereiro INMET SIPAM rio Juruá Defesa Civil\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "at": "2026-12-02T10:17:28.909Z",
+      "query": "Acre enchentes 16 fevereiro 2021 Cruzeiro do Sul nível Juruá site:agencia.ac.gov.br OR site:g1.globo.com",
+      "r": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The municipal Civil Defense bulletin lists the Juruá River in Cruzeiro do Sul at **14.02 m at 06:00, 14.04 m at 12:00, and 14.08 m at 18:00 on 16 February 2021**, above its 13.00 m overflow threshold. The same bulletin gives a different time for the 14.08 m reading on page 5. No G1 result appeared in the live search.\n\n1. **Coordenadoria Municipal de Defesa Civil, Cruzeiro do Sul** — The visible measurement date is **16 February 2021**. Page 2, “Nível do Rio Juruá,” lists the three readings above. Page 5, “Movimentação das Famílias Retiradas,” lists 14.08 m at 16:00 on the same date. [Bulletin, page 2](https://agencia.ac.gov.br/wp-content/uploads/2021/02/Boletim-da-Sala-de-Situac%CC%A7a%CC%83o-006.pdf#page=2) · [Bulletin, page 5](https://agencia.ac.gov.br/wp-content/uploads/2021/02/Boletim-da-Sala-de-Situac%CC%A7a%CC%83o-006.pdf#page=5)\n2. **Diário Oficial do Estado do Acre** — **16 February 2021**. Decree No. 8,029, page 1, declares a state of emergency in flood-affected areas of Cruzeiro do Sul and nine other municipalities. [Official gazette, issue 12,982, page 1](https://agencia.ac.gov.br/wp-content/uploads/2021/02/DO16135248803656-1.pdf#page=1)\n3. **Diário Oficial do Estado do Acre** — **22 February 2021**. Decree No. 8,084, page 1, Article 1, declares a state of public calamity in the affected areas. The preamble names Cruzeiro do Sul among three municipalities where flooding had reached historic levels. [Official gazette, issue 12,986-A, page 1](https://agencia.ac.gov.br/wp-content/uploads/2021/02/DO16140183667617.pdf#page=1)\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"Acre enchentes 16 fevereiro 2021 Cruzeiro do Sul nível Juruá site:agencia.ac.gov.br OR site:g1.globo.com\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "at": "2026-12-02T10:20:59.961Z",
+      "query": "Acre fevereiro 2021 chuvas Cruzeiro do Sul 16 fevereiro mm CEMADEN INMET chuva acumulada 2021",
+      "r": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The closest match is Acre’s official estimate of **75–100 mm of rain in the Juruá basin region that includes Cruzeiro do Sul**, for the 24 hours ending at 12:00 GMT on 16 February 2021. The live results did not include a CEMADEN or INMET station reading for Cruzeiro do Sul for that period. [Diário Oficial do Estado do Acre, p. 2](https://agencia.ac.gov.br/wp-content/uploads/2021/02/DO16135248803656-1.pdf#page=2)\n\n| Publisher | Visible date | Passage and locator | Exact URL |\n|---|---|---|---|\n| Diário Oficial do Estado do Acre | 16 February 2021 | Page 2, decree preamble. The 24-hour estimate lists 75–100 mm for the part of the Juruá basin that includes Cruzeiro do Sul, Porto Walter, and neighboring municipalities. | [Official gazette, p. 2](https://agencia.ac.gov.br/wp-content/uploads/2021/02/DO16135248803656-1.pdf#page=2) |\n| Secretaria de Estado de Meio Ambiente do Acre | 16 February 2021, date of the estimate | Page 2, paragraph introducing Figure 4. The technical note gives the estimate window as 12:00 GMT on 15 February to 12:00 GMT on 16 February and identifies areas of concern in Acre’s main river basins. | [Technical note, p. 2](https://sema.ac.gov.br/wp-content/uploads/2021/02/NOTA_TECNICA_03_20210216_SITUA%C3%87%C3%83O-DE-INUNDA%C3%87%C3%95ES-NO-ESTADO-DO-ACRE-EM-FEVEREIRO-DE-2021.pdf#page=2) |\n| Diário Oficial do Estado do Acre | Publication date not visible in the result | Page 1, decree preamble. It repeats the 75–100 mm estimate for the Juruá basin region and gives a separate forecast of up to 100 mm for western Acre from 16 to 22 February. | [Official gazette, p. 1](https://agencia.ac.gov.br/wp-content/uploads/2021/02/DO16140183667617.pdf#page=1) |\n| Instituto Nacional de Meteorologia (INMET) | March 2021 issue | Page 5, February climate analysis. The bulletin reports monthly rainfall above 200 mm in Brazil’s North Region. The visible passage gives no daily figure for Cruzeiro do Sul. | [INMET bulletin, p. 5](https://portal.inmet.gov.br/uploads/boletinsAgroclimatologicos/BoletimAgro_2021-03.pdf#page=5) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"Acre fevereiro 2021 chuvas Cruzeiro do Sul 16 fevereiro mm CEMADEN INMET chuva acumulada 2021\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "at": "2026-12-02T10:23:52.474Z",
+      "url": "https://agencia.ac.gov.br/wp-content/uploads/2021/02/DO16140183667617.pdf",
+      "r": {
+        "content": [
+          {
+            "type": "text",
+            "text": "**Diário Oficial do Estado do Acre, issue nº 12.986-A**  \n**Publisher:** Governo do Estado do Acre  \n**Visible date:** 22 February 2021 (front-page masthead)\n\nDecree nº 8.084 declares a state of public calamity in flood-affected areas of ten municipalities. Article 1 reads, “Fica declarado Estado de Calamidade Pública nas áreas afetadas pelas inundações” (PDF page 1, lines 93–96). [Official gazette PDF](https://agencia.ac.gov.br/wp-content/uploads/2021/02/DO16140183667617.pdf)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://agencia.ac.gov.br/wp-content/uploads/2021/02/DO16140183667617.pdf\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

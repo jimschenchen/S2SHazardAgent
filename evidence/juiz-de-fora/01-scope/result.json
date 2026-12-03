@@ -1,0 +1,10 @@
+{
+  "files": [
+    "scope.json",
+    "evidence/discovery-plan.json"
+  ],
+  "limitations": [],
+  "schema_version": 1,
+  "stage": "scope",
+  "status": "complete"
+}

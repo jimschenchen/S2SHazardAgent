@@ -1,0 +1,13 @@
+{
+  "url": "https://www.cooxupe.com.br/wp-content/uploads/2021/09/Folha-Rural_ed510-AGOSTO-2021_compressed.pdf#page=25",
+  "retrieved_at": "2026-12-02T10:29:36.376Z",
+  "response": {
+    "content": [
+      {
+        "type": "text",
+        "text": "**Cooxupé — *Folha Rural*, August 2021, issue 512.** [Open the PDF at page 25](https://www.cooxupe.com.br/wp-content/uploads/2021/09/Folha-Rural_ed510-AGOSTO-2021_compressed.pdf#page=25)\n\nIn “Julho seco e com temperaturas abaixo de zero,” Éder Ribeiro dos Santos writes, “Em todos os municípios analisados, a temperatura ficou muito abaixo da média histórica e, em vários deles, os termômetros registraram temperaturas abaixo de zero.” (Page 25, live text lines 1731–1732.)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://www.cooxupe.com.br/wp-content/uploads/2021/09/Folha-Rural_ed510-AGOSTO-2021_compressed.pdf#page=25\"}, {\"type\": \"other\"}, {\"type\": \"other\"}, {\"type\": \"other\"}]"
+      }
+    ],
+    "isError": false
+  }
+}

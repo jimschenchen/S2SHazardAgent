@@ -1,0 +1,14 @@
+{
+  "query": "site:gov.br PRF condições rodovias Minas Gerais interdições chuva São Paulo DER condições rodovias coop agosto 2026 26 Guaxupé",
+  "retrieved_at": "2026-12-02T10:38:04.844Z",
+  "response": {
+    "content": [
+      {
+        "type": "text",
+        "text": "The live search returned no PRF or DER notice about rain-related road closures near Guaxupé on 26 August 2026. These were the closest results.\n\n| Publisher | Visible date | Passage and locator | Source |\n|---|---|---|---|\n| DER-MG | No date shown | **Dúvidas frequentes, item 1** — “Em períodos chuvosos essas atualizações são diariamente.” The page describes a map with incident types, estimated reopening times, and detours. | [Consultar sobre as condições das rodovias](https://www.der.mg.gov.br/servicos/13-servicos/1310-consultar-sobre-as-condicoes-das-rodovias-sob-responsabilidade-do-deer-mg) |\n| DER-SP | No calendar date shown | **PDF page 41, “6- INTERDIÇÕES”** — The service guide shows the closures page and its “Exibir todas as restrições” button. | [Carta de Serviços do DER](https://www.der.sp.gov.br/WebSite/arquivos/Institucional/CARTA_DE_SERVICOS_DO_DER_v_I.pdf#page=41) |\n| Polícia Rodoviária Federal (PRF) | 6 March 2026, date of the cited ordinance | **Portaria DIOP/PRF nº 26** — The ordinance covers holiday restrictions on oversized or overweight vehicles on federal highways. The page lists specific stretches of BR-116, BR-459, and BR-488 in São Paulo for Operação Nossa Senhora Aparecida. | [Restrição de Tráfego 2026](https://www.gov.br/prf/pt-br/seguranca-viaria/restricao-de-trafego/restricao-de-trafego-2026) |\n| DNIT | August 2026, map edition | **PDF page 1** — The Minas Gerais map identifies federal highways and color-codes maintenance segments. | [Mapa de Manutenção Rodoviária — Minas Gerais](https://www.gov.br/dnit/pt-br/rodovias/mapa-de-gerenciamento/mapas-de-manutencao-agosto-2026/147-mapa_mg.pdf#page=1) |\n| DNIT | August 2026, map edition | **PDF page 1** — The São Paulo map shows federal highways, segments under maintenance, and concession areas. | [Mapa de Manutenção Rodoviária — São Paulo](https://www.gov.br/dnit/pt-br/rodovias/mapa-de-gerenciamento/mapas-de-manutencao-agosto-2026/279-mapa_sp.pdf#page=1) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"site:gov.br PRF condições rodovias Minas Gerais interdições chuva São Paulo DER condições rodovias coop agosto 2026 26 Guaxupé\"}]"
+      }
+    ],
+    "isError": false
+  },
+  "request_started_at": "2026-12-02T10:14:05.434Z"
+}

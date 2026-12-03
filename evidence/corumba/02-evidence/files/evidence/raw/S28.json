@@ -1,0 +1,30 @@
+{
+  "capture": {
+    "retrieved_at": "2026-12-02T10:32:32.709Z",
+    "url": "https://correiodoestado.com.br/cidades/serra-do-amolar-passo-do-lontra-e-porto-esperanca-sao-as-areas-mais-a/377816/",
+    "response": {
+      "content": [
+        {
+          "type": "text",
+          "text": "**Correio do Estado** · Brenda Machado · 4 October 2020, 09:08 (line 44)\n\nThe article reports that the Pantanal had recorded 16,570 fire hotspots since June, citing Brazil’s National Institute for Space Research (INPE). It identifies Serra do Amolar, Passo do Lontra, and Porto Esperança in Corumbá as the areas in critical condition (lines 53–54).\n\n[Exact article URL after redirect](https://correiodoestado.com.br/cidades/2020/10/04/serra-do-amolar-passo-do-lontra-e-porto-esperanca-sao-as-areas-mais-afetadas-pelo-fogo-no-pantanal.html) · [Requested URL](https://correiodoestado.com.br/cidades/serra-do-amolar-passo-do-lontra-e-porto-esperanca-sao-as-areas-mais-a/377816/)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://correiodoestado.com.br/cidades/serra-do-amolar-passo-do-lontra-e-porto-esperanca-sao-as-areas-mais-a/377816/\"}]"
+        }
+      ],
+      "isError": false
+    }
+  },
+  "related": [
+    {
+      "retrieved_at": "2026-12-02T10:21:26.696Z",
+      "query": "2020 Corumbá incêndio Pantanal antes:2021-01-14 Serra do Amolar Passo do Lontra Porto da Manga Estrada Parque queimadas setembro outubro rppn",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "1. **Marinha do Brasil — 16 October 2020.** The operation update lists areas where crews were monitoring controlled fire hotspots. Excerpt: “Serra do Amolar, Rabicho, Estrada Parque até o Porto da Manga e no Passo do Lontra”. [Operação Pantanal](https://www.marinha.mil.br/noticias/operacao-pantanal-equipes-atuam-no-monitoramento-de-focos-controlados)\n2. **Correio do Estado — 4 October 2020.** The article identifies the areas in critical condition near Corumbá: “na Serra do Amolar, Passo do Lontra e Porto Esperança, distritos do município de Corumbá.” [Pantanal de Corumbá é a área mais afetada pelo fogo](https://correiodoestado.com.br/cidades/serra-do-amolar-passo-do-lontra-e-porto-esperanca-sao-as-areas-mais-a/377816/)\n3. **Diário Corumbaense — 26 September 2020.** The article reports that firefighters brought a large fire under control “na RPPN (Reserva Particular do Patrimônio Natural) Eliezer Batista (Novos Dourados)” in the Serra do Amolar. [Força-tarefa combate incêndio em reserva natural na Serra do Amolar](https://diarionline.com.br/?id=120025&s=noticia)\n4. **Diário Corumbaense — publication date unavailable in the live result.** On page 4, the newspaper reports that Corumbá recorded 212 hotspots in 48 hours and that “nesses primeiros oito dias de outubro, já foram contabilizados 739 focos.” [Diário Corumbaense, page 4](https://diarionline.com.br/static/edicoes/diariocorumbaense-2628.pdf#page=4)\n5. **Folha de S.Paulo — 6 October 2020.** The article describes the response in the Serra do Amolar: “Nos últimos dias, Rabelo, um coronel aposentado da PM Ambiental de Mato Grosso do Sul, está na Serra do Amolar coordenando esforços contra o fogo.” [Incontrolável, fogo já consumiu 26,5% do Pantanal, mostram satélites](https://www1.folha.uol.com.br/ambiente/2020/10/incontrolavel-fogo-ja-consumiu-265-do-pantanal-mostram-satelites.shtml)\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"2020 Corumbá incêndio Pantanal antes:2021-01-14 Serra do Amolar Passo do Lontra Porto da Manga Estrada Parque queimadas setembro outubro rppn\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

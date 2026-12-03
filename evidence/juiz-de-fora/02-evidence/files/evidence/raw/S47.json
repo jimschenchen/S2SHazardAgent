@@ -1,0 +1,28 @@
+{
+  "captures": [
+    {
+      "retrieved": "2026-12-02T10:32:09.027Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "**Notícias Agrícolas**, citing INMET. Published February 24, 2026 at 16:26 and updated at 17:48 (line 3). [Article at the exact requested URL](https://www.noticiasagricolas.com.br/noticias/clima/416006-inmet-minas-gerais-registra-fevereiro-com-chuva-acima-da-media-e-instabilidade-segue-nos-proximos-dias.amp.html)\n\nThe article reports that Juiz de Fora had recorded 579.3 mm of rain by the morning of February 24, 240% above its February average of 170.3 mm (line 7). The forecast called for rain in Minas Gerais through at least February 28 (line 19, “Previsão para os próximos dias”).\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://www.noticiasagricolas.com.br/noticias/clima/416006-inmet-minas-gerais-registra-fevereiro-com-chuva-acima-da-media-e-instabilidade-segue-nos-proximos-dias.amp.html\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "retrieved": "2026-12-02T10:28:27.317Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live search found INMET’s report with **579,3 mm** and a separate INMET bulletin with **595,4 mm**. The bulletin’s filename indicates 26 February 2026, but the search result showed no publication time to verify the 17:00 cutoff.\n\n| Publisher | Visible date | Passage and locator | Source |\n|---|---|---|---|\n| Instituto Nacional de Meteorologia (INMET) | The passage refers to the morning of 24 February 2026. No exact publication date was visible. | The paragraph beginning “O principal destaque é Juiz de Fora” reports **229,9 mm** from 22 to 24 February and **579,3 mm** for the month through the morning of the 24th, against a February average of **170,3 mm**. | [INMET article](https://portal.inmet.gov.br/noticias/fevereiro-de-2026-com-chuva-acima-da-m%C3%A9dia-em-minas-gerais) |\n| INMET, 5º Distrito de Meteorologia, hosted by Agência Minas | 26 February 2026 in the filename. No publication time was visible. | Page 4, Juiz de Fora row. The conventional station recorded **595,4 mm** through 24 February, against a climatological average of **170,3 mm**. | [INMET bulletin, page 4](https://agenciaminas.mg.gov.br/ckeditor_assets/attachments/23950/previsao_5dis_20260226.pdf#page=4) |\n| Agência Brasil | 25 February 2026 at 10:43 | The paragraph beginning “O principal destaque é Juiz de Fora” gives **229,9 mm** from 22 to 24 February and **579,3 mm** through Tuesday morning, **240% above** the February average. | [Agência Brasil article](https://agenciabrasil.ebc.com.br/geral/noticia/2026-02/meteorologia-preve-risco-de-mais-chuvas-para-minas-gerais) |\n| Notícias Agrícolas | 24 February 2026 at 16:26, updated at 17:48 | The paragraph beginning “O principal destaque é Juiz de Fora” gives **229,9 mm** from 22 to 24 February and **579,3 mm** through the morning of the 24th, compared with **170,3 mm** for a typical February. | [Notícias Agrícolas article](https://www.noticiasagricolas.com.br/noticias/clima/416006-inmet-minas-gerais-registra-fevereiro-com-chuva-acima-da-media-e-instabilidade-segue-nos-proximos-dias.amp.html) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"Juiz de Fora 579,3 170,3 fevereiro chuva INMET 24 25 26 fevereiro 2026 229,9 595,4 publicado antes de 26 fevereiro 17h\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

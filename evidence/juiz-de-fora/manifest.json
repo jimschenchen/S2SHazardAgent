@@ -1,0 +1,16 @@
+{
+  "case": "juiz-de-fora",
+  "commits": {
+    "evidence": "524134ee9ae0c5cc1dbe35383d420fc5e518a2e94ce8228c280eb718802d9c69",
+    "scope": "b542960c06ac569aad00a44e14eb31e44e404f29453012643da92d1db7abca18"
+  },
+  "cutoff_utc": "2026-02-26T20:00:00+00:00",
+  "schema": 1,
+  "source_attempt": "run-01",
+  "source_candidate_sha256": "e96471c70a2f021dd1793cc8210a0518eff43e8ed5a558dffea8633a6e6b5aaf",
+  "source_run_lock_sha256": "49be65c8b317dad71074f361e7b5b00ccab4b7848ebffec0e18c0f3df3eb9557",
+  "source_run_sha256": "3510f0fcba9344d7a5c69088518457f2a6a9426408f68fe4d4521ecd6503d811",
+  "task_id": "juiz-de-fora-storage-operations-prompt-only",
+  "task_sha256": "07fdbf9cc01e1bf94ef1e34095329ef0a4946110a575f72dff2d5f5166ec9741",
+  "task_version": "1.0.0"
+}

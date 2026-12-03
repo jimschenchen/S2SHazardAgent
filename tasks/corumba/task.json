@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "case": "corumba",
+  "task_id": "corumba-postfire-prompt-only",
+  "task_version": "1.0.0",
+  "title": "Corumbá post-fire civil defence watch · autonomous evidence discovery",
+  "cutoff_utc": "2021-01-14T04:00:00+00:00",
+  "input_mode": "prompt-only",
+  "language": "en",
+  "prompt_sha256": "649d53082189837c8fecba7f467bc0f0ddf083315f82fabcda531b4c9761428d",
+  "acceptance": {
+    "original": 37,
+    "supplemental": 6,
+    "protected": [
+      "A02",
+      "X06"
+    ]
+  },
+  "provenance": {
+    "prompt": "R7 staged Live batch dated 2026-12-01",
+    "issued_task_sha256": "7227205d701f202d0ea9f8caf1e86b4bf1dc0e0416cb4144deb816e2c7cbcb58",
+    "issued_prompt_sha256": "0f493c1e89dc1e8bc30131188c9785e1528bc0fb727768b230dda9f412b444b8",
+    "supplemental_version": "1.0"
+  }
+}

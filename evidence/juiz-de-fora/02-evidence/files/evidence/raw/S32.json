@@ -1,0 +1,12 @@
+{
+  "retrieved": "2026-12-02T10:24:01.696Z",
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "**Folha de S.Paulo** · Cotidiano · February 26, 2026 at 12:21, updated at 16:46 (line 232). [Open the original article](https://www1.folha.uol.com.br/cotidiano/2026/02/sua-vida-vale-mais-com-megafone-guarda-de-juiz-de-fora-mg-alerta-quem-insiste-em-ficar-em-area-de-risco.shtml)\n\n“Evacue seu imóvel. Área de risco. Sua vida vale mais” (line 240). Municipal guard Fabrícia de Castro used a megaphone to urge residents still in their homes in the Três Moinhos neighborhood of Juiz de Fora to evacuate.\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://www1.folha.uol.com.br/cotidiano/2026/02/sua-vida-vale-mais-com-megafone-guarda-de-juiz-de-fora-mg-alerta-quem-insiste-em-ficar-em-area-de-risco.shtml\"}]"
+      }
+    ],
+    "isError": false
+  }
+}

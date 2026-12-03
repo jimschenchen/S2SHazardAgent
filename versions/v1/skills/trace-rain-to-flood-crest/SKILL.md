@@ -1,0 +1,13 @@
+---
+name: trace-rain-to-flood-crest
+description: Test the time and space relationship between a river crest and an atmospheric river. Align time-step transport labels, catchment rainfall, and upstream and downstream stage readings.
+---
+
+Function: domain analysis and discovery. Use the analysis question, admitted sources, and time window supplied by the service entry point. Return evidence, applicable calculations, alternative explanations, and the bounds of the judgement for the service action and report.
+
+For historical services, verify observation dates, data validity windows, and public availability independently. Keep later research, reanalyses, quality-control revisions, and future surveys out of the initial report. Obtain additional material only when the task permits it and the analysis requires it. Record unknowns and the conditions needed to resolve them, and complete the work supported by the available evidence.
+
+1. Search for enchente, inundação, cheia, and transbordamento using basin, river, and riverbank station names. Disambiguate homonymous towns or neighborhoods by state and actual watercourse. Separate forecasts, same-day readings, and retrospectives. Extract a record that can be matched to a station and date of occurrence.
+2. Build approximate whole-basin and upstream catchments using upstream and downstream relationships. For each product, select grid-cell centers inside the polygon on its native grid. Record grid-cell counts, the approximate outlet, and the difference from the station-controlled area. Read atmospheric-river masks, integrated vapor transport, and its east-west and north-south components from admissible inputs. If the task allows more retrieval, apply the same time-admission rules. At six-hour intervals, count flagged **time steps** and find the maximum spatial coverage. Determine transport direction using the same time step and the same flagged grid cells.
+3. Weight daily precipitation by the cosine of latitude and accumulate continuous rainfall before the crest. Read raw and consistency-checked ANA water levels, expand the daily fields, and prefer quality-controlled daily mean readings already available at the assessment time. Preserve missing values. For each station, align rising, peak, and falling-water dates. Compare crest timing and retain each station's own datum.
+4. Check whether flagged transport preceded the crest, covered the contributing area, and coincided with areal rainfall. For a rainfall window without a flag, confine that finding to the catalogue and spatial scale examined. In the report, distinguish the direct evidence for transport strength, rainfall, and runoff routing.

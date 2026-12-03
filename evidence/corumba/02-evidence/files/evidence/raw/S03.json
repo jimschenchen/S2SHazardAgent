@@ -1,0 +1,42 @@
+{
+  "capture": {
+    "retrieved_at": "2026-12-02T10:20:20.670Z",
+    "url": "https://www.capitaldopantanal.com.br/geral/2021/01/14/risco-de-tempestades-continua-alto-em-mato-grosso-do-sul",
+    "response": {
+      "content": [
+        {
+          "type": "text",
+          "text": "The live web tool could not open the [requested URL](https://www.capitaldopantanal.com.br/geral/2021/01/14/risco-de-tempestades-continua-alto-em-mato-grosso-do-sul). The source did not appear in the tool output, so I could not verify its publisher or publication date or provide a passage.\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://www.capitaldopantanal.com.br/geral/2021/01/14/risco-de-tempestades-continua-alto-em-mato-grosso-do-sul\"}]"
+        }
+      ],
+      "isError": false
+    }
+  },
+  "related": [
+    {
+      "retrieved_at": "2026-12-02T10:13:56.285Z",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live search did not return a CEMTEC/MS bulletin for 14–17 January 2021. Three results directly covered the Corumbá storm or the forecast for that period.\n\n| Publisher | Date shown in the live result | Passage and locator |\n|---|---|---|\n| Climatempo | 13 Jan 2021, 05:26. Updated at 21:09. | In the paragraph on statewide instability, “O risco de temporais é alto pelo menos até o domingo, 17 de janeiro.” The publication date and image caption say 2021, while the opening paragraph says 2020. [Tempestade em Corumbá (MS)](https://www.climatempo.com.br/noticia/2021/01/13/tempestade-em-corumba-ms-chuva-de-1-mes-em-3-horas-7330) |\n| Climatempo via Tempo Agora (UOL) | 13 Jan 2021 in the URL. | In the forecast paragraph for Thursday, 14 January, “a frente fria estará se afastando do litoral paulista.” The paragraph says low pressure would persist over Mato Grosso do Sul. [Risco de tempestades continua alto em Mato Grosso do Sul](https://tempoagora.uol.com.br/noticia/2021/01/13/risco-de-tempestades-continua-alto-em-mato-grosso-do-sul-7342) |\n| Capital do Pantanal | 14 Jan 2021 in the URL. | In the paragraph beginning “O acumulado de 24 horas,” the outlet reports 187.6 mm in Corumbá between approximately 15:20 local time on 12 January and 15:20 on 13 January. [Risco de tempestades continua alto em Mato Grosso do Sul](https://www.capitaldopantanal.com.br/geral/2021/01/14/risco-de-tempestades-continua-alto-em-mato-grosso-do-sul) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"13 janeiro 2021 previsão chuva Corumbá 14 janeiro CEMTEC MS Pantanal 14 17 janeiro 2021 frente fria\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "retrieved_at": "2026-12-02T10:31:17.147Z",
+      "query": "\"risco de tempestades continua alto em Mato Grosso do Sul\" \"13\" 2021 domingo 17 14 Corumbá Climatempo 7342",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live search found the requested Climatempo article and a matching article from Capital do Pantanal.\n\n- **Climatempo** — Published January 13, 2021 at 19:36 and updated that day at 21:13. Under “Risco de chuva forte em MS continua,” the forecast says, “O tempo vai continuar muito instável em Mato Grosso do Sul pelo menos até o próximo domingo.” [Climatempo article](https://www.climatempo.com.br/noticia/2021/01/13/risco-de-tempestades-continua-alto-em-mato-grosso-do-sul-7342)\n- **Capital do Pantanal** — Published January 14, 2021 at 07:52 and updated March 3, 2026 at 09:21. The opening paragraph reports that Corumbá’s 24-hour rainfall “já chegava a 187,6 mm,” above its January average of 155 mm. [Capital do Pantanal article](https://www.capitaldopantanal.com.br/geral/2021/01/14/risco-de-tempestades-continua-alto-em-mato-grosso-do-sul)\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"\\\"risco de tempestades continua alto em Mato Grosso do Sul\\\" \\\"13\\\" 2021 domingo 17 14 Corumbá Climatempo 7342\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

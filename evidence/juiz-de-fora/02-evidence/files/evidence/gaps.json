@@ -1,0 +1,54 @@
+{
+  "gaps": [
+    {
+      "id": "G01",
+      "question_id": "Q01",
+      "description": "A cutoff-vintage local station series with station ID/location, observation times and rainfall intervals was not recovered for the entire storm. Confirm each reported accumulation against the station and monthly normal period attributed by the publisher. Issued regional forecasts cannot resolve the location or timing of lightning, wind, visibility or rainfall at the unidentified site. The catalog records give verified historical model-file availability but no extracted Juiz de Fora series. A pre-cutoff republication supplies the 579.3 mm and 170.3 mm comparison operands, but the period behind the latter was not recovered. S02 and S03 are revised or late INMET sources, and the 26 February 5th District PDF could not be opened. Original CAP alerts and detailed SIMGE accumulation timestamps were not recovered."
+    },
+    {
+      "id": "G02",
+      "question_id": "Q02",
+      "description": "No cutoff-vintage gauge series with station ID, reach, datum, current stage, trend and station-specific thresholds was recovered for the relevant Paraibuna crossings or local drains. Verify river and drainage status and warning updates with the responsible authorities for the selected route and parcel before travel. The dated Cemaden–Cenad briefing about a slow recession did not open, and the 25 February 4 m figure does not supply the missing gauge metadata or 26 February reading. S10's exact UTC offset is not embedded in the captured bulletin; its bound uses the issuing agency's civil clock."
+    },
+    {
+      "id": "G03",
+      "question_id": "Q03",
+      "description": "The parcel, cut slopes, approach and exact overlap with landslide, runoff or debris paths are unknown. Site-specific assessment, inspection and clearance boundaries and validity from Civil Defense and the site safety authority remain unverified."
+    },
+    {
+      "id": "G04",
+      "question_id": "Q04",
+      "description": "Reported closures are historical corridor evidence. The gate, intended and alternate routes, current road/crossing clearances and effective times, restrictions, safe turnaround, suitable vehicles, available trained staff, communications and release authority are unknown. Confirm current conditions with each road authority before dispatch and separately verify safe entry. The direct municipal bulletin and the matching BR-267 authority notice were not recovered by the hosted search."
+    },
+    {
+      "id": "G05",
+      "question_id": "Q05",
+      "description": "The proposed service address, distributor confirmation, point of common coupling, feeder, individual outage and stable restoration status, permissible import, switching restrictions and time of next utility update remain unknown. A regional restoration statement cannot establish usable supply at the connection. Supplier confirmation and authorized on-site voltage, frequency, phase and protection checks are required. The 25 February original distributor statement and morning outage report predate issue, but supplied no customer denominator for restoration and no project-specific service. The 26 February nonpayment notice has no verified pre-cutoff edition clock. The 27 February update is post-cutoff."
+    },
+    {
+      "id": "G06",
+      "question_id": "Q06",
+      "description": "No participating site records provide usable capacity, state of charge and its basis, effective stored energy and reserve, derating/BMS limits, separate conversion efficiencies, critical and auxiliary load profiles on their actual AC/DC sides, or authority to set reserve or shed loads. Establish the signed reserve margin, no-charge runtime and recharge shortfall on one energy basis for the 4-hour issue-to-review and 24-hour issue-to-handover horizons when inputs arrive. Numeric site commitments and dispatch settings remain unsupported."
+    },
+    {
+      "id": "G07",
+      "question_id": "Q07",
+      "description": "No cutoff-vintage Juiz de Fora cloud/irradiance time series or site PV forecast and verified surplus were recovered. Availability of model objects alone supplies no solar energy value. Obtain site topology, metering, verified PV surplus after loads, utility import headroom and authorization, charge path/boundaries and efficiency, BMS acceptance and headroom, equipment and thermal limits, and actual contiguous charging windows."
+    },
+    {
+      "id": "G08",
+      "question_id": "Q08",
+      "description": "Connection class, serving distributor requirements and agreement applicability, single-line diagram, commissioned isolation/transfer, grid-forming and black-start capabilities as applicable, protection status, continuous and surge power versus coincident loads, authorized switching, and approved synchronization and reconnection criteria are unresolved. The current ANEEL landing page shows a revision after issue. The candidate v8 annex did not open, and the associated DOU PDF lookup timed out. The historical Module 3 revision applicable to the connection was not verified."
+    },
+    {
+      "id": "G09",
+      "question_id": "Q09",
+      "description": "The parcel, drainage path/crossing, slope influence area, approach, feeder, on-site weather/PV, equipment and critical-load profile lack common asset identifiers and timestamps. Join them against the same time interval before inferring joint exposure, impaired replenishment or a critical-load service loss."
+    },
+    {
+      "id": "G10",
+      "question_id": "Q10",
+      "description": "Issue and first review are scheduled for 17:00 and 21:00 BRT on 26 February, with handover at 17:00 BRT on 27 February. Actual site authority, staffing, vehicles, communications, inspection clearances, supplier releases and telemetry are unavailable. The standby, verification, charging and travel/entry decisions and their resumption criteria remain conditional on the named roles receiving these confirmations."
+    }
+  ]
+}

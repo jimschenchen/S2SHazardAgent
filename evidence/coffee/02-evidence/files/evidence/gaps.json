@@ -1,0 +1,54 @@
+{
+  "gaps": [
+    {
+      "id": "G01",
+      "question_id": "Q01",
+      "description": "The grower counts, survey sampling frame and weights, absolute regional volumes, coverage below region level, date/time of observation within each survey reference date, and verified site stage on 26 August remain unknown. Confirm survey comparability across rounds and the quantity still standing by municipality, with a stated population and date. Harvested share gives no inventory of outdoor or covered lots."
+    },
+    {
+      "id": "G02",
+      "question_id": "Q02",
+      "description": "No authenticated issue-time copy of the 26 August INMET coffee outlook and its map has been recovered. The retrieved page was revised in November, and verified same-day republications are after issue. GFS and AIFS catalog files were available by cutoff and valid at the checkpoints, with only metadata exposed. The earlier official INMET bulletins give broad Southeast weather context. Exact initialization of the bulletin forecast, local rainfall values and accumulation start/end and post-call subtotal for each operating area remain unverified."
+    },
+    {
+      "id": "G03",
+      "question_id": "Q03",
+      "description": "Historical public accounts have incomplete geographic and asset coverage. No matched series verifies findings for standing coffee, exposed drying, storage and farm-road impacts in all four operating areas. Ask each contact what actually occurred, when and at which asset before applying an analog."
+    },
+    {
+      "id": "G04",
+      "question_id": "Q04",
+      "description": "Field blocks, lot and crop quantities, maturity distribution, readiness of crews and machines, ground or route conditions and safe handling capacity are unknown. Get time-stamped local checks and confirm processing, safe cover and receiving space before bringing forward collection."
+    },
+    {
+      "id": "G05",
+      "question_id": "Q05",
+      "description": "Outdoor lot register, amount, form, moisture and measurement basis/time, quality, wetting duration, effective cover capacity and deployment time, dryer slots and acceptance are unknown. Inquire by site and obtain approval for handling of a wet or uncertain lot."
+    },
+    {
+      "id": "G06",
+      "question_id": "Q06",
+      "description": "Sheltered lots have no verified inspection, moisture or quality readings, covers or roof condition, drainage, segregation space or staff. Seek water ingress and condition checks plus a confirmed suitable destination if transfer is considered."
+    },
+    {
+      "id": "G07",
+      "question_id": "Q07",
+      "description": "Site and farm identities, current routes and last-mile access, available vehicles and crews, usable cover, dryer throughput and slots, receiving acceptance and authorizations are unverified. Public directories establish a route to enquiry only. Identify the responsible on-duty staff and obtain the applicable technical and operational approvals."
+    },
+    {
+      "id": "G08",
+      "question_id": "Q08",
+      "description": "Regional harvest shares do not reveal current standing tonnage, exposed lots, shelter condition or operational capacity. Verify the exact survey areas and local weather overlap, and reprioritize upon reports of imminent wetting, active ingress, unsafe access, insufficient protection or a closing receiving window."
+    },
+    {
+      "id": "G09",
+      "question_id": "Q09",
+      "description": "Duty rosters, alternate contacts, live replies, updated forecasts and local conditions at the first review are absent. Take timestamped replies, unanswered-call and fallback records, newer warnings or observations, lot readings, cover/drying/receiving status, staffing and route checks into the review."
+    },
+    {
+      "id": "G10",
+      "question_id": "Q10",
+      "description": "No linked and representative lot quality, receiving, shipping and production-revision records establish a 2026 regional supply or yield change. Separate throughput delays from crop loss. International price attribution needs a matched Arabica indicator, pre-event expectations, a dated supply revision and comparison with competing drivers. Historical co-movement alone cannot quantify an effect. The official 2026 May Conab release landing page is verified. It lists the bulletin and estimates table, but the search did not expose the original numeric PDF or table. Comparable historical baseline, revisions and crop-year outcome editions remain incomplete. The targeted search for paired official production expectations before the 2021 frost and comparable later Arabica output did not complete within the relay budget."
+    }
+  ]
+}

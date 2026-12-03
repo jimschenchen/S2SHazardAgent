@@ -1,0 +1,12 @@
+{
+  "retrieved": "2026-12-02T10:14:23.191Z",
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"provider\": \"cfsv2\", \"cutoff_utc\": \"2026-02-26T20:00:00+00:00\", \"products\": [{\"product_id\": \"cfsv2:2026022612:flxf:f024:m01\", \"title\": \"NOAA CFSv2 surface and radiative fluxes, +24 h\", \"source_url\": \"https://noaa-cfs-pds.s3.amazonaws.com/cfs.20260226/12/6hrly_grib_01/flxf2026022712.01.2026022612.grb2\", \"source_documentation\": \"https://www.nco.ncep.noaa.gov/pmb/products/cfs/\", \"initialized_at\": \"2026-02-26T12:00:00Z\", \"format\": \"GRIB2\", \"file_size\": 4054005, \"available_at\": \"2026-02-26T18:55:56Z\", \"availability_basis\": \"provider_object_last_modified\", \"product\": \"flxf\", \"lead_hours\": 24, \"valid_at\": \"2026-02-27T12:00:00Z\", \"member\": 1, \"catalogue\": \"NOAA Open Data\", \"provider\": \"cfsv2\", \"cutoff_eligibility\": \"eligible\"}], \"result_type\": \"catalog_metadata\"}"
+      }
+    ],
+    "isError": false
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "captures": [
+    {
+      "retrieved": "2026-12-02T10:21:29.743Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "**27/02/2026 – Previsão de Riscos Geo-Hidrológicos**\n\n**Publisher** — Centro Nacional de Monitoramento e Alertas de Desastres Naturais (Cemaden/MCTI)  \n**Published** — 26 February 2026 at 16:12 (line 218). The forecast covers 27 February 2026 (line 222).\n\n**Passage** — “Considera-se MUITO ALTA a possibilidade de permanência ou novas ocorrências de enxurradas, alagamentos em áreas de drenagem deficiente e inundações” (“Risco Hidrológico,” line 226). This assessment applies to the Juiz de Fora Intermediate Geographic Region in Minas Gerais.\n\n[Open the forecast on Gov.br](https://www.gov.br/cemaden/pt-br/assuntos/riscos-geo-hidrologicos/27-02-2026-previsao-de-riscos-geo-hidrologicos)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://www.gov.br/cemaden/pt-br/assuntos/riscos-geo-hidrologicos/27-02-2026-previsao-de-riscos-geo-hidrologicos\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "retrieved": "2026-12-02T10:28:43.977Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "**27/02/2026 – Previsão de Riscos Geo-Hidrológicos**  \n**Publisher** — Centro Nacional de Monitoramento e Alertas de Desastres Naturais (Cemaden/MCTI)  \n**Visible publication date** — 26 February 2026 at 16h12  \n**Passage directly below the title** — “Publicado em 26/02/2026 16h12”\n\nThe forecast covers 27 February 2026. The live search result leaves the time zone and `datePublished` metadata unverified. [Official Cemaden bulletin](https://www.gov.br/cemaden/pt-br/assuntos/riscos-geo-hidrologicos/27-02-2026-previsao-de-riscos-geo-hidrologicos)\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"site:gov.br/cemaden \\\"27-02-2026\\\" \\\"16h12\\\" previsão riscos geo hidrológicos Cemaden datePublished timezone Brasília\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "retrieved": "2026-12-02T10:15:09.513Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live search found four Cemaden forecasts for 26–27 February 2026 and a related briefing on flood risk in Juiz de Fora.\n\n1. **26 February forecast** · Cemaden/MCTI · Published 25 February 2026 at 15:55. Under *Risco Geológico → Região Sudeste* (Figure 2), Cemaden rated the likelihood of mass movements in the Juiz de Fora region **very high**, citing rainfall “superiores a 200 mm em 72 horas em algumas localidades.”  \n   [Exact URL](https://www.gov.br/cemaden/pt-br/assuntos/riscos-geo-hidrologicos/26-02-2026-previsao-de-riscos-geo-hidrologicos)\n\n2. **26 February overnight update** · Cemaden/MCTI · Published 26 February 2026 at 03:23. Under *Risco Hidrológico → Região Sudeste* (Figure 1), Cemaden rated the likelihood of continuing or new flash floods, waterlogging, and inundation **very high**, citing “as atuais condições críticas da drenagem urbana” and saturated soils.  \n   [Exact URL](https://www.gov.br/cemaden/pt-br/assuntos/riscos-geo-hidrologicos/26-02-2026-previsao-de-riscos-geo-hidrologicos-1/)\n\n3. **27 February forecast** · Cemaden/MCTI · Published 26 February 2026 at 16:12. Under *Risco Geológico → Região Sudeste* (Figure 2), the likelihood of mass movements remained **very high**. Some locations had recorded more than 350 mm of rain in 96 hours and more than 100 mm in 24 hours.  \n   [Exact URL](https://www.gov.br/cemaden/pt-br/assuntos/riscos-geo-hidrologicos/27-02-2026-previsao-de-riscos-geo-hidrologicos)\n\n4. **27 February overnight update** · Cemaden/MCTI · Published 27 February 2026 at 03:30. Under *Risco Geológico → Região Sudeste* (Figure 2), the likelihood of mass movements remained **very high**. The update cited more than 350 mm of rain in 120 hours and more than 100 mm in 24 hours in some locations.  \n   [Exact URL](https://www.gov.br/cemaden/pt-br/assuntos/riscos-geo-hidrologicos/27-02-2026-previsao-de-riscos-geo-hidrologicos-1)\n\n5. **Cemaden–Cenad briefing** · Cemaden/MCTI · Dated 26 February 2026 in the title. Under *Risco Hidrológico*, the briefing kept attention on possible flooding in the Paraibuna basin. The river, which runs through Juiz de Fora, had risen again after overnight rain and was “em recessão lenta.”  \n   [Exact URL](https://www.gov.br/cemaden/pt-br/assuntos/briefing-cemaden-cenad/26-02-2026-briefing-cemaden-cenad)\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"site:gov.br cemaden previsão riscos geo hidrológicos 26 27 fevereiro 2026 Juiz de Fora\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "retrieved": "2026-12-02T10:31:54.820Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live search returned sources on gov.br’s use of Plone, publication scheduling, and Brasília time. No returned source explicitly identified `America/Sao_Paulo` as the time zone configured for gov.br publication timestamps.\n\n| Publisher | Visible date | Passage and locator | Source |\n|---|---|---|---|\n| Governo Federal, gov.br | Search listing says “5.3 years ago” | The FAQ entry on the standard gov.br technology says institutional sites use Plone when they migrate to gov.br. | [Dúvidas Frequentes em relação ao Portal gov.br](https://www.gov.br/pt-br/por-dentro-do-govbr/perguntas-frequentes) |\n| PloneGov.Br, on GitHub | — | The README’s **Introdução** describes `brasil.gov.portal` as an add-on that provides Digital Government Identity settings for Brazilian federal government Plone sites. | [plonegovbr/brasil.gov.portal](https://github.com/plonegovbr/brasil.gov.portal) |\n| Governo Federal, gov.br | Search listing says “11.8 years ago” | PDF page 46 says the **Data de Publicação** field uses `dd/mm/aaaa` and 24-hour `hh:mm`. A scheduled item becomes visible to all visitors at the specified time. | [Manual de Gestão de Conteúdo do Portal Institucional Padrão – CMS Plone](https://www.gov.br/gestaodeconteudo/pt-br/arquivos/gestao-manual-portal-modelo-governo-federal-dez2014.pdf#page=46) |\n| Fundação Casa de Rui Barbosa | Published 16 June 2021, updated 25 April 2024 | The first paragraph says editors schedule news in Plone’s **Data** tab by setting the year, month, day, hour, and minute. | [Agendamento da publicação das notícias](https://www.gov.br/casaruibarbosa/pt-br/acesso-restrito/sobre-o-novo-portal/manual-do-novo-portal-da-fcrb/configuracao-de-data-da-noticia) |\n| Observatório Nacional | Published 6 October 2026 | The **Hora Legal Brasileira** table lists São Paulo at UTC−03:00, with a zero-hour difference from Brasília. | [BRASIL](https://www.gov.br/observatorio/pt-br/assuntos/areas-de-atuacao/tempo-e-frequencia/brasil) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"Portal gov.br Plone timezone America/Sao_Paulo zona de tempo publicado horário Brasília site:gov.br portal padrão data publicação site:github.com/plone brasil portal govbr language timezone\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

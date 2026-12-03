@@ -1,0 +1,28 @@
+{
+  "captures": [
+    {
+      "retrieved": "2026-12-02T10:25:27.398Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "**ND-5.30 — Low-voltage connection requirements for distributed generation**\n\n- **Publisher** Cemig Distribuição (Cemig D)\n- **Visible date** June 2025. The revision table lists June 5, 2025 as the effective date (p. 2).\n- **Passage** Section 3.3.2 directs readers to Figure 4 for the connection layout for generators without inverters, such as synchronous or asynchronous generators typically used with hydraulic or thermal turbines (p. 31, lines 1070–1074).\n- **Exact URL** [Cemig ND-5.30, page 31](https://www.cemig.com.br/wp-content/uploads/2025/10/ND_5.30_Conexao-em-BT.pdf#page=31)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://www.cemig.com.br/wp-content/uploads/2025/10/ND_5.30_Conexao-em-BT.pdf#page=31\"}, {\"type\": \"find_in_page\", \"pattern\": \"3.3.2 Conexão de Geradores que NÃO UTILIZAM Inversores\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "retrieved": "2026-12-02T10:26:09.493Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "**Cemig Distribuição (Cemig D) — ND-5.30, June 2025.** Page 34, lines 1152–1156, states that isolated generators, such as emergency diesel units, must have electrical and/or mechanical interlocking and a transfer system that prevents the generator and Cemig D’s grid from supplying the same loads simultaneously. [Open the Cemig PDF at page 34](https://www.cemig.com.br/wp-content/uploads/2025/10/ND_5.30_Conexao-em-BT.pdf#page=34)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://www.cemig.com.br/wp-content/uploads/2025/10/ND_5.30_Conexao-em-BT.pdf#page=34\"}, {\"type\": \"other\"}, {\"type\": \"other\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

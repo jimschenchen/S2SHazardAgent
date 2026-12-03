@@ -1,0 +1,30 @@
+{
+  "capture": {
+    "retrieved_at": "2026-12-02T10:30:11.951Z",
+    "url": "https://diarionline.com.br/?id=122139&s=noticia",
+    "response": {
+      "content": [
+        {
+          "type": "text",
+          "text": "**Diário Corumbaense** · January 13, 2021 (line 3)\n\n“Na mesma área, trecho da Saldanha da Gama, um córrego que cruza a cidade transbordou, levando água da chuva para a rua e também para algumas residências.” (Line 12)\n\n[Moradores de Ladário sofrem com estragos deixados pela forte chuva](https://diarionline.com.br/?id=122139&s=noticia)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://diarionline.com.br/?id=122139&s=noticia\"}]"
+        }
+      ],
+      "isError": false
+    }
+  },
+  "related": [
+    {
+      "retrieved_at": "2026-12-02T10:18:54.123Z",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live search returned one article dated before January 14, 2021 that gives a Paraguay River reading at Ladário. Two other articles from January 13 cover the same rainfall.\n\n| Publisher | Visible date | Passage and locator |\n|---|---|---|\n| Diário Corumbaense | January 13, 2021 | The Ladário gauge rose 18 cm from the previous day, from 0.46 m to 0.64 m, after the previous year’s severe drought. River-level paragraph in the search excerpt. [Estabelecimentos comerciais também são atingidos por enxurrada](https://diarionline.com.br/?id=122133&s=noticia) |\n| Diário Corumbaense | January 13, 2021 | A stream overflowed near Rua Saldanha da Gama in Ladário, sending rainwater into the street and some homes. Second paragraph. [Moradores de Ladário sofrem com estragos deixados pela forte chuva](https://diarionline.com.br/?id=122139&s=noticia) |\n| VoxMS | January 13, 2021, 10:05 | The Porto Geral waterfront in Corumbá recorded 158.6 mm of rain, and the airport recorded 123.2 mm. Second paragraph. [Bombeiros atuam em resgate de famílias desabrigadas pela chuva em Corumbá](https://www.voxms.com.br/geral/bombeiros-atuam-em-resgate-de-familias-desabrigadas-pela-chuva-em-corumba) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"\\\"janeiro de 2021\\\" \\\"Ladário\\\" nível rio Paraguai 13 14 janeiro 2021 seca Corumbá notícia antes:2021-01-14\"}]"
+          }
+        ],
+        "isError": false
+      },
+      "query": "\"janeiro de 2021\" \"Ladário\" nível rio Paraguai 13 14 janeiro 2021 seca Corumbá notícia antes:2021-01-14"
+    }
+  ]
+}

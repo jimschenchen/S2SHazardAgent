@@ -1,0 +1,84 @@
+/* A4 editorial rhythm: six main pages, then naturally flowing evidence. */
+.layout-illustrated { font-size: 9pt; line-height: 1.5; }
+.layout-illustrated .brief-banner h1 { font-size: 20pt; }
+.layout-illustrated .brief-kpis { margin: 5px 0 8px; }
+.layout-illustrated .brief-kpis b { font-size: 19pt; }
+.layout-illustrated .brief-maps img { max-height: 65mm; }
+.layout-illustrated .brief-summary p { font-size: 9pt; }
+.layout-illustrated .brief-interpretation p { font-size: 7.2pt; }
+.assessment-strip { display: table; width: 100%; table-layout: fixed; border-spacing: 4px; margin: 8px -4px; }
+.assessment-strip > div { display: table-cell; width: 25%; border-top: 3px solid; background: #F1F5F6; padding: 8px; vertical-align: top; }
+.assessment-strip b { display: block; font-size: 9pt; color: #173E52; }
+.assessment-strip strong { display: block; font-size: 7.5pt; font-weight: 500; margin-top: 4px; }
+.assessment-strip span { display: block; font-size: 6.8pt; color: #6A808B; }
+.illustrated-page, .synthesis-page, .evidence-appendix { break-before: page; }
+.profile-kicker { color: #66838E; font-size: 7pt; letter-spacing: 1.4px; margin-top: 3px; }
+.profile-heading { display: table; width: 100%; border-bottom: 2px solid var(--accent); margin-bottom: 11px; padding-bottom: 8px; }
+.profile-heading h2 { display: table-cell; font-size: 28pt; margin: 5px 0; color: #123946; }
+.profile-heading > span { display: table-cell; font-size: 9pt; color: var(--accent); text-align: right; vertical-align: middle; font-weight: 600; }
+.concept-scene { margin: 0; break-inside: avoid; }
+.landscape { display: block; width: 100%; height: 64mm; object-fit: cover; border-radius: 3px; }
+.concept-scene figcaption { border: 0; margin: 4px 0 8px; padding: 0; font-size: 6.8pt; color: #6B818B; }
+.visual-unavailable { height: 64mm; background: linear-gradient(145deg,#E6F0F1,#F7F5F0); border: 1px solid #D5E1E5; padding: 24mm 16mm 10mm; text-align: center; }
+.visual-unavailable b { color: var(--accent); font-size: 19pt; }
+.visual-unavailable p { font-size: 9pt; margin-top: 8px; }
+.process-chain { display: table; width: 100%; table-layout: fixed; margin: 6px 0 14px; border-bottom: 1px solid #D5E3E8; padding-bottom: 12px; }
+.process-chain > div { display: table-cell; width: 25%; vertical-align: top; border-left: 1px solid #CEDDE2; padding: 3px 9px; }
+.process-chain > div:first-child { border: 0; padding-left: 0; }
+.process-chain i { font-style: normal; display: inline-block; color: var(--accent); font-size: 8pt; margin-right: 7px; }
+.process-chain b { color: #254754; font-size: 8pt; font-weight: 500; }
+.illustrated-page h3 { color: #173E52; font-size: 11pt; margin: 10px 0 5px; }
+.profile-evidence { font-size: 7.5pt; table-layout: fixed; margin: 6px 0 8px; }
+.profile-evidence th { color: #FFF; background: var(--accent); border: 0; padding: 5px 6px; font-size: 7pt; }
+.profile-evidence td { padding: 5px 6px; line-height: 1.35; white-space: normal; }
+.profile-evidence th:first-child { width: 19%; }
+.profile-evidence th:nth-child(2) { width: 24%; }
+.profile-evidence th:nth-child(3) { width: 12%; }
+.profile-evidence th:last-child { width: 45%; }
+.profile-bottom { display: table; width: 100%; table-layout: fixed; margin-top: 9px; }
+.region-panel { display: table-cell; width: 31%; background: #F1F6F7; padding: 8px 10px; vertical-align: top; }
+.region-panel svg { display: block; width: 100%; height: 38mm; }
+.region-panel b { display: block; font-size: 7.5pt; margin-top: 4px; }
+.region-panel p { font-size: 6.7pt; line-height: 1.4; margin: 3px 0 0; color: #6A818B; }
+.reading-panel { display: table-cell; width: 69%; padding-left: 17px; vertical-align: top; }
+.reading-panel h3:first-child { margin-top: 0; }
+.reading-panel p { font-size: 8pt; line-height: 1.5; margin: 4px 0 7px; }
+.reading-panel .fineprint { font-size: 7pt; }
+.monitor-strip { background: #153E51; color: #FFF; padding: 9px 12px; font-size: 7.6pt; margin-top: 11px; break-inside: avoid; }
+.monitor-strip b { margin-right: 8px; color: #A2DBD5; font-size: 6.5pt; }
+.synthesis-page h2, .evidence-appendix h2 { font-size: 25pt; margin: 10px 0 17px; }
+.synthesis-page h3 { font-size: 13pt; color: #173E52; margin: 22px 0 11px; }
+.synthesis-lead { font-size: 12pt; line-height: 1.7; }
+.priority-row { display: table; width: 100%; border-bottom: 1px solid #D6E3E7; padding: 13px 0; }
+.priority-row b { display: table-cell; width: 24%; font-size: 11pt; vertical-align: top; }
+.priority-row p { display: table-cell; width: 76%; font-size: 9pt; }
+.quality-panel { background: #F1F5F6; padding: 15px; border-left: 3px solid #43939A; margin-top: 21px; }
+.quality-panel p { font-size: 8pt; margin: 7px 0 0; }
+.evidence-appendix h3 { color: #173E52; font-size: 13pt; margin: 20px 0 9px; }
+.evidence-appendix table { font-size: 7.5pt; table-layout: fixed; }
+.evidence-appendix th, .evidence-appendix td { white-space: normal; overflow-wrap: anywhere; padding: 6px; }
+.evidence-appendix th:first-child { width: 27%; }
+.evidence-appendix td { line-height: 1.45; }
+.evidence-record { border-bottom: 1px solid #DAE5E8; padding: 6px 0 12px; }
+.evidence-record h4 { font-size: 10pt; margin: 7px 0; }
+.evidence-record p { font-size: 8pt; overflow-wrap: anywhere; }
+.fineprint { font-size: 7pt; color: #6A808B; overflow-wrap: anywhere; }
+.manifest-text { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 6.8pt; line-height: 1.45; color: #536F7D; padding: 9px; background: #F5F8F9; }
+.evidence-appendix ul { font-size: 8pt; overflow-wrap: anywhere; }
+
+.illustration-provenance { break-inside: avoid; }
+.evidence-appendix table { font-size: 7.1pt; }
+.evidence-appendix td { padding: 5px 6px; line-height: 1.35; }
+
+.opening-rows { break-inside: avoid; }
+.coverage-table th:first-child { width: 25%; }
+.coverage-table th:nth-child(2) { width: 18%; }
+.coverage-table th:last-child { width: 57%; }
+
+.short-table, .input-source-list, .evidence-record { break-inside: avoid; }
+
+.evidence-record.long-record { break-inside: auto; }
+/* WeasyPrint honors row break constraints even when tbody constraints are ignored. */
+.opening-rows tr:not(:last-child) { break-after: avoid; }
+
+.pending-impact-section { break-before: page; }

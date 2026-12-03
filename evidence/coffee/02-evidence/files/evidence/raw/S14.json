@@ -1,0 +1,29 @@
+{
+  "url": "https://www.cooxupe.com.br/wp-content/uploads/2023/07/Folha-Rural_ed532-JUNHO-23.pdf#page=9",
+  "retrieved_at": "2026-12-02T10:27:46.242Z",
+  "response": {
+    "content": [
+      {
+        "type": "text",
+        "text": "**Cooxupé (Cooperativa Regional de Cafeicultores em Guaxupé Ltda.)** · *Folha Rural*, issue 532 · June 2023\n\n> “A limpeza da estrutura de pós-colheita é fundamental para a qualidade.”\n\nPage 9, lines 665–666, in the section on inspecting and cleaning harvest and post-harvest equipment. [Open the PDF at page 9](https://www.cooxupe.com.br/wp-content/uploads/2023/07/Folha-Rural_ed532-JUNHO-23.pdf#page=9)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://www.cooxupe.com.br/wp-content/uploads/2023/07/Folha-Rural_ed532-JUNHO-23.pdf#page=9\"}, {\"type\": \"other\"}]"
+      }
+    ],
+    "isError": false
+  },
+  "supporting_responses": {
+    "dry": {
+      "query": "café chuva terreiro secagem cobrir chuva Emater MG cafeicultores risco secagem chuva colheita EPAMIG",
+      "retrieved_at": "2026-12-02T10:38:04.844Z",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live search returned both Emater-MG guidance and EPAMIG research on rain during coffee drying.\n\n1. **Agência Minas — Emater-MG postharvest guidance.** Date unavailable in the excerpt. On PDF page 2, the guidance describes using thick cloth or a tarp on an unpaved drying yard for “facilidade de proteger o café em caso de mudança brusca do tempo, com risco de chuva.” [Agência Minas PDF](https://www.agenciaminas.mg.gov.br/news/pdf/117747.pdf#page=2)\n\n2. **EPAMIG — Circular Técnica 19.** Date unavailable in the excerpt. Under “Secagem em terreiros” on PDF page 1, EPAMIG explains that rain and high relative humidity can favor “o desenvolvimento de microrganismos responsáveis pelas fermentações indesejáveis.” [EPAMIG circular](https://livrariaepamig.com.br/wp-content/uploads/2023/03/CT-19.pdf#page=1)\n\n3. **Cooxupé — Folha Rural, issue 532, June 2023.** In “5 – Manejo em caso de chuvas” on PDF page 9, the guidance distinguishes lots by moisture content. “Lotes de 16% a 30% de umidade devem ser enleirados e cobertos com pano e lona.” [Folha Rural](https://www.cooxupe.com.br/wp-content/uploads/2023/07/Folha-Rural_ed532-JUNHO-23.pdf#page=9)\n\n4. **CATI — Coffee technical guidance.** Date unavailable in the excerpt. On printed page 68 (PDF page 76), the answer about coffee exposed to rain identifies what to check first. “O que mais importa é saber em que ponto da secagem o café estava, quanto tempo ele ficou molhado e se estava espalhado ou em monte.” [CATI technical document](https://storage.googleapis.com/saa-repositorio/prd/saa-sites/cati/documentos/DT-139-Cafe-6_2026.pdf#page=76)\n\n5. **Agência Minas — EPAMIG researchers on the 2026 harvest, 9 October 2026.** In the opening paragraphs, the report says heavy rain affected bean quality and gives the Três Pontas station’s May–July rainfall total as 141 mm in 2026, compared with 12 mm in 2024 and 47 mm in 2025. [Agência Minas article](https://www.agenciaminas.mg.gov.br/noticia/pesquisadoras-da-epamig-alertam-para-desafios-da-atual-safra-de-cafe)\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"café chuva terreiro secagem cobrir chuva Emater MG cafeicultores risco secagem chuva colheita EPAMIG\"}]"
+          }
+        ],
+        "isError": false
+      },
+      "request_started_at": "2026-12-02T10:14:05.434Z"
+    }
+  }
+}

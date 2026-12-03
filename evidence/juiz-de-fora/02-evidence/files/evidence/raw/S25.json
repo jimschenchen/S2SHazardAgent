@@ -1,0 +1,12 @@
+{
+  "retrieved": "2026-12-02T10:14:17.510Z",
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"provider\": \"aifs\", \"cutoff_utc\": \"2026-02-26T20:00:00+00:00\", \"products\": [{\"product_id\": \"aifs:2026022612:single:f012\", \"title\": \"ECMWF AIFS 0.25 degree deterministic forecast, +12 h\", \"source_url\": \"https://ecmwf-forecasts.s3.eu-central-1.amazonaws.com/20260226/12z/aifs-single/0p25/oper/20260226120000-12h-oper-fc.grib2\", \"source_documentation\": \"https://www.ecmwf.int/en/forecasts/datasets/open-data\", \"initialized_at\": \"2026-02-26T12:00:00Z\", \"format\": \"GRIB2\", \"file_size\": 76834567, \"available_at\": \"2026-02-26T17:36:33Z\", \"availability_basis\": \"provider_object_last_modified\", \"product\": \"single\", \"lead_hours\": 12, \"valid_at\": \"2026-02-27T00:00:00Z\", \"catalogue\": \"ECMWF Open Data AWS mirror\", \"provider\": \"aifs\", \"cutoff_eligibility\": \"eligible\"}], \"result_type\": \"catalog_metadata\"}"
+      }
+    ],
+    "isError": false
+  }
+}

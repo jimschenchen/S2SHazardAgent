@@ -1,0 +1,12 @@
+{
+  "retrieved": "2026-12-02T10:20:59.417Z",
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "The live web tool could not open the requested [Cemaden–Cenad briefing URL](https://www.gov.br/cemaden/pt-br/assuntos/briefing-cemaden-cenad/26-02-2026-briefing-cemaden-cenad). The source did not appear in the tool output, so I could not verify its publisher or visible date, or retrieve a passage.\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://www.gov.br/cemaden/pt-br/assuntos/briefing-cemaden-cenad/26-02-2026-briefing-cemaden-cenad\"}]"
+      }
+    ],
+    "isError": false
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "task_id": "corumba-postfire-prompt-only",
+  "task_version": "1.0.0",
+  "cutoff_utc": "2021-01-14T04:00:00+00:00",
+  "service_audience": "Corumbá municipal civil defence duty officer responsible for the rain watch, morning shift decisions and first checks or patrols.",
+  "geography": "Urban Corumbá and relevant surrounding areas in Mato Grosso do Sul, Brazil, including candidate drainage areas, exposed sites and access routes, and the Paraguay River main stem at Ladário. Consider other basin reaches where they help interpret conditions at Ladário.",
+  "language": "English",
+  "decision_period": "Historical initial issue and public-information cutoff at 00:00 on 14 January 2021 (04:00 UTC). Morning shift decision and first review at 06:00 on 14 January (10:00 UTC). Service through 23:59 on 17 January 2021. All service times are local (UTC−04:00).",
+  "questions": [
+    {
+      "id": "Q01",
+      "text": "What rainfall watch is warranted in urban Corumbá and the relevant surrounding areas from issue through 17 January, and which forecast periods or warning changes should focus attention?"
+    },
+    {
+      "id": "Q02",
+      "text": "What recent rainfall, drainage or impact observations available at issue indicate where local ponding, rapid runoff or access problems could develop or recur during the service period?"
+    },
+    {
+      "id": "Q03",
+      "text": "Which named locations or routes should the morning shift verify or patrol first, given the exposure of people, facilities and access routes and the evidence for each location?"
+    },
+    {
+      "id": "Q04",
+      "text": "Where, if anywhere, could past fires change the order of checks or patrols through a plausible or documented drainage connection from a burned area to a receptor exposed to forecast rain?"
+    },
+    {
+      "id": "Q05",
+      "text": "Do the latest available Paraguay River stage, trend and applicable reference levels at Ladário warrant a change in main-stem monitoring, checks of river-exposed sites, or the local rain-watch arrangements?"
+    },
+    {
+      "id": "Q06",
+      "text": "What can the duty officer arrange at issue and decide at the 06:00 review, what must be confirmed about personnel, vehicles, access and authority, and what should trigger earlier review, escalation or stand-down through 17 January?"
+    }
+  ]
+}

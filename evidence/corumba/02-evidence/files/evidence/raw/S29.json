@@ -1,0 +1,42 @@
+{
+  "capture": {
+    "retrieved_at": "2026-12-02T10:26:22.034Z",
+    "url": "https://www.itaporamsnews.com.br/noticia/5910/ap-oacute-s-seca-hist-oacute-rica-n-iacute-vel-do-rio-paraguai-volta-a-subir-com-a-chegada-da-chuva",
+    "response": {
+      "content": [
+        {
+          "type": "text",
+          "text": "**Itaporã News** (`ITAPORANEWS.COM`) published the article on **19 January 2021** (line 14). The page credits Adriano Fernandes of Campo Grande News (line 31).\n\n**Passage, line 23.** The article reports that January rains helped the Paraguay River recover after its worst drought in 50 years. The river reached 88 centimeters on the Ladário gauge on 18 January. [Após seca histórica, nível do Rio Paraguai volta a subir com a chegada da chuva](https://www.itaporamsnews.com.br/noticia/5910/ap-oacute-s-seca-hist-oacute-rica-n-iacute-vel-do-rio-paraguai-volta-a-subir-com-a-chegada-da-chuva)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://www.itaporamsnews.com.br/noticia/5910/ap-oacute-s-seca-hist-oacute-rica-n-iacute-vel-do-rio-paraguai-volta-a-subir-com-a-chegada-da-chuva\"}]"
+        }
+      ],
+      "isError": false
+    }
+  },
+  "related": [
+    {
+      "retrieved_at": "2026-12-02T10:16:47.415Z",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live search did not surface a Marinha do Brasil gauge record or an exact Ladário reading for **13 January 2021**. The closest dated reading in the results was **88 cm on 18 January 2021**.\n\n| Publisher and exact URL | Date visible in the result | Passage and locator |\n|---|---|---|\n| [Itaporã MS News](https://www.itaporamsnews.com.br/noticia/5910/ap-oacute-s-seca-hist-oacute-rica-n-iacute-vel-do-rio-paraguai-volta-a-subir-com-a-chegada-da-chuva) | 18 January 2021, measurement date | Article text. The Paraguay River reached 88 cm on the 6th Naval District gauge in Ladário, citing *Diário Corumbaense*. |\n| [Agência de Notícias do Governo de Mato Grosso do Sul](https://agenciadenoticias.ms.gov.br/nivel-do-rio-paraguai-sobe-e-transporte-hidroviario-e-retomado/) | 18 January 2021, comparison date | Paragraph citing Imasul. The state agency compares a later Ladário reading of 107 cm with 88 cm in the same period of 2021. |\n| [Diário Corumbaense](https://www.diarionline.com.br/?id=126015&s=noticia) | 30 July 2021, measurement date | Article text. The report says the gauge had already recorded a lower level in the first days of January 2021. |\n| [Serviço Geológico do Brasil – CPRM](https://rigeo.sgb.gov.br/server/api/core/bitstreams/f644343e-4792-4eb3-abb5-b2e87b28a6a0/content#page=9) | No publication date shown | Page 9, Figure 7. The 2021 series for Ladário station 66825000 starts near 20 cm in January. |\n| [ANA Progestão, Mato Grosso do Sul report](https://progestao.ana.gov.br/progestao-1/certificacao/certificacoes-2013-a-2018/certificacao-2021/certificacao-das-metas-federativas-2021/relatorios-progestao-2021/ms_relatorio_progestao_2021.pdf/%40%40download/file/MS_Relatorio_Progestao_2021.pdf#page=42) | No publication date shown | Page 42, “Comparativo das Estações.” The table lists Ladário at 20 cm on 31 December 2020. |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"Ladário 13 janeiro 2021 nível rio Paraguai janeiro 2021 13 12 Marinha régua cota Ladário\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "retrieved_at": "2026-12-02T10:25:23.762Z",
+      "query": "\"rio Paraguai\" \"Ladário\" \"janeiro\" \"2021\" antes:2021-01-14 after:2020-12-15 Corumbá nível centímetros régua",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live search returned no source visibly dated within the requested window of December 16, 2020 through January 13, 2021. These results report or depict January 2021 readings for the Paraguay River gauge at Ladário.\n\n| Publisher | Visible publication date | Passage and locator | Source |\n|---|---|---|---|\n| Serviço Geológico do Brasil | No publication date visible | The 2021 series starts near **20 cm** in January. Figure 7, page 9. | [Ladário gauge chart](https://rigeo.sgb.gov.br/server/api/core/bitstreams/f644343e-4792-4eb3-abb5-b2e87b28a6a0/content#page=9) |\n| Itapora News | January 19, 2021 | The gauge reached **88 cm on January 18**, according to Diário Corumbaense. Article body. | [Após seca histórica, nível do Rio Paraguai volta a subir com a chegada da chuva](https://www.itaporamsnews.com.br/noticia/5910/ap-oacute-s-seca-hist-oacute-rica-n-iacute-vel-do-rio-paraguai-volta-a-subir-com-a-chegada-da-chuva) |\n| Jornal Diário Corumbaense | January 22, 2021 | The gauge recorded **0.94 m on January 19, 0.98 m on January 20, and 1.08 m on January 21**. Front-page gauge box, page 1. | [Issue 2635](https://diarionline.com.br/static/edicoes/diariocorumbaense-2635.pdf#page=1) |\n| Capital do Pantanal | December 4, 2021 | The river stayed **below 1 m through January 20, 2021**, after dropping below that mark in late August 2020. Article body, paragraph beginning “Com a estiagem.” | [Seca do rio Paraguai forma “praias de água doce” em Corumbá e Ladário](https://www.capitaldopantanal.com.br/geral/2021/12/04/seca-do-rio-paraguai-forma-praias-de-agua-doce-em-corumba-e-ladario.html) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"\\\"rio Paraguai\\\" \\\"Ladário\\\" \\\"janeiro\\\" \\\"2021\\\" antes:2021-01-14 after:2020-12-15 Corumbá nível centímetros régua\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

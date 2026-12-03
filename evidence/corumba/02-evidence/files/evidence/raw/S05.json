@@ -1,0 +1,55 @@
+{
+  "capture": {
+    "retrieved_at": "2026-12-02T10:23:31.114Z",
+    "url": "https://diarionline.com.br/?id=122149&s=noticia",
+    "response": {
+      "content": [
+        {
+          "type": "text",
+          "text": "**Diário Corumbaense** · January 13, 2021  \nhttps://diarionline.com.br/?id=122149&s=noticia\n\n> A medida leva em consideração a precipitação de 187,2 mm em menos de 24 horas, o que extrapolou o limite previsto para um mês de chuva\n\nLine 9 of [“Chuva: prefeito declara Situação de Emergência em Corumbá”](https://diarionline.com.br/?id=122149&s=noticia).\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://diarionline.com.br/?id=122149&s=noticia\"}]"
+        }
+      ],
+      "isError": false
+    }
+  },
+  "related": [
+    {
+      "retrieved_at": "2026-12-02T10:14:49.217Z",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "As fontes publicadas em 13 de janeiro de 2021 já registravam alagamentos em Corumbá. A Defesa Civil estadual situou as chuvas entre a noite de 12 e a madrugada de 13 de janeiro.\n\n| Publicador | Data visível | Trecho e localização | Fonte |\n|---|---|---|---|\n| Agência de Notícias do Governo de Mato Grosso do Sul | 13 jan. 2021, 10h26 | **Parágrafos 1 e 3.** A Defesa Civil apurava os estragos das chuvas entre a noite de 12 e a madrugada de 13. Os bombeiros já haviam feito mais de 50 atendimentos a famílias desabrigadas. | [Bombeiros atuam em resgate de famílias desabrigadas pela chuva em Corumbá](https://agenciadenoticias.ms.gov.br/bombeiros-atuam-em-resgate-de-familias-desabrigadas-pela-chuva-em-corumba-defesa-civil-monitora-situacao/) |\n| Climatempo | 13 jan. 2021, 05h26, atualizado às 21h09 | **Primeiro parágrafo.** Registra 152,2 mm entre 00h50 e 03h50 e 166,0 mm em 12 horas, da tarde de 12 à madrugada de 13. O parágrafo traz o ano 2020, enquanto a data de publicação e a legenda da imagem indicam 2021. | [Tempestade em Corumbá (MS): chuva de 1 mês em 3 horas](https://www.climatempo.com.br/noticia/2021/01/13/tempestade-em-corumba-ms-chuva-de-1-mes-em-3-horas-7330) |\n| Diário Corumbaense | 13 jan. 2021 | **Fala do superintendente da Defesa Civil.** Ele cita moradias na rota da água, próximas a galerias pluviais ou em terrenos abaixo do nível da rua como locais mais expostos a danos durante chuva forte. | [Volume de chuva foi atípico para curto espaço de tempo](https://diarionline.com.br/?id=122147&s=noticia) |\n| Diário Corumbaense, com informações da Prefeitura de Corumbá | 13 jan. 2021 | **Abertura.** O prefeito decretou situação de emergência após a forte chuva que atingiu a cidade entre a noite de terça-feira, 12, e a manhã de quarta-feira, 13. | [Chuva: prefeito declara Situação de Emergência em Corumbá](https://diarionline.com.br/?id=122149&s=noticia) |\n| Diário Corumbaense | 14 jan. 2021 | **Legenda da foto.** “Chuva forte começou na madrugada de quarta-feira e em pouco tempo alagou vários pontos da cidade”. | [Corumbá teve maior volume de chuva do país em um dia, aponta Inmet](https://diarionline.com.br/?id=122166&s=noticia) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"Corumbá chuva alagamento janeiro 2021 12 13 14 janeiro chuva forte drenagem Corumbá antes de 14 janeiro\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "retrieved_at": "2026-12-02T10:34:08.870Z",
+      "query": "\"2.465\" \"13 de janeiro de 2021\" Corumbá decreto enxurradas Diário Oficial Corumbá 187,2 primeiro decreto",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live search found the April 2021 republication of Corumbá’s Decree No. 2.465. The original 13 January 2021 issue, No. 2.080, did not appear in the results. The republication identifies that issue as the original publication.\n\n| Publisher | Visible date | Passage and locator | Exact URL |\n|---|---|---|---|\n| Diário Oficial do Município de Corumbá (DIOCORUMBÁ) | 9 April 2021 | Issue No. 2.142, p. 1, republication of Decree No. 2.465. The preamble records “precipitação de 187,2 mm em menos de 24 horas.” Article 1 declares a state of emergency due to flash flooding. | [Municipal decree republication](https://do.corumba.ms.gov.br/portal/edicoes/download/3994#page=1) |\n| Diário Corumbaense | 13 January 2021 | Opening paragraph. “O Decreto Nº 2.465 foi publicado no DIOCORUMBÁ no final da tarde.” The article credits the municipal communications office. | [Contemporaneous news report](https://diarionline.com.br/?id=122149&s=noticia) |\n| Diário Oficial da União | 12 February 2021 | Issue No. 30, Section 1, p. 13, Corumbá row. The table lists “Enxurradas - 1.2.2.0.0,” Decree 2.465 dated 13 January 2021, and case No. 59051.010595/2021-91. | [Federal gazette entry](https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=12%2F02%2F2021&jornal=515&pagina=13#page=1) |\n| Energisa | January 2021, report period | PDF p. 5, Table 2, event 20210102. The report cites Decree No. 2.465 and summarizes it as “Declara ‘Situação de Emergência’ no município de Corumbá - MS.” | [Emergency situation report](https://www.energisa.com.br/sites/energisa/files/media/documents/2025-03/012021%20-%20EMS.pdf#page=5) |\n| Diário Oficial do Município de Corumbá (DIOCORUMBÁ) | 15 March 2021, notice date | P. 3, *Aviso de Ratificação*, process No. 2366/2021. The notice cites Decree No. 2.465 for emergency purchases “para atender locais atingidos pelas fortes chuvas.” | [Municipal procurement notice](https://do.corumba.ms.gov.br/portal/edicoes/download/3972#page=3) |\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"\\\"2.465\\\" \\\"13 de janeiro de 2021\\\" Corumbá decreto enxurradas Diário Oficial Corumbá 187,2 primeiro decreto\"}]"
+          }
+        ],
+        "isError": false
+      }
+    },
+    {
+      "retrieved_at": "2026-12-02T10:33:34.610Z",
+      "url": "https://do.corumba.ms.gov.br/portal/edicoes",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "The live web tool could not open `https://do.corumba.ms.gov.br/portal/edicoes`. The requested source did not appear in the tool output, so I couldn’t verify its publisher, date, or any passage.\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://do.corumba.ms.gov.br/portal/edicoes\"}]"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

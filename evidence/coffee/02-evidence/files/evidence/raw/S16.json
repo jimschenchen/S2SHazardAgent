@@ -1,0 +1,29 @@
+{
+  "url": "https://www.mg.gov.br/agricultura/noticias/emater-mg-faz-levantamento-de-areas-produtoras-de-cafe-atingidas-pela-geada-da-ultima-semana",
+  "retrieved_at": "2026-12-02T10:30:06.075Z",
+  "response": {
+    "content": [
+      {
+        "type": "text",
+        "text": "**Publisher** — Portal MG, Minas Gerais Secretariat of Agriculture  \n**Published** — 28 July 2021\n\nEmater-MG estimated that frost affected 156,300 hectares, or 17.2% of the coffee-growing area covered by its survey (line 85). The article adds that “cerca de 9,5 mil produtores tiveram áreas de cafeicultura atingidas pela geada” (line 86). [Read the article on Portal MG](https://www.mg.gov.br/agricultura/noticias/emater-mg-faz-levantamento-de-areas-produtoras-de-cafe-atingidas-pela-geada-da-ultima-semana)\n\nRecorded hosted web actions: [{\"type\": \"open_page\", \"url\": \"https://www.mg.gov.br/agricultura/noticias/emater-mg-faz-levantamento-de-areas-produtoras-de-cafe-atingidas-pela-geada-da-ultima-semana\"}]"
+      }
+    ],
+    "isError": false
+  },
+  "supporting_responses": {
+    "hist": {
+      "query": "2021 julho geada café sul de minas cerrado alta mogiana produtor Emater Cooxupé local município Conab queda arábica",
+      "retrieved_at": "2026-12-02T10:38:04.844Z",
+      "response": {
+        "content": [
+          {
+            "type": "text",
+            "text": "1. **Secretaria de Agricultura de Minas Gerais (Emater-MG) · 28 July 2021.** The emergency survey estimated that frost affected 156,300 hectares, or 17.2% of the coffee-growing area covered by the survey. *Locator: second paragraph after the publication date.* [Emater-MG faz levantamento de áreas produtoras de café atingidas pela geada da última semana](https://www.mg.gov.br/agricultura/noticias/emater-mg-faz-levantamento-de-areas-produtoras-de-cafe-atingidas-pela-geada-da-ultima-semana)\n\n2. **Cooxupé / Folha Rural · August 2021.** Three cold fronts on 1, 20, and 30 July damaged coffee-growing areas in southern and southwestern Minas Gerais, Mogiana, and Cerrado Mineiro. Cabo Verde recorded a low of −2.4 °C. *Locator: page 25, opening paragraph.* [Julho seco e com temperaturas abaixo de zero](https://www.cooxupe.com.br/wp-content/uploads/2021/09/Folha-Rural_ed510-AGOSTO-2021_compressed.pdf#page=25)\n\n3. **Terra · Exact publication date unavailable in the search result.** Grower representatives reported frost damage to arabica in Alta Mogiana and southwestern Minas Gerais and expected losses in the following harvest. In Ibiraci, Minas Gerais, frost affected more than 10% of coffee fields. *Locator: opening and Ibiraci passages.* [Cafezais da Alta Mogiana e sudoeste de MG terão perdas com geadas, dizem produtores](https://www.terra.com.br/economia/cafezais-da-alta-mogiana-e-sudoeste-de-mg-terao-perdas-com-geadas-dizem-produtores%2Cfa4ff916dc1fd62a2bd4819e38c60f2d9wrwl7z1.html)\n\n4. **Conab, Minas Gerais Regional Superintendency · July 2021 appears in the indexed document title.** Conab reported severe July frosts from Triângulo Mineiro to Campo das Vertentes, with southern Minas Gerais especially affected. *Locator: page 4, “Safra.”* [Conab regional bulletin](https://antigo.conab.gov.br/agricultura-familiar/paanet/entregas/item/download/38794_5b2c90e37728361c544f05c945f6f816#page=4)\n\n5. **Secretaria de Agricultura de Minas Gerais · Exact publication date unavailable in the search result.** Citing Conab’s final 2021 survey, the article reports that Minas Gerais harvested 22.142 million bags of processed coffee, down 36.1% from 2020 and 9.8% from 2019. *Locator: passage citing Conab’s fourth and final 2021 survey.* [Floradas decepcionam e perspectivas da produção de café no Sul de Minas são pessimistas](https://www.mg.gov.br/agricultura/noticias/floradas-decepcionam-e-perspectivas-da-producao-de-cafe-no-sul-de-minas-sao-pessimistas)\n\nRecorded hosted web actions: [{\"type\": \"search\", \"query\": \"2021 julho geada café sul de minas cerrado alta mogiana produtor Emater Cooxupé local município Conab queda arábica\"}]"
+          }
+        ],
+        "isError": false
+      },
+      "request_started_at": "2026-12-02T10:14:05.434Z"
+    }
+  }
+}
